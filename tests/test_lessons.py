@@ -265,3 +265,11 @@ def test_lesson_10_main_passes_problems_to_topic_mail_so_a_send_is_held(monkeypa
     monkeypatch.setattr(newsletter, "Settings", lambda topic: S)
     assert newsletter.main(["--topic", "acquisition", h.TODAY]) == 0
     assert seen["mode"] == "dry-run" and seen["topic"] == "FAR overhaul and acquisition rules" and seen["problems"]
+
+
+def test_lesson_10_subject_never_borrows_a_lower_items_headline(tmp_path):
+    S = h.Settings("acquisition", tmp_path)
+    doc = "[T](https://example.gov/a) (FedRAMP notice, 2026-12-01)"
+    md = "\n".join(["# t", "", "## Other acquisition items", "", "### 1. Applications stop June 11, 2027", "", doc,
+                    "", "### 2. GSA seeks partners", "", doc, ""])
+    assert newsletter.build(S, "2026-12-14", md)["subject"] == S.text["email_subject_plain"].format(name=S["name"])

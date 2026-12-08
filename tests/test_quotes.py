@@ -37,3 +37,10 @@ def test_a_table_is_not_run_on_into_the_next_section():
     doc = "[[Page 1]] Tiers: 80 - 100 Tier 1 Fund 60 - 79 Tier 2 Fund if resources allow Next Section Before scoring, check."
     q = "Tiers: 80 - 100 Tier 1 Fund 60 - 79 Tier 2 Fund if resources allow"
     assert extend(doc, q) == q
+
+
+def test_a_web_page_quote_cites_no_page_but_a_pdf_does():
+    f = {"quote": "Applications stop in June.", "page": 1}
+    assert "(p." not in _quote_md(f, T, {"url": "https://www.fedramp.gov/notices/0020"})
+    assert "(p. 1)" in _quote_md(f, T, {"url": "https://www.whitehouse.gov/x.pdf"})
+    assert "(p. 1)" in _quote_md(f, T, {"url": "https://www.federalregister.gov/d/x", "fr": True})

@@ -28,7 +28,7 @@ from anthropic.types.messages.batch_create_params import Request  # noqa: E402
 
 from claims import check_stories  # noqa: E402
 from confirm import Held, confirm, note  # noqa: E402
-from fetch_text import document_text, own_summary  # noqa: E402
+from fetch_text import document_text, is_pdf_url, own_summary  # noqa: E402
 from read import PRICES, build_request, count_input_tokens, make_client, parse_message  # noqa: E402
 from settings import TOPICS, Settings  # noqa: E402
 from synthesize import build_payload, synthesize  # noqa: E402
@@ -68,11 +68,13 @@ def _flat_quote(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def _quote_md(f: dict, T: dict) -> str:
+def _quote_md(f: dict, T: dict, doc: dict | None = None) -> str:
     q = _flat_quote(f["quote"]).replace("``", "“").replace("''", "”")
     start = "…" if q[:1].islower() else ""
     end = "" if re.search(r"""[.!?]["”')\]]*$""", q) else "…"
-    return T["quote"].format(quote=f"{start}{q}{end}", page=f["page"])
+    # A web page has no pages (its text is marked as one "page" only for checking), so don't cite one
+    web = doc is not None and not doc.get("fr") and not is_pdf_url(doc["url"]) and f["page"] == 1
+    return T["quote_web" if web else "quote"].format(quote=f"{start}{q}{end}", page=f["page"])
 
 
 def _title(s: str) -> str:
@@ -170,7 +172,7 @@ def render(S, raw: dict, items: dict) -> str:
                 for d in story["doc_ids"]:
                     L += [T["doc_line"].format(**_doc_fields(docs[d], T)), ""]
                 for fid in story["key_findings"]:
-                    L += [_quote_md(fmap[fid], T), ""]
+                    L += [_quote_md(fmap[fid], T, docs[fid.rsplit(".F", 1)[0]]), ""]
             if mine:
                 L += ["", "### " + T["also_new"], ""]
                 L += [T["also_line"].format(**_doc_fields(it, T)) for it in mine]

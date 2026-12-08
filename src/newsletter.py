@@ -125,8 +125,8 @@ def build(S, week: str, md: str) -> dict | None:
     L += [T["email_full"].format(url=page), "", topic_mail.footer(S["how"], S["repo"], claude=True)]
 
     candidates = [s["headline"] for b in blocks for s in b["stories"]] + [d["title"] for b in blocks for d in b["also"]]
-    headline = next((h for h in candidates[:1] if not DATE_IN_TEXT.search(h)), None) \
-        or next((h for h in candidates if not DATE_IN_TEXT.search(h)), None)   # no dates in subjects
+    # No dates in subjects. If the top item's headline has one, use the plain subject rather than a lower item's.
+    headline = next((h for h in candidates[:1] if not DATE_IN_TEXT.search(h)), None)
     subject = (T["email_subject"].format(name=S["name"], headline=headline) if headline
                else T["email_subject_plain"].format(name=S["name"]))
     return {"subject": subject, "body": "\n".join(L) + "\n"}

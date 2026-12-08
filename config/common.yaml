@@ -18,6 +18,7 @@ text:
   comment_line: "- [{title}]({url}) (closes {date})"
   shown: "{shown} of {total} shown."
   quote: "> “{quote}” (p. {page})"
+  quote_web: "> “{quote}”"
   left_out_one: "1 passage left out because the automated checks couldn't confirm it against the document: {where}."
   left_out_many: "{n} passages left out because the automated checks couldn't confirm them against the document: {where}."
   unread_heading: "**Listed but not read:**"
