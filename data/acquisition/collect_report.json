@@ -1,0 +1,247 @@
+{
+ "errors": [],
+ "run": "2026-12-08T04:22:33+00:00",
+ "sources": [
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 51,
+   "listed": 51,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "rfo_model",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 1424,
+   "listed": 1424,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "rfo_deviations",
+   "unchecked": [
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-3.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 3",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-3.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-4.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 4",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-4.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-5.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 5",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-5.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-6.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 6",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-6.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/NLRB_RFO_%20Deviation_Parts-6.pdf",
+     "title": "National Labor Relations Board (NLRB): class deviation, FAR Part 6",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/NLRB_RFO_%20Deviation_Parts-6.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-7.pdf",
+     "title": "Federal Communications Commission (FCC): class deviation, FAR Part 7",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-7.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 10",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/IBWC_RFO_Deviation_Part-15.pdf",
+     "title": "International Boundary and Water Commission (IBWC): class deviation, FAR Part 15",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/IBWC_RFO_Deviation_Part-15.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OMBEOP_RFO_Deviation_Part-16.pdf",
+     "title": "Office of Management and Budget (OMB): class deviation, FAR Part 16",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OMBEOP_RFO_Deviation_Part-16.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf",
+     "title": "Social Security Administration (SSA): class deviation, FAR Part 18 and 39",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_34.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 34",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_34.pdf"
+    },
+    {
+     "error": "the guide links it on another host",
+     "title": "Securities and Exchange Commission (SEC): class deviation, FAR Part 42",
+     "url": "https://login.staging.acquisition.gov/sites/default/files/page_file_uploads/SEC_RFO_Deviation_Part-9and42.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-48.pdf",
+     "title": "Department of the Interior (DOI): class deviation, FAR Part 48",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-48.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-49.pdf",
+     "title": "Department of the Interior (DOI): class deviation, FAR Part 49",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-49.pdf"
+    },
+    {
+     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf",
+     "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 53",
+     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf"
+    }
+   ]
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 9,
+   "listed": 9,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "rfo_documents",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 3,
+   "listed": 3,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "rfo_pages",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 87,
+   "listed": 87,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "caac",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 42,
+   "kept": 6,
+   "listed": 48,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "omb_memos",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 6,
+   "kept": 4,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "omb_news",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 56,
+   "listed": 56,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "fr",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "acq_rss",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 21,
+   "listed": 21,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "gsa_letters",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "gsa_news",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 22,
+   "listed": 22,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "fedramp_notices",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 105,
+   "listed": 105,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "fedramp_changelog",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "gsaig_news",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "gsaig_reports",
+   "unchecked": []
+  }
+ ]
+}

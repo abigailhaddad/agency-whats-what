@@ -1,0 +1,50 @@
+name: Weekly FAR overhaul and acquisition rules
+
+on:
+  schedule:
+    - cron: "30 11 * * 1"
+  workflow_dispatch:
+    inputs:
+      cap:
+        description: "Max estimated cost in USD for the reads"
+        default: "3"
+      check_only:
+        description: "Only check that the API key works (no collecting, reading, or cost)"
+        type: boolean
+        default: false
+      hold:
+        description: "Build and audit the digest but don't commit or publish it; download it from the run's artifacts"
+        type: boolean
+        default: false
+      digest_date:
+        description: "Digest date YYYY-MM-DD (default: today, UTC)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-acquisition
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    uses: ./.github/workflows/weekly.yml
+    secrets: inherit
+    with:
+      topic: acquisition
+      cap: ${{ inputs.cap || '3' }}
+      check_only: ${{ inputs.check_only == true }}
+      hold: ${{ inputs.hold == true }}
+      digest_date: ${{ inputs.digest_date || '' }}
+
+  notify:
+    needs: weekly
+    if: always()
+    uses: abigailhaddad/topic-mail/.github/workflows/notify.yml@15335284bae4b61bf3212f8d4fb349de39259eed
+    permissions:
+      issues: write
+    with:
+      result: ${{ needs.weekly.result }}
+      title: Weekly FAR overhaul and acquisition rules run failed
+      test: ${{ inputs.check_only == true }}

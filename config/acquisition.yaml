@@ -1,0 +1,161 @@
+name: "FAR overhaul and acquisition rules"    # also the Buttondown tag, exactly
+site: https://far-overhaul.abigailhaddad.com/
+repo: https://github.com/abigailhaddad/agency-whats-what
+how: https://github.com/abigailhaddad/agency-whats-what#readme
+cloudflare_project: far-overhaul
+description: >-
+  A weekly digest of the Federal Acquisition Regulation overhaul (model deviation text, agency deviations, FAR Council
+  rules and comment periods, CAAC letters, OMB and OFPP documents, GSA's GSAR overhaul) followed by other acquisition
+  documents (GSA acquisition letters and class deviations, GSA news, FedRAMP, GSA Inspector General). Headlines are
+  written and passages picked by Claude. A script checks that each quote is in the original on the page cited; it does
+  not check that the right passages were picked, so read the source. Unofficial; not affiliated with any agency.
+
+new_since: "2026-11-30"
+first_scheduled_run: "2026-12-14"
+
+publisher: "the FAR Council, OFPP, GSA and other federal acquisition offices"
+reader: "a federal acquisition professional who follows the FAR overhaul"
+speaker: "the issuing agency"
+
+sections:
+  - {id: overhaul, heading: "FAR overhaul"}
+  - {id: other, heading: "Other acquisition items"}
+comments_after: overhaul
+comment_list_cap: 20
+comment_types: [Rule, Proposed Rule]     # plus any open Federal Register item about the overhaul
+email_list_cap: 15
+
+# A title matching this puts an item from a mixed source in the overhaul section
+overhaul_titles: "far overhaul|revolutionary|rfo\\b|14275|gsar overhaul|far case 2026-0|model deviation|far companion|overhauling the federal acquisition|update to far"
+routine_titles: "information collection|submission for omb review|submission for review|paperwork reduction act|regulatory agenda|unified agenda|privacy act of 1974|performance review board|per diem|executive resources|public meeting|advisory committee"
+
+titles:
+  model_text: "FAR Part {part} model deviation text: {name}"
+  deviation: "{agencies}: class deviation, FAR Part {parts}"
+  deviation_unlisted_part: "{agencies}: FAR overhaul class deviation"
+
+sources:
+  # ---- FAR overhaul ----------------------------------------------------------------------------
+  - id: rfo_model
+    collector: far_model
+    url: https://www.acquisition.gov/far-overhaul/far-part-deviation-guide
+    kind: FAR part model text
+    section: overhaul
+    read: false
+    watch: true
+    min_items: 45
+  - id: rfo_deviations
+    collector: far_deviations
+    url: https://www.acquisition.gov/far-overhaul/far-part-deviation-guide
+    kind: Agency deviation
+    section: overhaul
+    read: false
+    watch: true
+    min_items: 1000
+  - id: rfo_documents
+    collector: page_pdfs
+    urls:
+      - https://www.acquisition.gov/far-overhaul
+      - https://www.acquisition.gov/far-overhaul/policy-and-guidance
+      - https://www.acquisition.gov/gsar-overhaul
+    kind: Overhaul guide or policy
+    section: overhaul
+    read: true
+    watch: true
+    min_items: 6
+  - id: rfo_pages
+    collector: pages
+    pages:
+      - {url: "https://www.acquisition.gov/far-overhaul/faqs", title: "FAR overhaul: frequently asked questions"}
+      - {url: "https://www.acquisition.gov/far-overhaul/you-said-we-did", title: "FAR overhaul: You Said, We Did"}
+      - {url: "https://www.acquisition.gov/gsar-overhaul", title: "GSAR overhaul page"}
+    kind: Overhaul web page
+    section: overhaul
+    read: false
+    watch: true
+    min_items: 3
+  - id: caac
+    collector: caac
+    url: https://www.acquisition.gov/caac-letters
+    kind: CAAC letter
+    section: overhaul
+    read: true
+    watch: true
+    min_items: 50
+  - id: omb_memos
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/
+    kind: OMB memorandum
+    section: other
+    read: true
+    watch: true
+    include_titles: "acqui|procure|contract|\\bfar\\b|supplier|buy"
+    min_items: 30
+  - id: omb_news
+    collector: wh_news
+    url: https://www.whitehouse.gov/omb/news/
+    kind: OMB news
+    section: other
+    read: true
+    include_titles: "acqui|procure|contract|\\bfar\\b|supplier|buy"
+    min_items: 5
+  - id: fr
+    collector: fr
+    agencies: [general-services-administration, federal-procurement-policy-office, federal-acquisition-regulation-system]
+    lookback_days: 200
+    kind: Federal Register
+    section: other
+    read: true
+    # GSA also publishes property management and travel documents; they stay, below the overhaul
+    min_items: 5
+  - id: acq_rss
+    collector: rss
+    url: https://www.acquisition.gov/rss.xml
+    kind: Acquisition.gov update
+    section: other
+    read: true
+    min_items: 5
+  # ---- other acquisition sources ---------------------------------------------------------------
+  - id: gsa_letters
+    collector: gsa_policy
+    url: https://www.gsa.gov/policy-regulations/policy/acquisition-policy/acquisition-policy-library-and-resources
+    kind: GSA acquisition letter or class deviation
+    section: other
+    read: true
+    min_items: 10
+  - id: gsa_news
+    collector: gsa_news
+    url: https://www.gsa.gov/about-gsa/newsroom/news-releases
+    kind: GSA news release
+    section: other
+    read: true
+    min_items: 5
+  - id: fedramp_notices
+    collector: rss
+    url: https://www.fedramp.gov/notices/rss.xml
+    kind: FedRAMP notice
+    section: other
+    read: true
+    min_items: 5
+  - id: fedramp_changelog
+    collector: rss
+    url: https://www.fedramp.gov/changelog/rss.xml
+    kind: FedRAMP changelog
+    section: other
+    read: false
+    shared_link: true     # every entry links the same page, so entries are told apart by their id
+    min_items: 20
+  - id: gsaig_news
+    collector: rss
+    url: https://www.gsaig.gov/news/feed
+    kind: GSA Inspector General news
+    section: other
+    read: false
+    min_items: 3
+  - id: gsaig_reports
+    collector: rss
+    url: https://www.gsaig.gov/reports/feed
+    kind: GSA Inspector General report
+    section: other
+    read: false
+    min_items: 3

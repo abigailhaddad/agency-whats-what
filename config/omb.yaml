@@ -1,0 +1,97 @@
+name: "OMB what's what"          # also the Buttondown tag, exactly
+site: https://omb-whats-what.abigailhaddad.com/
+repo: https://github.com/abigailhaddad/agency-whats-what
+how: https://github.com/abigailhaddad/agency-whats-what#readme
+cloudflare_project: omb-whats-what
+description: >-
+  A weekly digest of new documents from the Office of Management and Budget (Statements of Administration Policy,
+  memoranda, bulletins, circulars, the Compliance Supplement, supplementals and rescissions, reports to Congress, news
+  and Federal Register documents), with headlines written and passages picked by Claude. A script checks that each
+  quote is in the original on the page cited; it does not check that the right passages were picked, so read the
+  source. Unofficial; not affiliated with OMB.
+
+# Items dated on or after this day are reported even though they were already listed when the baseline was taken.
+new_since: "2026-11-30"
+first_scheduled_run: "2026-12-14"
+
+# Used only in the model prompts (not shown to readers)
+publisher: "the U.S. Office of Management and Budget (OMB)"
+reader: "a federal management and budget policy analyst"
+speaker: "OMB"
+
+sections:
+  - {id: main, heading: ""}
+comments_after: main
+comment_list_cap: 20
+comment_types: [Rule, Proposed Rule, Notice]
+email_list_cap: 15
+
+# Titles that get one line instead of a read
+routine_titles: "regulatory agenda|agenda of federal regulations|unified agenda|privacy act of 1974|performance review board|sunshine act|closed meeting|public meeting"
+
+sources:
+  - id: sap
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/legislative/statements-of-administration-policy/
+    kind: Statement of Administration Policy
+    read: true
+    watch: false
+    min_items: 100
+  - id: memos
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/
+    kind: OMB memorandum
+    read: true
+    watch: true
+    min_items: 30
+  - id: bulletins
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/bulletins/
+    kind: OMB bulletin
+    read: true
+    watch: true
+    min_items: 1
+  - id: circulars
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/circulars/
+    kind: OMB circular
+    read: false
+    watch: true
+    min_items: 6
+  - id: compliance
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/compliance-supplement/
+    kind: Compliance Supplement
+    title_prefix: "Compliance Supplement: "
+    read: false
+    watch: true
+    min_items: 20
+  - id: supplementals
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/legislative/supplementals-amendments-and-releases/
+    kind: Supplementals, amendments and rescissions
+    read: true
+    watch: true
+    min_items: 3
+  - id: reports_to_congress
+    collector: wh_files
+    url: https://www.whitehouse.gov/omb/information-resources/legislative/reports-to-congress/
+    kind: OMB report to Congress
+    read: true
+    watch: true
+    min_items: 1
+  - id: news
+    collector: wh_news
+    url: https://www.whitehouse.gov/omb/news/
+    kind: OMB news
+    read: true
+    min_items: 5
+  - id: fr
+    collector: fr
+    agencies: [management-and-budget-office, federal-procurement-policy-office]
+    lookback_days: 200
+    kind: Federal Register
+    read: true
+    # Paperwork Reduction Act notices are covered elsewhere. The number dropped is in the collect report.
+    exclude_titles: "information collection|submission for omb review|paperwork reduction act|proposed collection|comment request"
+    min_items: 5

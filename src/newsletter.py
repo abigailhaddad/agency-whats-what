@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""A week's digest as an email: headlines and document links, no quotes, no model calls.
+
+    python src/newsletter.py --topic omb 2026-12-14 --mode dry-run|draft|send [--example] [--preview-to a@b] [--out out]
+
+Built from the published digests/<topic>/<date>.md; each email stands alone. A list cut by the email's cap says
+"N of M shown". A send is held (draft saved, exit 3) when the digest run had problems.
+"""
+import argparse
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from settings import TOPICS, Settings  # noqa: E402
+
+DOC = re.compile(r"^(?:- )?\[(?P<title>.+)\]\((?P<url>https?://[^)\s]+)\) \((?P<kind>[^()]+), (?P<date>(?:first seen )?\d{4}-\d{2}-\d{2})\)$")
+COMMENT = re.compile(r"^- \[(?P<title>.+)\]\((?P<url>https?://[^)\s]+)\) \(closes (?P<date>\d{4}-\d{2}-\d{2})\)$")
+STORY = re.compile(r"^### \d+\. (.+)$")
+DATE_IN_TEXT = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\b"
+                          r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b")
+MAX_STORY_DOCS = 6
+
+
+def parse(md: str, S) -> list[dict]:
+    """-> blocks in page order: {kind: section|comments, heading, stories, also, comments, note}"""
+    T, headings = S.text, {s["heading"]: s["id"] for s in S["sections"] if s["heading"]}
+    blocks, block, mode = [], None, None
+
+    def new_block(kind: str, heading: str) -> dict:
+        b = {"kind": kind, "heading": heading, "stories": [], "also": [], "comments": [], "note": ""}
+        blocks.append(b)
+        return b
+
+    for line in md.split("\n"):
+        if line.startswith("## "):
+            h = line[3:]
+            if h == T["comments_heading"]:
+                block, mode = new_block("comments", h), "comments"
+            elif h in headings:
+                block, mode = new_block("section", h), None
+            else:
+                block, mode = None, None
+        elif line.startswith("### "):
+            if block is None or block["kind"] != "section":
+                block = new_block("section", "")
+            m = STORY.match(line)
+            if m:
+                block["stories"].append({"headline": m[1].strip(), "docs": []})
+                mode = "story"
+            else:
+                mode = "also" if line[4:] == T["also_new"] else None
+        elif line.startswith("<details") or line == "---" or line.startswith("**"):
+            block, mode = None, None
+        elif block is not None and mode:
+            if mode == "comments":
+                if c := COMMENT.match(line):
+                    block["comments"].append(c.groupdict())
+                elif line.endswith(" shown."):
+                    block["note"] = line
+            elif d := DOC.match(line):
+                (block["stories"][-1]["docs"] if mode == "story" else block["also"]).append(d.groupdict())
+    return blocks
+
+
+def label(d: dict) -> str:
+    day = date.fromisoformat(d["date"].removeprefix("first seen "))
+    return f"[{d['kind']}, {day:%b} {day.day}]({d['url']})"
+
+
+def _cut(rows: list, cap: int, T: dict) -> tuple[list, list[str]]:
+    if len(rows) <= cap:
+        return rows, []
+    return rows[:cap], [T["shown"].format(shown=cap, total=len(rows)), ""]
+
+
+def build(S, week: str, md: str) -> dict | None:
+    """-> {subject, body}, or None for a week with nothing new."""
+    import topic_mail
+
+    if md.startswith("NOTHING NEW"):
+        return None
+    T, cap = S.text, S["email_list_cap"]
+    blocks = parse(md, S)
+    page = S["site"] + week
+    L, cut_any, first = [], False, True
+    entry = None
+
+    def entry(s: dict) -> str:
+        docs = s["docs"][:MAX_STORY_DOCS]
+        links = " · ".join(label(d) for d in docs)
+        if len(docs) < len(s["docs"]):
+            links += " " + T["shown"].format(shown=len(docs), total=len(s["docs"]))
+        return f"**{s['headline']}** {links}"
+
+    for b in blocks:
+        if b["kind"] == "comments":
+            if not b["comments"]:
+                continue
+            rows, total = b["comments"][:cap], len(b["comments"])
+            if m := re.match(r"\d+ of (\d+) shown", b["note"]):
+                total = int(m[1])
+            L += ["## " + b["heading"], ""]
+            if len(rows) < total:
+                L += [T["shown"].format(shown=len(rows), total=total), ""]
+                cut_any = True
+            L += [T["comment_line"].format(**c) for c in rows] + [""]
+            continue
+        if b["heading"]:
+            L += ["## " + b["heading"], ""]
+        stories = b["stories"]
+        if stories and first:
+            L += ["### " + T["email_top"], "", entry(stories[0]), ""]
+            stories, first = stories[1:], False
+        if stories:
+            L += ["### " + T["email_story_heading"], ""] + [f"- {entry(s)}" for s in stories] + [""]
+        if b["also"]:
+            rows, note = _cut(b["also"], cap, T)
+            cut_any = cut_any or bool(note)
+            L += ["### " + T["also_new"], ""] + note + [f"- {d['title']} ({label(d)})" for d in rows] + [""]
+    if cut_any:
+        L += [T["email_more"].format(url=page), ""]
+    L += [T["email_full"].format(url=page), "", topic_mail.footer(S["how"], S["repo"], claude=True)]
+
+    candidates = [s["headline"] for b in blocks for s in b["stories"]] + [d["title"] for b in blocks for d in b["also"]]
+    headline = next((h for h in candidates[:1] if not DATE_IN_TEXT.search(h)), None) \
+        or next((h for h in candidates if not DATE_IN_TEXT.search(h)), None)   # no dates in subjects
+    subject = (T["email_subject"].format(name=S["name"], headline=headline) if headline
+               else T["email_subject_plain"].format(name=S["name"]))
+    return {"subject": subject, "body": "\n".join(L) + "\n"}
+
+
+def has_items(blocks: list[dict]) -> bool:
+    return any(b["stories"] or b["also"] for b in blocks)
+
+
+def problems(S, md: str, raw: dict) -> list[str]:
+    """Why this digest must not be emailed."""
+    out = list(raw.get("failures") or []) + list((raw.get("synthesis") or {}).get("problems") or [])
+    if raw.get("held"):
+        out.append("the digest run was held")
+    if not md.startswith("NOTHING NEW"):
+        blocks = parse(md, S)
+        unread = set(raw.get("unread") or {})
+        if not has_items(blocks) and set(raw.get("new") or []) != unread:
+            out.append("no items could be read from the digest")
+        if any(not s["docs"] for b in blocks for s in b["stories"]):
+            out.append("a story has no document link")
+        listed = {d["url"] for b in blocks for d in b["also"]} | {d["url"] for b in blocks for s in b["stories"] for d in s["docs"]}
+        lost = set(raw.get("new") or []) - listed - unread
+        if lost:
+            out.append(f"{len(lost)} item(s) in the run are missing from the email, e.g. {sorted(lost)[0]}")
+    return out
+
+
+def main(argv=None) -> int:
+    import topic_mail
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("week")
+    ap.add_argument("--topic", required=True, choices=TOPICS)
+    ap.add_argument("--mode", choices=["dry-run", "draft", "send"], default="dry-run")
+    ap.add_argument("--example", action="store_true")
+    ap.add_argument("--preview-to", action="append")
+    ap.add_argument("--out")
+    a = ap.parse_args(argv)
+    if a.example and a.mode == "send":
+        ap.error("--example never sends")
+    S = Settings(a.topic)
+    md = (S.digests / f"{a.week}.md").read_text(encoding="utf-8")
+    raw_path = S.digests / f"{a.week}.json"
+    raw = json.loads(raw_path.read_text(encoding="utf-8")) if raw_path.exists() else {}
+    llm = topic_mail.LLMCheck()
+    for p in problems(S, md, raw):
+        llm.failed("digest", RuntimeError(p))
+    email = build(S, a.week, md)
+    if email is None or not has_items(parse(md, S)):
+        return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")
+    subject = (S.text["email_example_prefix"] if a.example else "") + email["subject"]
+    if a.out:
+        Path(a.out).mkdir(parents=True, exist_ok=True)
+        (Path(a.out) / "email.md").write_text(f"Subject: {subject}\n\n{email['body']}", encoding="utf-8")
+    try:
+        r = topic_mail.send(S["name"], subject, email["body"], edition=a.week + ("-example" if a.example else ""),
+                            mode=a.mode, preview_to=a.preview_to, llm=llm)
+    except topic_mail.HeldSend as held:
+        print(f"HELD: {held}", file=sys.stderr)
+        return topic_mail.HELD_EXIT
+    print(r)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,57 @@
+name: Websites and RSS feeds
+
+# Publishes every digest on main to each topic's Cloudflare Pages project. Runs after a weekly run that succeeded (a
+# held or failed run commits nothing), on pushes that change digests/ or the builder, and by hand. The email is a
+# separate workflow: a held or failed email never stops this.
+
+on:
+  workflow_run:
+    workflows: ["Weekly OMB what's what", "Weekly FAR overhaul and acquisition rules"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["digests/**/*.md", "src/build_site.py", "config/*.yaml", ".github/workflows/site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        topic: [omb, acquisition]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0   # page dates come from when each digest was first committed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown-it-py==4.3.0 nh3==0.3.7 pyyaml
+      - name: Build the site
+        id: build
+        env:
+          TOPIC: ${{ matrix.topic }}
+        run: |
+          python src/build_site.py --topic "$TOPIC" --out _site
+          python -c "import xml.etree.ElementTree as ET; ET.parse('_site/feed.xml')"
+          echo "project=$(python -c "import sys; sys.path.insert(0,'src'); from settings import Settings; print(Settings('$TOPIC')['cloudflare_project'])")" >> "$GITHUB_OUTPUT"
+          echo "digests=$(find "digests/$TOPIC" -maxdepth 1 -name '*.md' 2>/dev/null | wc -l | tr -d ' ')" >> "$GITHUB_OUTPUT"
+      - name: Deploy to Cloudflare Pages
+        if: ${{ steps.build.outputs.digests != '0' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4.42.0"
+          command: pages deploy _site --project-name=${{ steps.build.outputs.project }} --branch=main

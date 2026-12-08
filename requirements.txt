@@ -1,0 +1,10 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+pypdf==7.0.0
+anthropic==2.6.0
+pydantic==2.14.3
+pdfminer.six==20260107
+markdown-it-py==4.3.0
+nh3==0.3.7
+topic-mail @ git+https://github.com/abigailhaddad/topic-mail@15335284bae4b61bf3212f8d4fb349de39259eed
+pyyaml

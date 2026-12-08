@@ -1,0 +1,105 @@
+{
+ "errors": [],
+ "run": "2026-12-08T04:10:36+00:00",
+ "sources": [
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 202,
+   "listed": 202,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "sap",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 48,
+   "listed": 48,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "memos",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 2,
+   "listed": 2,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "bulletins",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "circulars",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 42,
+   "listed": 42,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "compliance",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "supplementals",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 2,
+   "listed": 2,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "reports_to_congress",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 0,
+   "kept": 10,
+   "listed": 10,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "news",
+   "unchecked": []
+  },
+  {
+   "baseline_run": false,
+   "excluded_by_title": 18,
+   "kept": 20,
+   "listed": 38,
+   "new": 0,
+   "no_longer_listed": 0,
+   "replaced": 0,
+   "source": "fr",
+   "unchecked": []
+  }
+ ]
+}
