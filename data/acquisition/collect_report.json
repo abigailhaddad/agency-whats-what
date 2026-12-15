@@ -1,6 +1,6 @@
 {
  "errors": [],
- "run": "2026-12-08T04:22:33+00:00",
+ "run": "2026-12-15T08:49:13+00:00",
  "sources": [
   {
    "baseline_run": false,
@@ -158,9 +158,9 @@
   {
    "baseline_run": false,
    "excluded_by_title": 0,
-   "kept": 56,
-   "listed": 56,
-   "new": 0,
+   "kept": 60,
+   "listed": 60,
+   "new": 8,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fr",
@@ -193,8 +193,8 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 0,
-   "no_longer_listed": 0,
+   "new": 10,
+   "no_longer_listed": 10,
    "replaced": 0,
    "source": "gsa_news",
    "unchecked": []
@@ -202,9 +202,9 @@
   {
    "baseline_run": false,
    "excluded_by_title": 0,
-   "kept": 22,
-   "listed": 22,
-   "new": 0,
+   "kept": 24,
+   "listed": 24,
+   "new": 2,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fedramp_notices",
@@ -213,9 +213,9 @@
   {
    "baseline_run": false,
    "excluded_by_title": 0,
-   "kept": 105,
-   "listed": 105,
-   "new": 0,
+   "kept": 108,
+   "listed": 108,
+   "new": 3,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fedramp_changelog",
@@ -237,8 +237,8 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 0,
-   "no_longer_listed": 0,
+   "new": 4,
+   "no_longer_listed": 4,
    "replaced": 0,
    "source": "gsaig_reports",
    "unchecked": []

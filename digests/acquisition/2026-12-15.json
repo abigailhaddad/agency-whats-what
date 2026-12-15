@@ -1,0 +1,1625 @@
+{
+ "date": "2026-12-15",
+ "new": [
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25106/information-collection-certified-cost-or-pricing-data-and-data-other-than-certified-cost-or-pricing",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25108/information-collection-place-of-performance",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25109/information-collection-certain-federal-acquisition-regulation-part-36-construction-contract",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25110/information-collection-certain-federal-acquisition-regulation-part-22-labor-requirements",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation",
+  "https://www.federalregister.gov/documents/2026/12/10/2026-25112/information-collection-implementation-of-federal-acquisition-supply-chain-security-act-fascsa-orders",
+  "https://www.federalregister.gov/documents/2026/12/15/2026-25401/federal-travel-regulation-ftr-rescinding-and-removing-ftr-bulletin-23-07",
+  "https://www.fedramp.gov/changelog#177a7927df",
+  "https://www.fedramp.gov/changelog#7b21f1f8c4",
+  "https://www.fedramp.gov/changelog#8da7672f68",
+  "https://www.fedramp.gov/changelog#d2587fc032",
+  "https://www.fedramp.gov/changelog#fd0267eb2e",
+  "https://www.fedramp.gov/notices/0020",
+  "https://www.fedramp.gov/notices/0021",
+  "https://www.fedramp.gov/notices/0022",
+  "https://www.fedramp.gov/notices/0023",
+  "https://www.fedramp.gov/notices/0024",
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-announces-commissioner-appointments-for-pbs-and-fas-11042026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-anthropic-reach-onegov-agreement-on-discounted-consumptionbased-pricing-10272026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-breaks-ground-on-highly-anticipated-courthouse-10212026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-dhs-launch-everify-enforcement-effort-with-white-house-11192026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-launches-sweeping-fraud-audit-of-nearly-700-federal-contractors-in-collabora-10212026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-secures-215-million-to-relocate-department-of-energy-and-advance-southwest-11182026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-seeks-industry-input-on-innovative-solutions-for-fraud-prevention-11252026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026",
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026",
+  "https://www.gsaig.gov/content/environmental-safety-fire-protection-and-occupational-safety-and-health-deficiencies-exist",
+  "https://www.gsaig.gov/content/implementation-review-corrective-action-plan-gsa-not-monitoring-data-access-card-readers",
+  "https://www.gsaig.gov/content/implementation-review-corrective-action-plan-multiple-award-schedule-contracts-offered",
+  "https://www.gsaig.gov/content/independent-auditors-report-us-general-services-administrations-financial-statements-2",
+  "https://www.gsaig.gov/content/pbs-needs-address-fire-safety-asbestos-management-and-long-standing-building-deficiencies",
+  "https://www.gsaig.gov/content/semiannual-report-congress-april-1-2026-september-30-2026",
+  "https://www.gsaig.gov/news/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid"
+ ],
+ "old": [],
+ "comments": [],
+ "unchecked": [
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-3.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 3"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-4.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 4"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-5.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 5"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-6.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/NLRB_RFO_%20Deviation_Parts-6.pdf",
+   "title": "National Labor Relations Board (NLRB): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-7.pdf",
+   "title": "Federal Communications Commission (FCC): class deviation, FAR Part 7"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 10"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/IBWC_RFO_Deviation_Part-15.pdf",
+   "title": "International Boundary and Water Commission (IBWC): class deviation, FAR Part 15"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OMBEOP_RFO_Deviation_Part-16.pdf",
+   "title": "Office of Management and Budget (OMB): class deviation, FAR Part 16"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf",
+   "title": "Social Security Administration (SSA): class deviation, FAR Part 18 and 39"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_34.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 34"
+  },
+  {
+   "url": "https://login.staging.acquisition.gov/sites/default/files/page_file_uploads/SEC_RFO_Deviation_Part-9and42.pdf",
+   "title": "Securities and Exchange Commission (SEC): class deviation, FAR Part 42"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-48.pdf",
+   "title": "Department of the Interior (DOI): class deviation, FAR Part 48"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-49.pdf",
+   "title": "Department of the Interior (DOI): class deviation, FAR Part 49"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 53"
+  }
+ ],
+ "unread": {},
+ "results": {
+  "https://www.fedramp.gov/notices/0024": {
+   "findings": {
+    "plain_summary": "FedRAMP announced the initial pilot availability of its Cloud Authorization Management Framework, which sets up a separate agency Cloud Service Authorization process for using external cloud services. FedRAMP says it will work with at least 5 agencies starting in January 2027, release supplemental templates by the first week of January 2027, and finalize materials with OMB approval by July or August 2027.",
+    "items": [
+     {
+      "headline": "FedRAMP plans to pilot the framework with at least 5 agencies starting January 2027",
+      "what_changes": "Beginning in January 2027, FedRAMP will work directly with agencies to pilot the framework and supplemental materials. Its goal is at least 5 different agencies completing an agency authorization to operate for a federal information system that uses an external cloud service, coordinated through the Agency Liaison Program.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "In January 2027, FedRAMP will begin working directly with agencies to pilot the Cloud Authorization Management Framework and supplemental materials. Our goal is to collaborate with at least 5 different agencies as they complete an agency authorization to operate for a federal information system that uses an external cloud service.",
+      "page": 1,
+      "section": "The Agency Cloud Use Pilot"
+     },
+     {
+      "headline": "The framework creates a new agency Cloud Service Authorization separate from the system ATO and the provider's FedRAMP Certification",
+      "what_changes": "The framework defines an agency Cloud Service Authorization process for assessing and authorizing use of a cloud service, consistent with NIST guidance. It is described as separate from both the agency information system Authorization to Operate and the cloud service provider's FedRAMP Certification, and is designed to document the assessment and authorization requirements for using the external service.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The Cloud Authorization Management Framework defines a new agency Cloud Service Authorization process for assessing and authorizing the use of a cloud service, consistent with NIST guidance, that is separate from the agency information system Authorization to Operate (ATO) and the cloud service provider’s FedRAMP Certification.",
+      "page": 1,
+      "section": "The FedRAMP Cloud Authorization Management Framework"
+     },
+     {
+      "headline": "FedRAMP plans to finalize the materials with OMB approval by July or August 2027",
+      "what_changes": "FedRAMP's current plan is to finalize the framework and supplemental materials with formal OMB approval in July or August 2027. It anticipates OMB will release additional guidance for agencies during or shortly after that process.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The current plan is to finalize these materials, with formal approval from OMB, by July or August 2027. We anticipate OMB will release additional guidance for agencies during or shortly after this process.",
+      "page": 1,
+      "section": "The Agency Cloud Use Pilot"
+     },
+     {
+      "headline": "FedRAMP says templates, policies and worksheets are not yet available and will be posted by the first week of January 2027",
+      "what_changes": "Supplemental materials are not available at the time of the notice. They include policy templates, Cloud Service Authorization templates (human- and machine-readable), a Cloud Default Customer Responsibility Workbook, and a prototype Cloud Security Capabilities Worksheet.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "These materials are not available at the time of this notice but will be shared publicly by the first week of January 2027.",
+      "page": 1,
+      "section": "Supplemental Materials"
+     },
+     {
+      "headline": "The framework is an 18-page pilot edition that supplements the NIST Risk Management Framework",
+      "what_changes": "FedRAMP describes the 2026 pilot edition as 18 pages, available in web and PDF versions, with a structured plaintext version for AI agents. It supplements the NIST Risk Management Framework by indicating specific actions agencies can take when building systems that use external cloud services.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "This framework supplements the NIST Risk Management Framework by indicating specific actions agencies can take while building agency information systems that use external cloud services to process federal information.",
+      "page": 1,
+      "section": "The FedRAMP Cloud Authorization Management Framework"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 4218,
+    "output_tokens": 1423
+   },
+   "cost_usd": 0.0113,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-anthropic-reach-onegov-agreement-on-discounted-consumptionbased-pricing-10272026": {
+   "findings": {
+    "plain_summary": "GSA announced an expanded OneGov agreement with Anthropic giving government buyers a 40% discount on token-based usage of Claude models available to the government, with no minimum orders. The release also says OneGov has generated more than $1.8 billion in savings and that GSA will renew expiring agreements where appropriate.",
+    "items": [
+     {
+      "headline": "GSA says the Anthropic deal offers no minimum purchase, so agencies pay only for what they use",
+      "what_changes": "Under the expanded OneGov agreement, agencies pay only for what they use, and no minimum purchase is required. GSA describes this as part of OneGov's move toward consumption-based pricing that scales with actual use.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "No minimum orders:\nagencies pay only for what they use, with no minimum purchase required.",
+      "page": 1,
+      "section": "Participating governments now have access to"
+     },
+     {
+      "headline": "GSA extends the Anthropic pricing to legislative and judicial branches and to state, local and tribal governments, through direct, reseller and cloud channels",
+      "what_changes": "The release says access covers federal executive, legislative and judicial entities, plus state, local and tribal governments. Buyers can order directly, through resellers, and on major cloud platforms.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Broad eligibility and multiple ordering paths: access for federal (executive, legislative, and judicial), state, local, and tribal governments -available directly, through resellers, and on major cloud platforms.",
+      "page": 1,
+      "section": "Broad eligibility and multiple ordering paths"
+     },
+     {
+      "headline": "GSA says OneGov has produced more than $1.8 billion in savings, about $1.6 billion from super intelligence agreements, and it will renew expiring offers where appropriate",
+      "what_changes": "GSA reports the OneGov strategy has generated more than $1.8 billion in savings since inception, including approximately $1.6 billion through its super intelligence agreements. It says that as offers expire it will renew agreements where appropriate and work to ensure continued access to critical tools.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "As offers expire, GSA will renew agreements where appropriate and work to ensure continued access to critical tools while delivering the best value for taxpayers.",
+      "page": 1,
+      "section": "Body of release"
+     },
+     {
+      "headline": "GSA says the 40% discount applies to token-based usage across Claude models, including FedRAMP-authorized environments for sensitive unclassified work",
+      "what_changes": "The 40% discount applies to token-based usage across Claude models available to the government. GSA says this includes FedRAMP-authorized environments used for sensitive unclassified work.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "40% discount on token-based usage across Claude models available to the government, including\nFedRAMP\n-authorized environments for sensitive unclassified work.",
+      "page": 1,
+      "section": "Discounted, consumption-based access"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3056,
+    "output_tokens": 982
+   },
+   "cost_usd": 0.008,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026": {
+   "findings": {
+    "plain_summary": "GSA issued a Request for Information and draft Request for Proposals seeking private partners for a long-term lease to redevelop the Wilbur Wright Federal Building at 600 Independence Avenue SW, while saying it secured $215 million to move the Department of Energy out of the Forrestal Building. An Industry Day is set for December 10, 2026, and comments are open until January 14, 2027.",
+    "items": [
+     {
+      "headline": "GSA issued an RFI and draft RFP seeking a private partner for a long-term lease of the Wilbur Wright Federal Building.",
+      "what_changes": "GSA is seeking private-sector partners to redevelop 600 Independence Avenue SW through a long-term lease. The proposed lease could consider residential, hospitality, or a mix of the two uses with shared amenities, including ancillary commercial uses.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The solicitation seeks private-sector partners to reimagine and redevelop the property through a long-term lease opportunity, attracting private-sector investment to reignite the surrounding neighborhood as a more active, connected, and vibrant destination.",
+      "page": 1,
+      "section": "Wilbur Wright Federal Building RFI and draft RFP"
+     },
+     {
+      "headline": "GSA says it will retain ownership of the Wilbur Wright building under Section 111 of the National Historic Preservation Act.",
+      "what_changes": "GSA states it will keep ownership of the building after its redevelopment, rather than selling it, and will preserve its historic character as a National Register listed property.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Under Section 111 of the National Historic Preservation Act, GSA will retain ownership of the Wilbur Wright Federal Building after its transformation into a landmark redevelopment, while preserving the building’s historic character as a National Register listed property.",
+      "page": 1,
+      "section": "Ownership and historic preservation"
+     },
+     {
+      "headline": "GSA set an Industry Day for December 10, 2026, and a comment deadline of January 14, 2027.",
+      "what_changes": "Industry Day attendees will be able to tour the property and learn about the opportunity in person. Comments on the RFI and draft RFP are open until January 14, 2027.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "An in-person Industry Day will be held on December 10, 2026. During the Industry Day, attendees will have the ability to tour the property and gain insights into the opportunity.",
+      "page": 1,
+      "section": "Industry Day and comment period"
+     },
+     {
+      "headline": "GSA says it secured $215 million to relocate the Department of Energy from the Forrestal Building.",
+      "what_changes": "GSA describes the funding as a step toward transforming the corridor connecting the National Mall to the Southwest waterfront.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "GSA recently secured $215 million to relocate the Department of Energy from the underutilized James V. Forrestal Building, a pivotal step toward transforming one of Washington’s most significant corridors connecting the National Mall to the Southwest waterfront.",
+      "page": 1,
+      "section": "Forrestal Building relocation"
+     },
+     {
+      "headline": "GSA cites the Southeast Federal Center Public-Private Development Act of 2000 and the Navy Yard/Wharf area as precedent.",
+      "what_changes": "GSA says the 2000 Act gave it authority to partner with the private sector on underutilized federal property along the Anacostia waterfront, and describes the resulting 48-acre destination as including 3,400 residential units and 2 million square feet of office space.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Through the Southeast Federal Center Public-Private Development Act of 2000, Congress empowered GSA by granting authority to partner with the private sector to reposition underutilized federal property along the Anacostia waterfront.",
+      "page": 1,
+      "section": "Background authority and precedent"
+     },
+     {
+      "headline": "GSA says it is leading a coalition seeking full Federal Buildings Fund access and a higher prospectus threshold.",
+      "what_changes": "GSA says it is advocating, with every cabinet agency and many federal leaders, to raise the prospectus threshold from $4.109 million to $75 million, citing nearly $50 billion in delinquent maintenance.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of every cabinet agency and many federal leaders urgently advocating for full Federal Buildings Fund access and raising the prospectus threshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3823,
+    "output_tokens": 1562
+   },
+   "cost_usd": 0.0116,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-announces-commissioner-appointments-for-pbs-and-fas-11042026": {
+   "findings": {
+    "plain_summary": "GSA announced on November 4, 2026 that Mark S. Weiss, an Executive Vice Chairman at Cushman & Wakefield, will be Commissioner of the Public Buildings Service and Jennifer M. Hill, who joined GSA in February 2026 as an advisor to the Administrator, will be Commissioner of the Federal Acquisition Service. The release gives their backgrounds and agency portfolio figures, and the boilerplate describes GSA's push for full Federal Buildings Fund access and a higher prospectus threshold.",
+    "items": [
+     {
+      "headline": "GSA says it is leading a coalition of every cabinet agency to seek a prospectus threshold increase from $4.109 million to $75 million.",
+      "what_changes": "The 'About GSA' boilerplate says GSA is leading a coalition of every cabinet agency and many federal leaders to advocate for full Federal Buildings Fund access and a higher prospectus threshold. GSA cites nearly $50 billion in delinquent maintenance as the reason. The release describes advocacy only, not an enacted change.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of every cabinet agency and many federal leaders urgently advocating for full Federal Buildings Fund access and raising the prospectus threshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     },
+     {
+      "headline": "GSA named Jennifer M. Hill, a former Bank of America Merrill Lynch CFO who joined GSA in February 2026, as FAS Commissioner.",
+      "what_changes": "Hill had worked at GSA as an advisor to Administrator Forst, partnering with FAS leadership on procurement consolidation and streamlined processes. She says her aim is to execute the Administrator's vision to 'buy smarter, move faster, and reduce fraud.'",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Jennifer M. Hill joined GSA in February 2026 as an advisor to Administrator Forst, where she partnered with FAS leadership to improve government operations through procurement consolidation, streamlined processes, and more strategic use of the federal government’s purchasing power.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA named Mark S. Weiss, a Cushman & Wakefield Executive Vice Chairman with 42 years in commercial real estate, as PBS Commissioner.",
+      "what_changes": "Weiss will lead the Public Buildings Service, which GSA says owns and leases approximately 8,500 assets totaling nearly 360 million square feet. He said PBS will continue to advance the Trump-Vance Administration's objectives.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "PBS owns and leases approximately 8,500 assets totaling nearly 360 million square feet, including office buildings, courthouses, land ports of entry, and historic federal properties.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA says FAS oversees more than $125 billion in business volume with about 16,000 companies and serves more than 80 federal agencies.",
+      "what_changes": "The release describes the scale of the FAS portfolio Hill will lead, including procurement, technology, fleet, travel, and charge card solutions.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Through FAS, GSA oversees more than $125 billion in business volume with approximately 16,000 companies.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3704,
+    "output_tokens": 1149
+   },
+   "cost_usd": 0.0094,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-launches-sweeping-fraud-audit-of-nearly-700-federal-contractors-in-collabora-10212026": {
+   "findings": {
+    "plain_summary": "GSA and SBA announced that GSA will audit federal contracts held by 689 firms that SBA suspended from the 8(a) Business Development Program, with suspected fraud to be referred to the GSA Inspector General and the Department of Justice. The release also cites GSA's broader fraud-detection figures since August and a push to raise the prospectus threshold.",
+    "items": [
+     {
+      "headline": "GSA will audit contracts of 689 firms SBA suspended from the 8(a) program and refer suspected fraud to the IG and DOJ",
+      "what_changes": "GSA says it will examine the federal contracts of the 689 firms and refer suspected fraud to the Office of Inspector General and the Department of Justice. SBA's assessment found that the firms had not demonstrated compliance yet received contracts with a collective ceiling of $5.5 billion.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "GSA will examine the noncompliant businesses’ federal contracts and refer suspected fraud to the Office of Inspector General and the Department of Justice.",
+      "page": 1,
+      "section": "News release body"
+     },
+     {
+      "headline": "GSA says it has identified more than $13 billion in potential fraud since August, including $1.2 billion with HHS",
+      "what_changes": "The release describes the 8(a) audits as part of a wider GSA procurement-fraud detection effort. It says the effort has identified over $13 billion in potential fraud since August, $1.2 billion of it in coordination with the Department of Health and Human Services, and contributed to Onur Simsek's placement on the FBI's Most Wanted Fraudsters list.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The audits are part of GSA's unprecedented effort to detect procurement fraud. Since August, the agency has identified more than $13 billion in potential fraud, including $1.2 billion in coordination with the Department of Health and Human Services.",
+      "page": 1,
+      "section": "News release body"
+     },
+     {
+      "headline": "GSA Administrator says the agency will pursue every dollar owed to taxpayers from the audited firms",
+      "what_changes": "Administrator Edward C. Forst states that GSA will refer suspected fraud to the Department of Justice and pursue every dollar owed to taxpayers. The release gives no audit timeline, process, or contract-level consequences such as termination or debarment.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "We will refer suspected fraud to the Department of Justice and pursue every dollar owed to taxpayers.",
+      "page": 1,
+      "section": "News release body"
+     },
+     {
+      "headline": "GSA says it is leading a coalition of cabinet agencies seeking full Federal Buildings Fund access and a higher prospectus threshold",
+      "what_changes": "The boilerplate says GSA is leading a coalition of every cabinet agency and many federal leaders advocating for full Federal Buildings Fund access. It also says the coalition wants the prospectus threshold raised from $4.109 million to $75 million, to address nearly $50 billion in delinquent maintenance.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of every cabinet agency and many federal leaders urgently advocating for full Federal Buildings Fund access and raising the prospectus threshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3432,
+    "output_tokens": 1053
+   },
+   "cost_usd": 0.0087,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.federalregister.gov/documents/2026/12/15/2026-25401/federal-travel-regulation-ftr-rescinding-and-removing-ftr-bulletin-23-07": {
+   "findings": {
+    "plain_summary": "GSA is rescinding and removing FTR Bulletin 23-07 on premium class travel reporting, saying it became obsolete when GSA eliminated the annual reporting requirement in FTR Part 300-70, Subpart B during its complete FTR revision. GSA says agencies must keep overseeing First Class and Business Class travel approvals and that it may restore the reporting requirement later.",
+    "items": [
+     {
+      "headline": "GSA says agencies must keep rigorously overseeing First Class and Business Class travel approvals even without the report",
+      "what_changes": "GSA states that agencies should not read the end of the report as a relaxation of policy or oversight. Agencies must continue ensuring all First Class and Business Class travel requests are properly authorized and comply with existing FTR requirements, including justification and the approval hierarchy.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Agencies must continue in their oversight role, rigorously ensuring that all requests for First Class and Business Class travel are properly authorized and fully comply with existing FTR requirements, including the necessary justification and approval hierarchy.",
+      "page": 82790,
+      "section": "Future Oversight and Guidance"
+     },
+     {
+      "headline": "GSA cites first-class spending under 0.2 percent of federal transportation spending as justification for ending the annual report",
+      "what_changes": "GSA says that after a comprehensive review it eliminated the reporting requirement, citing data from the last five fiscal years showing first-class expenditures consistently below 0.2 percent of total federal transportation spending. It also says agency managers have strengthened internal controls on authorizing and approving premium travel.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Data from the last five fiscal years shows that expenditures for first-class accommodations have consistently accounted for less than 0.2 percent of total Federal transportation spending.",
+      "page": 82790,
+      "section": "Background"
+     },
+     {
+      "headline": "GSA reserves the right to restore premium travel reporting through a later FTR revision",
+      "what_changes": "GSA says it is discontinuing the data collection for the foreseeable future but may re-establish the reporting obligations at its discretion. It says it may restore them to the FTR by a subsequent regulatory revision if travel expenditure trends or administrative needs warrant heightened oversight.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Furthermore, GSA maintains the prerogative to re-establish these reporting obligations at its discretion.",
+      "page": 82790,
+      "section": "Future Oversight and Guidance"
+     },
+     {
+      "headline": "GSA ties the bulletin's removal to its Executive Order 14192 deregulation-driven overhaul of the FTR",
+      "what_changes": "GSA says E.O. 14192 (January 31, 2025) led it to undertake a complete revision of the FTR, which eliminated the annual premium class travel report. Bulletin 23-07 became obsolete after the revision of Part 300-70, Subpart B, so GSA is removing it from its website, with an applicability date of December 15, 2026.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "FTR Bulletin 23-07 became obsolete following the revision of FTR Part 300-70, Subpart B; therefore, GSA is rescinding and removing the bulletin from its website.",
+      "page": 82790,
+      "section": "Background"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3330,
+    "output_tokens": 1122
+   },
+   "cost_usd": 0.0089,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026": {
+   "findings": {
+    "plain_summary": "GSA issued a Request for Information and draft Request for Proposals seeking a private partner for a long-term lease to redevelop the Wilbur Wright Federal Building at 600 Independence Avenue SW, and said it secured $215 million to relocate the Department of Energy from the Forrestal Building. The release sets an Industry Day for December 10, 2026 and a comment deadline of January 14, 2027, as part of a broader Southwest D.C. redevelopment vision.",
+    "items": [
+     {
+      "headline": "GSA issued an RFI and draft RFP seeking a private partner to redevelop the Wilbur Wright Federal Building through a long-term lease.",
+      "what_changes": "GSA is seeking private-sector partners to reimagine and redevelop 600 Independence Avenue SW through a long-term lease. The proposed lease could consider residential, hospitality, or a mix of the two uses with shared amenities, including ancillary commercial uses.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "The solicitation seeks private-sector partners to reimagine and redevelop the property through a long-term lease opportunity, attracting private-sector investment to reignite the surrounding neighborhood as a more active, connected, and vibrant destination.",
+      "page": 1,
+      "section": "Wilbur Wright Federal Building RFI and draft RFP"
+     },
+     {
+      "headline": "GSA set an Industry Day for December 10, 2026 and a January 14, 2027 deadline for comments on the RFI and draft RFP.",
+      "what_changes": "GSA will hold an in-person Industry Day on December 10, 2026, where attendees can tour the property. Comments on the RFI and draft RFP are open until January 14, 2027.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "An in-person Industry Day will be held on December 10, 2026. During the Industry Day, attendees will have the ability to tour the property and gain insights into the opportunity.",
+      "page": 1,
+      "section": "Industry Day and comment period"
+     },
+     {
+      "headline": "GSA says it will keep ownership of the Wilbur Wright Federal Building under Section 111 of the National Historic Preservation Act.",
+      "what_changes": "GSA states it will retain ownership of the building after its redevelopment, while preserving its historic character as a National Register listed property. The arrangement is a lease, not a sale.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Under Section 111 of the National Historic Preservation Act, GSA will retain ownership of the Wilbur Wright Federal Building after its transformation into a landmark redevelopment, while preserving the building’s historic character as a National Register listed property.",
+      "page": 1,
+      "section": "Ownership and historic preservation"
+     },
+     {
+      "headline": "GSA says it secured $215 million to relocate the Department of Energy out of the Forrestal Building.",
+      "what_changes": "GSA describes the funding as a step toward transforming the corridor connecting the National Mall to the Southwest waterfront. The release does not give a relocation timeline.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "GSA recently secured $215 million to relocate the Department of Energy from the underutilized James V. Forrestal Building, a pivotal step toward transforming one of Washington’s most significant corridors connecting the National Mall to the Southwest waterfront.",
+      "page": 1,
+      "section": "Forrestal Building relocation"
+     },
+     {
+      "headline": "GSA is advocating to raise the prospectus threshold from $4.109 million to $75 million and for full Federal Buildings Fund access.",
+      "what_changes": "In its boilerplate, GSA says it is leading a coalition of every cabinet agency and many federal leaders seeking full Federal Buildings Fund access and a higher prospectus threshold, citing nearly $50 billion in delinquent maintenance.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of\nevery cabinet agency and many federal leaders\nurgently advocating for full Federal Buildings Fund access and raising the\nprospectus\nthreshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     },
+     {
+      "headline": "GSA cites the Southeast Federal Center Public-Private Development Act of 2000 as precedent for partnering with private developers.",
+      "what_changes": "GSA says Congress gave it authority to partner with the private sector on underutilized federal property along the Anacostia waterfront, which helped create the Navy Yard neighborhood and a 48-acre mixed-use destination.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Through the Southeast Federal Center Public-Private Development Act of 2000, Congress empowered GSA by granting authority to partner with the private sector to reposition underutilized federal property along the Anacostia waterfront.",
+      "page": 1,
+      "section": "Background"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3823,
+    "output_tokens": 1647
+   },
+   "cost_usd": 0.0121,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.fedramp.gov/notices/0023": {
+   "findings": {
+    "plain_summary": "FedRAMP announced a 20x Class D Cloud-Hosted Pilot running January to June 2027, limited to 10 cloud services that have already applied for Class C certification, and responded to public comments on RFC-0036. It says it will split some Key Security Indicators, add post-quantum cryptography indicators, and likely make 4-hour metrics collection a SHOULD rule, while pilot rules will be published only in machine-readable form on GitHub.",
+    "items": [
+     {
+      "headline": "FedRAMP will accept only 10 cloud services into the Class D pilot and warns participants they will have to redo work for full certification",
+      "what_changes": "The pilot is limited to 10 cloud services chosen from Pilot Proposals, and only providers that have applied for Class C with a complete, reviewable package can qualify. FedRAMP warns participants they will need to redo work after the pilot to get a full certification, noting that only a small number of 20x Phase 1 and 2 participants have earned one.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Cloud services should only consider participation in the pilot with the awareness that they will need to redo work after the pilot to obtain a full certification - only a small number of FedRAMP 20x Phase 1 and Phase 2 participants have earned a full FedRAMP 20x Certification at this time due to additional rules and requirements developed during the pilot.",
+      "page": 1,
+      "section": "Timelines, Eligibility, Pilot Proposals, and Participation"
+     },
+     {
+      "headline": "FedRAMP says non-participants can seek Class D as early as August or September 2027 without redoing work",
+      "what_changes": "FedRAMP plans to release formal Class D rules by the end of July 2027, mostly based on Class C. Providers outside the pilot can earn Class C, then submit a delta assessment for Class D once the rules are final, and FedRAMP says they will not have to redo work based on pilot outcomes.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "It is reasonable to expect that cloud services that are not actively included in the pilot will be able to obtain a FedRAMP 20x Class D Certification as early as August or September of 2027.",
+      "page": 1,
+      "section": "Following the Pilot and Participating Outside It"
+     },
+     {
+      "headline": "FedRAMP will publish pilot rules only in machine-readable JSON on GitHub, and they are not yet final",
+      "what_changes": "The pilot rules will not be available in a human-readable format but only as an overlay named \"20x-phase4-pilot-rules.json\" in the FedRAMP Rules repository on GitHub. FedRAMP is still coordinating changes tied to recent infosec and cryptography events; it expects finalization before the December holidays but it may slip into early January.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The pilot rules will not be available in a human-readable format, but will instead only be made available in a machine-readable format directly from the FedRAMP Rules repository on GitHub.",
+      "page": 1,
+      "section": "The Pilot Rules"
+     },
+     {
+      "headline": "FedRAMP plans three new post-quantum cryptography Key Security Indicators and a rewritten PQS rule",
+      "what_changes": "FedRAMP anticipates new Key Security Indicators on monitoring cryptographic methods, how quickly they can be replaced, and how much cryptography is post-quantum or post-quantum resistant. The proposed CMU-CSO-PQS rule will likely be rewritten into a generic rule requiring awareness of all cryptographic methods and their post-quantum status; these rules are not final.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The proposed CMU-CSO-PQS Post-Quantum Cryptography Status rule will likely be rewritten into a generic rule that requires maintaining awareness of all cryptographic methods used and their post-quantum status.",
+      "page": 1,
+      "section": "Post-Quantum Cryptography Reporting"
+     },
+     {
+      "headline": "FedRAMP does not expect to require excess cryptography detail in the certification package but providers may have to give it to agencies on request",
+      "what_changes": "After comments that cryptography details are sensitive, FedRAMP said it concurs and will limit what it requires in the package to information that can be responsibly shared. It expects providers may need to supply further details to agencies on request depending on their contracts.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "We do not anticipate requiring that any excess detail about cryptographic methods be included in the FedRAMP Certification Package, however we do expect that cloud service providers will need to supply this information to agencies upon request depending on the contracts they have in place with that agency.",
+      "page": 1,
+      "section": "Post-Quantum Cryptography Reporting"
+     },
+     {
+      "headline": "FedRAMP will likely make the 4-hour KSI metrics collection a SHOULD rule for the pilot",
+      "what_changes": "In response to comments on the burden of collecting and logging metrics every 4 hours, FedRAMP said this requirement and related Class D KSI reporting and timing requirements will most likely be written as SHOULD rules for the initial pilot. It will adjust them based on real-world results.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "This particular requirement, along with any related reporting and timing requirements for Key Security Indicators for Class D, will therefore most likely be written as a SHOULD rule for the initial pilot and adjusted based on real-world circumstances and benefits.",
+      "page": 1,
+      "section": "Concerns about 4 Hour Metrics Collection for KSIs"
+     },
+     {
+      "headline": "FedRAMP will build a direct migration path for existing Rev5 Class D providers to 20x Class D",
+      "what_changes": "After Rev5 Class D providers objected to the requirement to hold a Class C certification first, FedRAMP said it will develop a path letting them migrate directly and entirely to 20x Class D. It will coordinate with trade associations and providers during Phase 4 as a secondary initiative.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "FedRAMP understands these concerns and will address them by developing a specific path that allows existing FedRAMP Rev5 Class D Certified cloud service offering to migrate directly and entirely to FedRAMP 20x Class D.",
+      "page": 1,
+      "section": "Progressive Certification to Class D"
+     },
+     {
+      "headline": "FedRAMP will split the monitoring-suitability KSI into at least two, possibly three, indicators",
+      "what_changes": "Following consistent comments, FedRAMP will separate the indicator covering machine-based and non-machine-based information resources into at least 2 and possibly 3 Key Security Indicators in the pilot rules.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "In the pilot rules, FedRAMP will separate this into at least 2, possibly 3 different Key Security Indicators for monitoring the suitability of different types of information resources.",
+      "page": 1,
+      "section": "Monitoring Humans vs AI Separately"
+     },
+     {
+      "headline": "FedRAMP declines to change vulnerability reporting rules over ephemeral-resource spam concerns",
+      "what_changes": "FedRAMP said it does not plan to change the proposed Vulnerability Evaluation and Reporting rules, pointing to VER-EVA-GRV, which strongly encourages providers to group vulnerabilities logically. It said providers should not be supplying thousands of ephemeral container vulnerabilities.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "FedRAMP does not plan to make changes to the proposed Vulnerability Evaluation and Reporting rules based on these comments because FedRAMP has already addressed this by strongly encouraging providers to group vulnerabilities based on logical groupings in",
+      "page": 1,
+      "section": "Spam Reporting on Ephemeral Resources"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 6434,
+    "output_tokens": 2634
+   },
+   "cost_usd": 0.0196,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-dhs-launch-everify-enforcement-effort-with-white-house-11192026": {
+   "findings": {
+    "plain_summary": "GSA and DHS, working with the White House Task Force to Eliminate Fraud, announced that 1,579 firms holding over $50 billion in federal contracts are potentially noncompliant with E-Verify requirements and are being sent notices requiring proof of compliance. The two agencies also sent letters to Senior Procurement Executives urging agencies to strengthen compliance screening.",
+    "items": [
+     {
+      "headline": "GSA and DHS are sending notices requiring more than 1,500 contractors holding over $50 billion in contracts to prove E-Verify compliance",
+      "what_changes": "GSA and DHS, as part of the White House Task Force to Eliminate Fraud, identified more than 1,500 firms holding over $50 billion in federal contracts as potentially noncompliant with E-Verify requirements. The agencies are issuing notices requiring those firms to provide proof of compliance; the subheadline says 1,579 contractors were notified and given 30 days to respond.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "The agencies are issuing notices requiring the firms to provide proof of compliance.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA's Administrator and DHS's Secretary are writing to Senior Procurement Executives urging agencies to step up E-Verify compliance screening",
+      "what_changes": "GSA Administrator Edward Forst and DHS Secretary Markwayne Mullin are sending letters to Senior Procurement Executives. The letters urge agencies to enhance compliance screening and take a more proactive role in identifying and addressing potential violations of federal E-Verify requirements.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "GSA Administrator Edward Forst and DHS Secretary Markwayne Mullin are strengthening E-Verify enforcement by sending letters to Senior Procurement Executives urging agencies to enhance compliance screening and take a more proactive role in identifying and addressing potential violations of federal E-Verify requirements.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "The release states E-Verify use is mandatory for federal agencies and covered federal contractors",
+      "what_changes": "The release describes E-Verify as administered by DHS in partnership with the Social Security Administration. It says use is mandatory for federal agencies and covered federal contractors, without citing a specific regulation or clause.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Today, E-Verify is administered by the Department of Homeland Security in partnership with the Social Security Administration, and its use is mandatory for federal agencies and covered federal contractors.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3663,
+    "output_tokens": 907
+   },
+   "cost_usd": 0.0082,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.fedramp.gov/notices/0021": {
+   "findings": {
+    "plain_summary": "FedRAMP's notice NTC-0021 announces CR26 v33, which refactors the 20x Class A rules, adds per-rule class applicability, and publishes machine-generated rule files for each certification profile. FedRAMP will require all Class A applications after January 1, 2027 to comply with the new rules, while already-certified and in-pipeline offerings need take no immediate action.",
+    "items": [
+     {
+      "headline": "FedRAMP will require all Class A applications after January 1, 2027 to comply with the CR26 v33 rules.",
+      "what_changes": "FedRAMP says offerings beginning or finishing the 20x Class A process should switch to the new rules immediately. Applications after January 1, 2027 must comply with CR26 v33.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "FedRAMP will require all Class A applications after January 1, 2027, to comply with CR26 v33 rules.",
+      "page": 1,
+      "section": "How This Impacts Providers"
+     },
+     {
+      "headline": "FedRAMP says already-certified Class A providers and those in the review pipeline need take no immediate action.",
+      "what_changes": "FedRAMP recommends, but does not require, that these providers upgrade their Certification Package to CR26 v33 during normal operations. It says it prefers providers already working toward Class B or C certification keep focusing on that goal.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Cloud service offerings that are already FedRAMP 20x Class A Certified or are already in FedRAMP’s review pipeline do not need to take any immediate action.",
+      "page": 1,
+      "section": "How This Impacts Providers"
+     },
+     {
+      "headline": "FedRAMP cut the required Class A Key Security Indicators to 3 and lets providers pick 5 others.",
+      "what_changes": "Class A still has 8 Key Security Indicators in total. Three are mandatory for every provider, and the provider chooses any other 5 for its Certification Package.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "There's one more key change: the list of required Key Security Indicators has been shortened to 3 Key Security Indicators that every responsible and secure cloud service provider should be tracking no matter what. Cloud service providers then get to pick any other 5 Key Security Indicators to include in their Class A Certification Package.",
+      "page": 1,
+      "section": "Class A Rules Refactor"
+     },
+     {
+      "headline": "FedRAMP refactored the Class A rules entirely, and Class A now has more rules to address.",
+      "what_changes": "FedRAMP says it rebuilt the Class A rules after early participants found them confusing. It added Class A-specific variants of rules and lists, and rules such as all the Addressing FedRAMP Communication rules now apply to Class A.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "As a result, Class A now has more rules to address than it did before, but they are clearly defined and almost all the additional rules are intentionally helpful.",
+      "page": 1,
+      "section": "Class A Rules Refactor"
+     },
+     {
+      "headline": "FedRAMP expects cloud providers to rely on the machine-readable rules files rather than the human-readable site.",
+      "what_changes": "FedRAMP now publishes profile-based machine-readable files for each certification type and class, in formatted and minified JSON, with estimated token counts. Class applicability now extends across the whole file, including Key Security Indicators and controls.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "FedRAMP expects cloud service providers to rely on these machine-readable rules files when addressing FedRAMP rules.",
+      "page": 1,
+      "section": "Profile-Based Machine-Readable Rules Files"
+     },
+     {
+      "headline": "FedRAMP is replacing timestamp version numbers with sequential numbering and will split out CR27 files for Phase 4 pilot rules.",
+      "what_changes": "The current release is CR26 v33, and the next will be v34. Rules piloted in FedRAMP 20x Phase 4 will be formalized in CR27 and maintained separately, starting with CR27 v01.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Very soon you will start seeing additional files that are baselined with CR27 -all of the rules being piloted in FedRAMP 20x Phase 4 will be formalized in CR27, so they will be maintained separately. The first version of these will be released as CR27 v01.",
+      "page": 1,
+      "section": "A Note on Versioning"
+     },
+     {
+      "headline": "FedRAMP reorganized the Consolidated Rules for 2026 website, merging sections and adding a Source Data section.",
+      "what_changes": "The FedRAMP section merged into Overview, the Cloud Service Providers section now lists rules by Type and Class, and Ruleset Reference is now a straight reference of all rulesets. Source Data is its own section with more information for Super Intelligence services.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The FedRAMP section of the site has been merged with the Overview section to ensure that all FedRAMP and overview information is immediately accessible to viewers.",
+      "page": 1,
+      "section": "Updates to the CR26 Human-Readable Site"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 5541,
+    "output_tokens": 1682
+   },
+   "cost_usd": 0.014,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.fedramp.gov/notices/0022": {
+   "findings": {
+    "plain_summary": "FedRAMP announced it is activating its FY27 Q1 Emergency Test on December 3, 2026 and combining it with a VDR/VER Migration Progress Report data call, with responses due December 17, 2026 at 2:00PM Eastern. The notice lists which Marketplace statuses get the test alone or with the progress report, sets out the required form submissions, and warns that failure to respond may result in certification revocation.",
+    "items": [
+     {
+      "headline": "FedRAMP says failing to respond to the Security Inbox test may lead to certification revocation and Marketplace removal",
+      "what_changes": "The sample notifications state that providers who do not respond to the test may have their FedRAMP certification revoked and be removed from the FedRAMP Marketplace, in accordance with the Grace Ends milestone. Providers must complete the Emergency Test Form by December 17, 2026 at 2:00PM Eastern; email responses will not be accepted.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Failure to respond to this FedRAMP Security Inbox test may result in revocation of your FedRAMP certification and removal from the FedRAMP Marketplace in accordance with the Grace Ends milestone.",
+      "page": 1,
+      "section": "Sample Notification: Combined Emergency Test w/ VDR/VER Migration Progress Collection"
+     },
+     {
+      "headline": "FedRAMP says Rev5 Class B, C, D and 20x Class B and C providers must also submit a VDR/VER Migration Progress Report",
+      "what_changes": "FedRAMP Rev5 Certified Class B, C or D, FedRAMP 20x Certified Class B or C, and 20x Pilot Certified Class B or C providers receive the emergency test combined with a progress report request. Other listed statuses (20x Class A, In Process, Rev5 \"By Gov, For Gov\") get only the test, and providers in Initial Implementation, Legacy Ready, or Agency Authorization In Process receive no test.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Cloud Service Providers with one of the following Marketplace statuses will receive a formal FedRAMP Security Inbox Emergency Test that also requests a VDR/VER Progress Report:",
+      "page": 1,
+      "section": "Test Applicability"
+     },
+     {
+      "headline": "FedRAMP lists the attachments and attestations providers must submit with the progress report",
+      "what_changes": "Providers must use the FSI Emergency Test Form to give a senior official's name and position, their FedRAMP ID and unique code, and confirm they reviewed the Mini-SDR schema and used the validator. They must attach a Progress Report Mini-SDR plus human-readable and machine-readable activity reports, confirm the attachments are also uploaded to their package repository or trust center, and give the latest Corrective Action Plan target date if applicable.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Confirm you have reviewed the Mini-SDR schema.",
+      "page": 1,
+      "section": "Sample Notification: Combined Emergency Test w/ VDR/VER Migration Progress Collection"
+     },
+     {
+      "headline": "FedRAMP says the VDR/VER rules become mandatory December 7, 2026, with an automatic grace period to March 7, 2027",
+      "what_changes": "FedRAMP states the new VDR/VER rules are mandatory effective December 7, 2026, based on CISA BOD 26-04 requirements. The sample notification says an automatic grace period runs until March 7, 2027.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The new VDR/VER rules are mandatory effective December 7, 2026, based on the requirements set by CISA BOD 26-04.",
+      "page": 1,
+      "section": "Background"
+     },
+     {
+      "headline": "FedRAMP reminds providers they must route Emergency messages to a senior security official and warns the notice precedes individual notifications",
+      "what_changes": "The sample notices remind providers to route Emergency-designated messages to a senior security official. FedRAMP says providers should receive a notification in their Security Inbox within 24 hours of the public notice, and asks them to check applicability and inbox function before contacting info@fedramp.gov.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "As a reminder, cloud service providers must route Emergency designated messages to a senior security official for their awareness.",
+      "page": 1,
+      "section": "Sample Notification: Emergency Test"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 5018,
+    "output_tokens": 1478
+   },
+   "cost_usd": 0.0124,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-breaks-ground-on-highly-anticipated-courthouse-10212026": {
+   "findings": {
+    "plain_summary": "GSA broke ground on a roughly 191,000-square-foot, $282 million U.S. Courthouse in downtown Chattanooga that will consolidate the Eastern District of Tennessee's district and bankruptcy courts and the Circuit Library, with substantial completion expected in 2030. The release names the contractors and says GSA is advocating for full Federal Buildings Fund access and a higher prospectus threshold.",
+    "items": [
+     {
+      "headline": "GSA says the $282 million Chattanooga courthouse will consolidate district court, bankruptcy court and circuit library, with completion expected in 2030",
+      "what_changes": "The roughly 191,000-square-foot facility will house the U.S. District Court and U.S. Bankruptcy Court for the Eastern District of Tennessee and the Circuit Library in one location. It will have seven courtrooms, nine judges' chambers, secure interior parking, and space for the U.S. Attorney's Office and U.S. Marshals Service. GSA expects substantial completion in 2030.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "At approximately 191,000-square-feet, the $282 million facility will consolidate the U.S. District Court for the Eastern District of Tennessee, U.S. Bankruptcy Court for the Eastern District of Tennessee, and Circuit Library into one central location.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA names Brasfield & Gorrie, fs3IHodges and HOK as the project's construction manager as constructor, construction manager as advisor and designer of record",
+      "what_changes": "Brasfield & Gorrie is the Construction Manager as Constructor (CMc), fs3IHodges is the Construction Manager as Advisor (CMa), and HOK leads the design team as Designer of Record.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Brasfield & Gorrie\nis serving as Construction Manager as Constructor (CMc),\nfs3IHodges\nas Construction Manager as Advisor (CMa), and\nHOK\nleading the design team as Designer of Record.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA says the courthouse is one of the first designed under the Making Federal Architecture Beautiful Again Executive Order",
+      "what_changes": "GSA describes the building as one of the inaugural courthouses designed in accordance with the executive order, which it says promotes beautiful civic architecture.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The structure is also notable as one of the inaugural courthouses designed in accordance with President Trump’s\nMaking Federal Architecture Beautiful Again Executive Order\n, which promotes beautiful civic architecture that inspires the human spirit, ennobles the United States, and commands respect from the general public.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA says it is leading a coalition of cabinet agencies seeking full Federal Buildings Fund access and a prospectus threshold raised from $4.109 million to $75 million",
+      "what_changes": "In its boilerplate, GSA cites nearly $50 billion in delinquent maintenance and says it is advocating for full access to the Federal Buildings Fund and an increase in the prospectus threshold from $4.109 million to $75 million.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of\nevery cabinet agency and many federal leaders\nurgently advocating for full Federal Buildings Fund access and raising the\nprospectus\nthreshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3397,
+    "output_tokens": 1263
+   },
+   "cost_usd": 0.0097,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026": {
+   "findings": {
+    "plain_summary": "GSA announced with the State Department and the National Design Studio that eligible U.S. citizens can now apply for a passport entirely online, exclusively through America.gov. The release describes this as the first phase of a national rollout aimed at reaching every eligible American by the summer 2027 travel season.",
+    "items": [
+     {
+      "headline": "GSA says the online passport option is a first phase, with a goal of reaching every eligible American by summer 2027",
+      "what_changes": "The release says the launch is the first phase of a national rollout. Its stated goal is to reach every eligible American by the summer 2027 travel season, and it describes the launch as available for first passports.",
+      "summary_status": "absent",
+      "speaker": "other",
+      "quote": "Starting today, eligible Americans can apply for their first passport entirely online, from the device of their choice, marking the first phase of a national rollout with the goal of reaching every eligible American by the summer 2027 travel season.",
+      "page": 1,
+      "section": "Quote from U.S. Chief Design Officer Joe Gebbia"
+     },
+     {
+      "headline": "State Department is using GSA's Login.gov identity verification for qualified passport applicants",
+      "what_changes": "Applicants check eligibility on America.gov and authenticate through Login.gov. The release says the Department of State is leveraging Login.gov's identity verification service for qualified applicants, with the stated aims of strengthening digital identity and reducing fraud risk.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The Department of State is leveraging Login.gov’s identity verification service for qualified U.S. passport applicants, supporting efforts to strengthen digital identity, reduce fraud risk, and provide the public with secure, consistent access to government services.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "The online workflow lets applicants upload a smartphone photo and submit the passport oath by video recording",
+      "what_changes": "Applicants who choose to apply online can check eligibility, sign in via Login.gov, complete the application, upload a passport photo from a smartphone, and submit the required oath through a secure video recording. The release presents this as an option for eligible applicants who choose it.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Applicants can check their eligibility, sign in securely through Login.gov, complete their application online, upload a passport photo from a smartphone, and submit the required passport oath through a secure video recording.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3507,
+    "output_tokens": 814
+   },
+   "cost_usd": 0.0076,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026": {
+   "findings": {
+    "plain_summary": "GSA and VA signed an agreement on December 8, 2026 to move management of the remaining roughly 4,600 VA-owned vehicles under GSA through FY2027. GSA already manages about 22,000 of VA's more than 26,600 vehicles, and the release projects about $8 million in annual savings from the initial transfer.",
+    "items": [
+     {
+      "headline": "GSA and VA agree to move the remaining roughly 4,600 VA-owned vehicles under GSA management through FY2027",
+      "what_changes": "The agreement starts the transfer and integration of all suitable vehicles among VA's remaining 4,600 vehicles into GSA's fleet. VA operates more than 26,600 vehicles, about 22,000 of which GSA already manages.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Through FY2027, this collaboration initiates the transfer and integration of all suitable vehicles among the remaining 4,600 VA-owned fleet under GSA management.",
+      "page": 1,
+      "section": "News release body"
+     },
+     {
+      "headline": "GSA projects about $8 million in annual savings from the initial transfer of 4,600 vehicles",
+      "what_changes": "GSA says centralizing fleet management will lower maintenance, replacement and fuel costs. The release gives the $8 million annual figure as an expected savings from the initial transfer.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The initial transfer of an additional 4,600 vehicles is expected to save approximately $8 million annually.",
+      "page": 1,
+      "section": "News release body"
+     },
+     {
+      "headline": "The transfer covers only 'suitable' vehicles, so some of VA's remaining fleet may not move",
+      "what_changes": "The release says all suitable vehicles among the remaining 4,600 will be transferred and integrated. It does not define suitability or say how many vehicles might be excluded.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Through FY2027, this collaboration initiates the transfer and integration of all suitable vehicles among the remaining 4,600 VA-owned fleet under GSA management.",
+      "page": 1,
+      "section": "News release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3222,
+    "output_tokens": 720
+   },
+   "cost_usd": 0.0068,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-secures-215-million-to-relocate-department-of-energy-and-advance-southwest-11182026": {
+   "findings": {
+    "plain_summary": "GSA announced that the Senate Environment and Public Works Committee passed its FY2026 Optimization Program Prospectus, providing $215 million to move the Department of Energy from the Forrestal Building to the Lyndon B. Johnson Building. GSA says the move would avoid more than $350 million in delinquent maintenance and allow it to consider disposition, demolition, or redevelopment of the Forrestal Building.",
+    "items": [
+     {
+      "headline": "GSA says the Forrestal Building could be disposed of, demolished, or redeveloped after DOE moves out",
+      "what_changes": "GSA says that once DOE's relocation is complete, it can consider alternative uses for the Forrestal Building, including disposition, demolition, or redevelopment. GSA says this would save taxpayers more than $350 million in avoided delinquent maintenance.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Once completed, the relocation is poised to save taxpayers more than $350 million in avoided delinquent maintenance by allowing GSA to consider alternative uses for the Forrestal Building, including disposition, demolition, or redevelopment.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA says it is leading a coalition of cabinet agencies to seek a prospectus threshold increase from $4.109 million to $75 million",
+      "what_changes": "In its boilerplate, GSA says it is leading a coalition of every cabinet agency and many federal leaders advocating for full Federal Buildings Fund access and a higher prospectus threshold. GSA ties this to nearly $50 billion in delinquent maintenance.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of every cabinet agency and many federal leaders urgently advocating for full Federal Buildings Fund access and raising the prospectus threshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     },
+     {
+      "headline": "GSA says the Department of Education will relocate to 500 D St. SW",
+      "what_changes": "The release states that the Department of Education will move to 500 D St. SW, in addition to the DOE move. No cost, timeline, or origin building is given for the Education move.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Additionally, the Department of Education will relocate to 500 D St. SW.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3232,
+    "output_tokens": 834
+   },
+   "cost_usd": 0.0074,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-seeks-industry-input-on-innovative-solutions-for-fraud-prevention-11252026": {
+   "findings": {
+    "plain_summary": "GSA announced a Request for Information seeking industry input on commercially available data analytics and risk assessment tools that could identify vendor-level procurement fraud risk. Responses are due December 10, 2026, at 3:00 p.m. EST, and the effort is market research that will inform GSA's evaluation of possible next steps.",
+    "items": [
+     {
+      "headline": "GSA set a December 10, 2026 deadline for responses to its procurement fraud RFI",
+      "what_changes": "GSA says interested parties should review the RFI and submit responses under the instructions in the official notice. The deadline is December 10, 2026, at 3:00 p.m. EST, and GSA encourages participation from businesses of all sizes.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The deadline is December 10, 2026, at 3:00 p.m. EST.",
+      "page": 1,
+      "section": "How to Respond"
+     },
+     {
+      "headline": "GSA is seeking vendor-level fraud risk tools that combine government and commercial data",
+      "what_changes": "The RFI asks industry about solutions that integrate government and commercial data to develop vendor-level fraud risk identification and estimation. GSA says the goal is actionable insights to support decisions on fraud prevention.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "The RFI seeks information on solutions that integrate government and commercial data to develop vendor-level fraud risk identification and estimation providing actionable insights to support informed decision-making on fraud prevention.",
+      "page": 1,
+      "section": "Request for Information"
+     },
+     {
+      "headline": "GSA describes the RFI as market research, with no acquisition decision announced",
+      "what_changes": "GSA says it wants to understand existing commercial capabilities, available technologies, technical and operational considerations, implementation requirements, and potential acquisition strategies. Responses will inform GSA's evaluation of solutions and possible next steps.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Through this market research effort, GSA seeks to better understand the existing commercial capabilities, available technologies, technical and operational considerations, implementation requirements, and potential acquisition strategies. Industry responses will help inform GSA's evaluation of available solutions and possible next steps.",
+      "page": 1,
+      "section": "Request for Information"
+     },
+     {
+      "headline": "GSA's Matt Batzel says the tools would aid analysts, with human judgment and privacy protections guiding decisions",
+      "what_changes": "Matt Batzel, Associate Administrator of the Office of Government-wide Policy, says GSA wants input on how commercial data and analytics can help analysts identify procurement risks warranting further review. He says human judgment and privacy protections would guide every decision.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "We are seeking industry input on how commercial data and advanced analytics can aid analysts in identifying procurement risks that warrant further review, while ensuring that human judgment and privacy protections guide every decision.",
+      "page": 1,
+      "section": "Statements by GSA officials"
+     },
+     {
+      "headline": "GSA defines procurement fraud as reckless or intentional misrepresentation to gain an advantage in federal contracting",
+      "what_changes": "The release gives GSA's working definition of procurement fraud for the RFI. The effort is tied to the Administration's Task Force to Eliminate Fraud.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "procurement fraud, defined as reckless or intentional misrepresentation to gain an advantage in federal contracting.",
+      "page": 1,
+      "section": "Request for Information"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3350,
+    "output_tokens": 1187
+   },
+   "cost_usd": 0.0093,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.fedramp.gov/notices/0020": {
+   "findings": {
+    "plain_summary": "FedRAMP announced four closeout initiatives (Lost Sponsor Cohort 2, Ready Conversion Cohort 2, Li-SaaS Conversion, and Endgame Certification) offering sponsorless Rev5 certification paths ahead of a June 11, 2027 halt on all new Rev5 certification applications. Each initiative has its own application deadline between March 26 and May 26, 2027, and FedRAMP says dates and requirements may shift.",
+    "items": [
+     {
+      "headline": "FedRAMP will halt all new Rev5 certification applications on June 11, 2027",
+      "what_changes": "The notice describes its initiatives as supporting activities for halting all new applications for FedRAMP Rev5 Certification on June 11, 2027, during FedRAMP 20x Phase 4. Transition requirements for existing Rev5 certifications to 20x are not covered and are slated for Phase 5 at the end of FY27.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "This Notice describes supporting activities for halting all new applications for FedRAMP Rev5 Certification on June 11, 2027 during FedRAMP 20x Phase 4.",
+      "page": 1,
+      "section": "Introduction"
+     },
+     {
+      "headline": "FedRAMP created an Endgame Certification path for services with an agency sponsor at risk of missing the June 11, 2027 cutoff",
+      "what_changes": "Cloud services with a confirmed agency sponsor that may not finish final agency review by June 11, 2027 can seek Rev5 Program Certification, subject to FedRAMP confirming eligibility. Pre-application runs March 1 to April 26, 2027, and participants must apply for CR26 certification by May 26, 2027; it is open to Class B, C, or D.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Pre-application starts on March 1, 2027 and ends on April 26, 2027 - if there is any likelihood an agency won’t be able to complete the activity by June 11, 2027, then you should apply for Endgame Certification early.",
+      "page": 1,
+      "section": "Endgame Certification"
+     },
+     {
+      "headline": "FedRAMP opened a Lost Sponsor (Cohort 2) path for services that lost their agency sponsor between January 2025 and December 2026",
+      "what_changes": "Eligible services, as confirmed by FedRAMP, can pursue Rev5 Program Certification for Class B, C, or D. Pre-application runs December 15, 2026 to January 26, 2027, and participants must apply for CR26 certification by March 26, 2027.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Pre-application starts on December 15, 2026 and closes on January 26, 2027.",
+      "page": 1,
+      "section": "Lost Sponsor (Cohort 2)"
+     },
+     {
+      "headline": "FedRAMP offers Ready Conversion (Cohort 2) to services that were FedRAMP Ready in 2025-2026, with a March 26, 2027 application deadline",
+      "what_changes": "Services that were FedRAMP Ready or completed a Ready assessment between January 2025 and December 2026 may qualify if within FedRAMP scope and able to supply agency use cases. Participants must apply for CR26 certification by March 26, 2027, for Class B or C.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Ready Conversion (Cohort 2) participants must apply for a CR26 FedRAMP Certification by March 26, 2027.",
+      "page": 1,
+      "section": "Ready Conversion (Cohort 2)"
+     },
+     {
+      "headline": "FedRAMP will convert Li-SaaS Class B certifications to full Class B or C Rev5 certification, with applications due April 26, 2027",
+      "what_changes": "Any provider holding a Rev5 Li-SaaS-based Class B certification is offered full Class B or Class C Rev5 Program Certification. Participants must apply for CR26 certification by April 26, 2027.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Li-SaaS Conversion participants must apply for a CR26 FedRAMP Certification by April 26, 2027.",
+      "page": 1,
+      "section": "Li-Saas Conversion"
+     },
+     {
+      "headline": "FedRAMP says the dates and requirements in the notice may change and points to its Phase 4 website as the source of truth",
+      "what_changes": "FedRAMP states the dates and requirements may shift in response to demand, environmental changes, or other circumstances outside its control. It directs readers to the Phase 4 website's Rev5 Program Closeout section and tells them not to email info@fedramp.gov with questions.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The dates and requirements provided in this Public Notice may shift over time in response to demand, changes in the environment, and other circumstances outside of FedRAMP control.",
+      "page": 1,
+      "section": "Additional Background Notes"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 4320,
+    "output_tokens": 1647
+   },
+   "cost_usd": 0.0126,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "left_out": [],
+ "claim_flags": [
+  {
+   "id": "story 4",
+   "text": "FedRAMP launches a 10-provider 20x Class D pilot running from January to June 2027",
+   "detail": "",
+   "problem": "\"10-provider\" misstates the scope: the notice limits participation to 10 cloud services, not 10 providers, and it says the pilot is only expected to run through June 2027.",
+   "rewrite": {
+    "text": "FedRAMP launches a 20x Class D pilot limited to 10 cloud services, beginning in January 2027 and expected to run through June 2027",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.fedramp.gov/notices/0023"
+  },
+  {
+   "id": "story 7",
+   "text": "FedRAMP will pilot a new agency cloud authorization framework with five agencies starting January 2027",
+   "detail": "",
+   "problem": "\"with five agencies\" states a fixed number as settled, but the notice only says FedRAMP's goal is to collaborate with \"at least 5 different agencies.\"",
+   "rewrite": {
+    "text": "FedRAMP will pilot a new agency cloud authorization framework starting January 2027, with a goal of collaborating with at least 5 different agencies",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.fedramp.gov/notices/0024"
+  },
+  {
+   "id": "story 13",
+   "text": "GSA will take over management of VA's remaining 4,600 vehicles through FY2027",
+   "detail": "",
+   "problem": "\"take over management of VA's remaining 4,600 vehicles\" overstates the scope: the release says the collaboration initiates the transfer of \"all suitable vehicles among the remaining 4,600\" (approximately 4,600) through FY2027, not every remaining vehicle.",
+   "rewrite": {
+    "text": "GSA will begin transferring all suitable vehicles among VA's remaining 4,600 under its management through FY2027",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026"
+  },
+  {
+   "id": "story 14",
+   "text": "Eligible Americans can now apply for passports online through America.gov and Login.gov",
+   "detail": "",
+   "problem": "\"through America.gov and Login.gov\" presents Login.gov as an application channel, but the document says applications are made \"exclusively through America.gov\", with Login.gov used only to sign in and verify identity.",
+   "rewrite": {
+    "text": "Eligible Americans can now apply for passports online exclusively through America.gov",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026"
+  }
+ ],
+ "cost_usd": 0.1904,
+ "synthesis": {
+  "stories": [
+   {
+    "headline": "GSA and DHS order 1,579 contractors to prove E-Verify compliance within 30 days",
+    "takeaway": "",
+    "doc_ids": [
+     "D11"
+    ],
+    "key_findings": [
+     "D11.F0",
+     "D11.F1",
+     "D11.F2"
+    ]
+   },
+   {
+    "headline": "GSA will audit contracts of 689 firms SBA suspended from the 8(a) program",
+    "takeaway": "",
+    "doc_ids": [
+     "D12"
+    ],
+    "key_findings": [
+     "D12.F0",
+     "D12.F1",
+     "D12.F2"
+    ]
+   },
+   {
+    "headline": "FedRAMP will stop accepting new Rev5 certification applications on June 11, 2027",
+    "takeaway": "",
+    "doc_ids": [
+     "D1"
+    ],
+    "key_findings": [
+     "D1.F0",
+     "D1.F1",
+     "D1.F2"
+    ]
+   },
+   {
+    "headline": "FedRAMP launches a 20x Class D pilot limited to 10 cloud services, beginning in January 2027 and expected to run through June 2027",
+    "takeaway": "",
+    "doc_ids": [
+     "D4"
+    ],
+    "key_findings": [
+     "D4.F0",
+     "D4.F1",
+     "D4.F6"
+    ]
+   },
+   {
+    "headline": "FedRAMP rebuilds 20x Class A rules, binding new applications starting January 1, 2027",
+    "takeaway": "",
+    "doc_ids": [
+     "D2"
+    ],
+    "key_findings": [
+     "D2.F0",
+     "D2.F2",
+     "D2.F1"
+    ]
+   },
+   {
+    "headline": "FedRAMP warns providers that missing its December 17 emergency test risks revocation",
+    "takeaway": "",
+    "doc_ids": [
+     "D3"
+    ],
+    "key_findings": [
+     "D3.F0",
+     "D3.F1",
+     "D3.F3"
+    ]
+   },
+   {
+    "headline": "FedRAMP will pilot a new agency cloud authorization framework starting January 2027, with a goal of collaborating with at least 5 different agencies",
+    "takeaway": "",
+    "doc_ids": [
+     "D5"
+    ],
+    "key_findings": [
+     "D5.F1",
+     "D5.F0",
+     "D5.F2"
+    ]
+   },
+   {
+    "headline": "GSA's OneGov deal gives agencies 40% off Claude usage with no minimum purchase",
+    "takeaway": "",
+    "doc_ids": [
+     "D9"
+    ],
+    "key_findings": [
+     "D9.F3",
+     "D9.F0",
+     "D9.F1"
+    ]
+   },
+   {
+    "headline": "GSA seeks industry input on vendor-level procurement fraud risk tools",
+    "takeaway": "",
+    "doc_ids": [
+     "D14"
+    ],
+    "key_findings": [
+     "D14.F1",
+     "D14.F0"
+    ]
+   },
+   {
+    "headline": "GSA removes premium class travel bulletin after ending the annual reporting requirement",
+    "takeaway": "",
+    "doc_ids": [
+     "D0"
+    ],
+    "key_findings": [
+     "D0.F3",
+     "D0.F0",
+     "D0.F2"
+    ]
+   },
+   {
+    "headline": "GSA names Jennifer Hill to lead FAS and Mark Weiss to lead PBS",
+    "takeaway": "",
+    "doc_ids": [
+     "D8"
+    ],
+    "key_findings": [
+     "D8.F1",
+     "D8.F3",
+     "D8.F2"
+    ]
+   },
+   {
+    "headline": "GSA seeks a private partner to lease and redevelop the Wilbur Wright Building",
+    "takeaway": "",
+    "doc_ids": [
+     "D6",
+     "D15",
+     "D13"
+    ],
+    "key_findings": [
+     "D6.F0",
+     "D6.F1",
+     "D13.F0"
+    ]
+   },
+   {
+    "headline": "GSA will begin transferring all suitable vehicles among VA's remaining 4,600 under its management through FY2027",
+    "takeaway": "",
+    "doc_ids": [
+     "D7"
+    ],
+    "key_findings": [
+     "D7.F0",
+     "D7.F1"
+    ]
+   },
+   {
+    "headline": "Eligible Americans can now apply for passports online exclusively through America.gov",
+    "takeaway": "",
+    "doc_ids": [
+     "D16"
+    ],
+    "key_findings": [
+     "D16.F0",
+     "D16.F1"
+    ]
+   },
+   {
+    "headline": "GSA breaks ground on a $282 million Chattanooga federal courthouse",
+    "takeaway": "",
+    "doc_ids": [
+     "D10"
+    ],
+    "key_findings": [
+     "D10.F0"
+    ]
+   }
+  ],
+  "routine": [],
+  "problems": [],
+  "cost_usd": 0.4474,
+  "doc_urls": {
+   "D0": "https://www.federalregister.gov/documents/2026/12/15/2026-25401/federal-travel-regulation-ftr-rescinding-and-removing-ftr-bulletin-23-07",
+   "D1": "https://www.fedramp.gov/notices/0020",
+   "D2": "https://www.fedramp.gov/notices/0021",
+   "D3": "https://www.fedramp.gov/notices/0022",
+   "D4": "https://www.fedramp.gov/notices/0023",
+   "D5": "https://www.fedramp.gov/notices/0024",
+   "D6": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026",
+   "D7": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026",
+   "D8": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-announces-commissioner-appointments-for-pbs-and-fas-11042026",
+   "D9": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-anthropic-reach-onegov-agreement-on-discounted-consumptionbased-pricing-10272026",
+   "D10": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-breaks-ground-on-highly-anticipated-courthouse-10212026",
+   "D11": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-dhs-launch-everify-enforcement-effort-with-white-house-11192026",
+   "D12": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-launches-sweeping-fraud-audit-of-nearly-700-federal-contractors-in-collabora-10212026",
+   "D13": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-secures-215-million-to-relocate-department-of-energy-and-advance-southwest-11182026",
+   "D14": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-seeks-industry-input-on-innovative-solutions-for-fraud-prevention-11252026",
+   "D15": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-unveils-vision-to-transform-southwest-dc-12012026",
+   "D16": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026"
+  }
+ }
+}
