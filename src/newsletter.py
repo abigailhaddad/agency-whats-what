@@ -8,6 +8,7 @@ Built from the published digests/<topic>/<date>.md; each email stands alone. A l
 """
 import argparse
 import json
+import os
 import re
 import sys
 from datetime import date
@@ -180,6 +181,7 @@ def main(argv=None) -> int:
     ap.add_argument("--topic", required=True, choices=TOPICS)
     ap.add_argument("--mode", choices=["dry-run", "draft", "send"], default="dry-run")
     ap.add_argument("--example", action="store_true")
+    ap.add_argument("--resend", action="store_true", help="a second send of a week already sent: new edition, Updated: subject, an apology note first")
     ap.add_argument("--preview-to", action="append")
     ap.add_argument("--out")
     a = ap.parse_args(argv)
@@ -202,12 +204,16 @@ def main(argv=None) -> int:
     if email is None or not has_items(parse(md, S)):
         return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")
     subject = (S.text["email_example_prefix"] if a.example else "") + email["subject"]
+    resend = a.resend or bool(os.environ.get("RESEND"))
+    if resend:
+        subject = S.text["resend_prefix"] + subject
+        email["body"] = S.text["resend_note"] + "\n\n" + email["body"]
     if a.out:
         Path(a.out).mkdir(parents=True, exist_ok=True)
         (Path(a.out) / "email.md").write_text(f"Subject: {subject}\n\n{email['body']}", encoding="utf-8")
         (Path(a.out) / "summaries.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
     try:
-        r = topic_mail.send(S["name"], subject, email["body"], edition=a.week + ("-example" if a.example else ""),
+        r = topic_mail.send(S["name"], subject, email["body"], edition=a.week + ("-resend" if resend else "") + ("-example" if a.example else ""),
                             mode=a.mode, preview_to=a.preview_to, llm=llm)
     except topic_mail.HeldSend as held:
         print(f"HELD: {held}", file=sys.stderr)
