@@ -43,7 +43,7 @@ text:
   email_subject: "{name}: {headline}"
   email_subject_plain: "{name}: new documents"
   email_top: "Top item"
-  email_story_heading: "In the news"
+  email_story_heading: "Also this week"
   email_full: "[What each document says, in its own words]({url})"
   email_example_prefix: "[Example] "
   email_more: "[The full list]({url})"

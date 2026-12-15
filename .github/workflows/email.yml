@@ -23,6 +23,10 @@ on:
         type: choice
         options: [dry-run, draft, send]
         default: dry-run
+      example:
+        description: "Example: save a labelled draft and email a test copy to the PREVIEW_TO secret only (overrides mode)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -84,6 +88,8 @@ jobs:
         with:
           run: python src/newsletter.py --topic "$TOPIC" "$WEEK" "$@" --out out
           mode: ${{ inputs.mode }}
+          example: ${{ inputs.example }}
+          preview-to: ${{ secrets.PREVIEW_TO }}   # a secret so the address stays out of this public repo's logs
           send-enabled: ${{ vars.SEND_ENABLED }}
           default-mode: dry-run
 
@@ -105,4 +111,5 @@ jobs:
     with:
       result: ${{ needs.email.result }}
       title: Weekly acquisition/OMB email failed
+      example: ${{ inputs.example == true }}
       mode: ${{ inputs.mode || '' }}

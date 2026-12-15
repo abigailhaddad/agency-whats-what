@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A week's digest as an email: headlines and document links, no quotes, no model calls.
+"""A week's digest as an email: headlines, document links, and one checked sentence per story (summarize.py).
 
     python src/newsletter.py --topic omb 2026-12-14 --mode dry-run|draft|send [--example] [--preview-to a@b] [--out out]
 
@@ -76,7 +76,21 @@ def _cut(rows: list, cap: int, T: dict) -> tuple[list, list[str]]:
     return rows[:cap], [T["shown"].format(shown=cap, total=len(rows)), ""]
 
 
-def build(S, week: str, md: str) -> dict | None:
+def full_text(url: str) -> str:
+    """The document's full text, fetched the way the weekly digest fetched it (src/fetch_text.py)."""
+    import requests
+
+    import fetch_text
+
+    item = {"url": url, "fr": False}
+    if m := re.search(r"federalregister\.gov/documents/\d{4}/\d{2}/\d{2}/([^/]+)/", url):
+        meta = requests.get(f"https://www.federalregister.gov/api/v1/documents/{m[1]}.json"
+                            "?fields[]=raw_text_url&fields[]=start_page", timeout=60).json()
+        item.update(fr=True, raw_text_url=meta["raw_text_url"], start_page=meta["start_page"])
+    return fetch_text.document_text(item)
+
+
+def build(S, week: str, md: str, summaries: dict | None = None) -> dict | None:
     """-> {subject, body}, or None for a week with nothing new."""
     import topic_mail
 
@@ -86,7 +100,7 @@ def build(S, week: str, md: str) -> dict | None:
     blocks = parse(md, S)
     page = S["site"] + week
     L, cut_any, first = [], False, True
-    entry = None
+    summaries = summaries or {}
 
     def entry(s: dict) -> str:
         docs = s["docs"][:MAX_STORY_DOCS]
@@ -94,6 +108,9 @@ def build(S, week: str, md: str) -> dict | None:
         if len(docs) < len(s["docs"]):
             links += " " + T["shown"].format(shown=len(docs), total=len(s["docs"]))
         return f"**{s['headline']}** {links}"
+
+    def summary(s: dict) -> str:
+        return summaries.get(s["headline"], "")
 
     for b in blocks:
         if b["kind"] == "comments":
@@ -112,10 +129,10 @@ def build(S, week: str, md: str) -> dict | None:
             L += ["## " + b["heading"], ""]
         stories = b["stories"]
         if stories and first:
-            L += ["### " + T["email_top"], "", entry(stories[0]), ""]
+            L += ["### " + T["email_top"], "", entry(stories[0]), ""] + ([summary(stories[0]), ""] if summary(stories[0]) else [])
             stories, first = stories[1:], False
         if stories:
-            L += ["### " + T["email_story_heading"], ""] + [f"- {entry(s)}" for s in stories] + [""]
+            L += ["### " + T["email_story_heading"], ""] + [f"- {entry(s)}" + (f"\n  {summary(s)}" if summary(s) else "") for s in stories] + [""]
         if b["also"]:
             rows, note = _cut(b["also"], cap, T)
             cut_any = cut_any or bool(note)
@@ -175,13 +192,20 @@ def main(argv=None) -> int:
     llm = topic_mail.LLMCheck()
     for p in problems(S, md, raw):
         llm.failed("digest", RuntimeError(p))
-    email = build(S, a.week, md)
+    import summarize
+
+    stories = [x for b in parse(md, S) for x in b["stories"]]
+    sums, rec = summarize.summarize([{"headline": x["headline"], "docs": x["docs"]} for x in stories], llm, full_text,
+                                    allow={"omb", "opm", "white", "house", "administration", "president"}) \
+        if not md.startswith("NOTHING NEW") else ({}, [])
+    email = build(S, a.week, md, sums)
     if email is None or not has_items(parse(md, S)):
         return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")
     subject = (S.text["email_example_prefix"] if a.example else "") + email["subject"]
     if a.out:
         Path(a.out).mkdir(parents=True, exist_ok=True)
         (Path(a.out) / "email.md").write_text(f"Subject: {subject}\n\n{email['body']}", encoding="utf-8")
+        (Path(a.out) / "summaries.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
     try:
         r = topic_mail.send(S["name"], subject, email["body"], edition=a.week + ("-example" if a.example else ""),
                             mode=a.mode, preview_to=a.preview_to, llm=llm)
