@@ -1,0 +1,882 @@
+{
+ "date": "2026-12-15",
+ "new": [
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-H.-Con.-Res.-126.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR3495.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR5267.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.J.-Res.-221.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.Res_.-932.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S3321.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S4668-House.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR204.pdf",
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR213.pdf"
+ ],
+ "old": [],
+ "comments": [],
+ "unchecked": [],
+ "unread": {},
+ "results": {
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.Res_.-932.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly opposes S. Res. 932, a Senate resolution asking the State Department for a report on Venezuela's human rights practices. It says the State Department already reports annually on human rights, that a new report would divert limited resources, and that the resolution could harm U.S. strategic priorities and Venezuela's democratic transition.",
+    "items": [
+     {
+      "headline": "The Administration says the resolution would force State to produce a Venezuela-specific report that duplicates its annual human rights reporting.",
+      "what_changes": "The Administration states that, under section 502B(c) of the Foreign Assistance Act, passage of S. Res. 932 would require the State Department to produce a report on Venezuela. It says State already reports annually to Congress on human rights conditions worldwide, including in Venezuela, so a stand-alone effort would be redundant.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Consistent with existing statutory requirements, the Department of State already reports annually to Congress on human rights conditions around the world, including in Venezuela, making such a stand-alone effort redundant.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the extra report would divert limited State resources from its Venezuela transition efforts.",
+      "what_changes": "The Administration calls the resource diversion the more crucial objection. It says the additional report would pull limited resources from its highest-priority efforts to facilitate a peaceful, stable, democratic transition in Venezuela.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "More crucially, the requirement for such an additional report would divert limited resources away from the administration’s highest priority efforts to facilitate a peaceful, stable, democratic transition.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration cites a three-phase plan running since January 2026 and says Venezuelan authorities have delivered judicial reform and political prisoner releases.",
+      "what_changes": "The Administration says it has worked with Venezuelan authorities since January 2026 under a three-phase plan articulated by the Secretary of State covering stabilization, economic recovery and political reconciliation, and democratic transition. It credits this engagement with judicial reform, the release of political prisoners, and a lifting of other tools of oppression used by the Maduro regime.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Our engagement has yielded significant results, including judicial reform, the release of political prisoners, and a lifting of other tools of oppression used by the Maduro regime.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says it is cooperating with Venezuela on counter-narcotics and counter-terrorism and on reducing Cuban and Iranian influence.",
+      "what_changes": "The Administration states it has worked with Venezuela to advance U.S. national security priorities. It names counter-narcotics and counter-terrorism cooperation and reducing the influence of Cuba and Iran, and says a pragmatic, constructive approach is the best way to advance American interests.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Further, the Administration has worked with Venezuela to advance U.S. national security priorities, including through counter-narcotics and counter-terrorism cooperation and by reducing the influence of Cuba and Iran.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says adoption of the resolution would negatively affect national security, Venezuela's transition, and the safety of Americans.",
+      "what_changes": "The Administration calls S. Res. 932 misguided and says it could harm critical U.S. strategic priorities in the region. It states that Senate adoption would negatively affect U.S. national security interests, Venezuela's democratic transition, and the President's efforts to protect the safety and security of the American people.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The resolution’s adoption by the Senate would negatively affect U.S. national security interests, Venezuela’s democratic transition, and the President’s efforts to protect the safety and security of the American people.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3157,
+    "output_tokens": 1403
+   },
+   "cost_usd": 0.0102,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.J.-Res.-221.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly opposes S.J. Res. 221, which would disapprove the U.S.-Saudi Arabia civilian nuclear cooperation (\"123\") agreement. It says the agreement and a companion safeguards agreement would support U.S. nuclear exports, jobs and nonproliferation, and that advisors would recommend a veto if the resolution reaches the President.",
+    "items": [
+     {
+      "headline": "OMB says the President's advisors would recommend a veto of S.J. Res. 221 if it reaches him.",
+      "what_changes": "The Administration states it strongly opposes passage of the resolution disapproving the U.S.-Saudi nuclear cooperation agreement. If Congress presents the resolution to the President, his advisors would recommend a veto.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "If S.J. Res. 221 were to be presented to the President, his advisors would recommend that he veto it.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the Saudi deal pairs a 123 agreement with a bilateral safeguards agreement and would underpin a decades-long, multi-billion-dollar partnership.",
+      "what_changes": "Secretary of Energy Chris Wright and Saudi Energy Minister Prince Abdulaziz bin Salman signed the two agreements on July 20 and 22, 2026. The Administration says they would support U.S. nuclear technology exports, U.S. jobs and economic growth, and nonproliferation measures.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Together, these two agreements lay the legal foundation for a decades-long, multi-\nbillion-dollar partnership that would advance several priority economic and strategic objectives, \nincluding significant nuclear nonproliferation measures.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says passage of the resolution would harm U.S. regional, economic and national security interests.",
+      "what_changes": "The statement calls the resolution \"deeply misguided\" and says it attempts to block the agreement the President transmitted to Congress on August 24, 2026 under section 123 of the Atomic Energy Act of 1954.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The joint resolution attempts \nto block this agreement. This resolution is deeply misguided and, if passed, would harm U.S. \nregional, economic, and national security interests.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3158,
+    "output_tokens": 854
+   },
+   "cost_usd": 0.0074,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S4668-House.pdf": {
+   "findings": {
+    "plain_summary": "The Administration supports swift House passage of S. 4668, the Protect College Sports Act of 2026, saying it would address legal and financial uncertainty facing college sports. OMB says the President's advisors would recommend he sign the bill if it were presented to him.",
+    "items": [
+     {
+      "headline": "The White House says the President's advisors would recommend he sign S. 4668 if it reaches him.",
+      "what_changes": "The Statement of Administration Policy says the Administration supports swift House passage of the Protect College Sports Act. It states that if the bill were presented to the President, his advisors would recommend that he sign it into law.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "If S. 4668 were presented to the President, his advisors would recommend that he sign it into law.",
+      "page": 1,
+      "section": "Statement of Administration Policy, S. 4668"
+     },
+     {
+      "headline": "The Administration says the bill would curb litigation and set rules and protections for student-athletes.",
+      "what_changes": "The statement says the bill advances priorities in Executive Orders 14322 and 14400, facilitates clear rules and student-athlete protections, preserves opportunities across all athletic programs, and curtails what it calls vexatious litigation. It does not describe specific provisions of the bill.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The Protect College Sports Act advances key priorities in these Executive Orders, facilitates\nclear, commonsense rules and student-athlete protections, preserves opportunities across all\nathletic programs, and curtails the vexatious litigation plaguing college sports.",
+      "page": 1,
+      "section": "Statement of Administration Policy, S. 4668"
+     },
+     {
+      "headline": "The Administration says federal legislation is needed to resolve legal ambiguities threatening Olympic and non-revenue sports.",
+      "what_changes": "The statement says the future of college sports, especially Olympic and non-revenue sports, is threatened by legal and financial uncertainty. It calls federal legislative action imperative to fix statutory ambiguities and stop ongoing litigation.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Federal legislative action is imperative\nto fix the statutory ambiguities and stop the endless litigation that is fueling this crisis, which will\nin turn provide the stability, fairness, and balance necessary to protect student-athletes and\npreserve collegiate athletic opportunities.",
+      "page": 1,
+      "section": "Statement of Administration Policy, S. 4668"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3102,
+    "output_tokens": 836
+   },
+   "cost_usd": 0.0073,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S3321.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly supports S. 3321, the FAIR Leave Act, which would let married parents who work for the same employer each take up to 12 weeks of FMLA leave rather than a combined 12 weeks. OMB says the President's advisors would recommend he sign the bill if it were presented to him.",
+    "items": [
+     {
+      "headline": "The Administration says S. 3321 would let married parents at the same employer each take up to 12 concurrent weeks of FMLA leave",
+      "what_changes": "Under current FMLA rules, married parents working for the same employer share a combined 12 weeks for a child's birth or adoption or to care for a parent with a serious health condition. The FAIR Leave Act would let each eligible spouse take up to 12 concurrent weeks, matching what parents at different employers already get (24 weeks total).",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The FAIR Leave Act \neliminates this restriction, allowing eligible married parents who work for the same employer to \neach take up to 12 concurrent weeks of FMLA leave for the birth of a child, the placement or \nadoption of a child, or to care for a parent.",
+      "page": 1,
+      "section": "Statement of Administration Policy: S. 3321"
+     },
+     {
+      "headline": "OMB says the President's advisors would recommend he sign S. 3321 into law",
+      "what_changes": "The Administration states strong support for passage and says that if the bill were presented to the President, his advisors would recommend he sign it.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "If S. 3321 were presented to the President, his advisors would recommend that he sign it into \nlaw.",
+      "page": 1,
+      "section": "Statement of Administration Policy: S. 3321"
+     },
+     {
+      "headline": "The Administration says the current limit particularly affects military families",
+      "what_changes": "OMB says the combined 12-week cap falls especially on military families, where both parents often work for the same employer and so face limits on time off to care for their children.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "This restriction particularly impacts military families, where both parents often work for the \nsame employer, and as a result, face limits on the amount of time they can take off to care for \ntheir children.",
+      "page": 1,
+      "section": "Statement of Administration Policy: S. 3321"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3033,
+    "output_tokens": 765
+   },
+   "cost_usd": 0.0069,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR5267.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly supports H.R. 5267, which would amend the National Labor Relations Act and the Fair Labor Standards Act to set a statutory joint-employer test for franchisors. OMB says the President's advisors would recommend he sign the bill if it reached him.",
+    "items": [
+     {
+      "headline": "The Administration says H.R. 5267 would let a franchisor be a joint employer only if it possesses and exercises substantial direct and immediate control over essential employment terms.",
+      "what_changes": "The bill would amend both the NLRA and the FLSA so a franchisor may be considered a joint employer of a franchisee's employees only if it possesses and exercises substantial direct and immediate control over one or more listed terms. The listed terms are wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The bill would amend the National Labor Relations Act and the Fair Labor Standards Act to provide that a franchisor may be considered a joint employer of a franchisee’s employees only if it possesses and exercises substantial direct and immediate control over one or more essential terms and conditions of employment: wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction.",
+      "page": 1,
+      "section": "Statement of Administration Policy, H.R. 5267"
+     },
+     {
+      "headline": "OMB says the bill's control test must have a regular or continuous consequential effect, while franchisees stay responsible as employers.",
+      "what_changes": "The statement says the control must have a regular or continuous consequential effect on the essential terms to make a franchisor a joint employer. It says franchisees remain fully responsible as employers of their own workers, and a franchisor that actually sets wages or schedules could still be a joint employer.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Such control must have a regular or continuous consequential effect on those terms to make a franchisee a joint employer. Franchisees would remain fully responsible as employers of their own workers, and a franchisor that actually sets their wages or schedules could still be a joint employer.",
+      "page": 1,
+      "section": "Statement of Administration Policy, H.R. 5267"
+     },
+     {
+      "headline": "OMB describes the 2023 NLRB joint-employer rule as vacated in March 2024 and the Board's narrower 2020 standard as restored in February 2026.",
+      "what_changes": "The statement says the 2023 NLRB rule would have allowed treating a franchisor as a joint employer based on indirect control or contractual authority never exercised. It says a federal district court vacated that rule in March 2024 and the Board restored its 2020 standard in February 2026.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "In 2023, the National Labor Relations Board issued a rule that would have allowed a franchisor to be treated as a joint employer based on indirect control or on contractual authority it never exercised. A Federal district court vacated that rule in March 2024, and in February 2026 the Board restored its narrower 2020 standard.",
+      "page": 1,
+      "section": "Statement of Administration Policy, H.R. 5267"
+     },
+     {
+      "headline": "OMB says the President's advisors would recommend he sign H.R. 5267 into law.",
+      "what_changes": "The statement says the Administration strongly supports passage and that, if the bill were presented to the President, his advisors would recommend he sign it. It does not state a veto threat or any objection.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "If H.R. 5267 were presented to the President, his advisors would recommend that he sign it into law.",
+      "page": 1,
+      "section": "Statement of Administration Policy, H.R. 5267"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3176,
+    "output_tokens": 1231
+   },
+   "cost_usd": 0.0093,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR213.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly opposes S.J. Res. 213, which would use the Congressional Review Act to disapprove an ICE rule setting a fixed time period of admission for foreign students, exchange visitors, and foreign media representatives. The statement says the President's advisors would recommend a veto if the resolution were presented to him.",
+    "items": [
+     {
+      "headline": "OMB says the President's advisors would recommend a veto of S.J. Res. 213 if it reaches him.",
+      "what_changes": "The Administration strongly opposes passage of the resolution, which would disapprove the ICE rule. If Congress presented it to the President, his advisors would recommend he veto it.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "If S.J. Res. 213 were presented to the President, his advisors would recommend that he veto it.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the ICE rule ends \"duration of status\" admission, in place since 1978, for foreign students, exchange visitors, and media representatives.",
+      "what_changes": "The statement says these groups have been admitted for an unspecified period since 1978, and that the rule replaces this with clear, finite limits. It says this lets the U.S. better screen, vet, and monitor individuals within its borders.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "By implementing clear, finite limits on these visas, the United States is reclaiming its ability to properly screen, vet, and monitor individuals within our borders.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration describes open-ended admission as a loophole letting thousands become \"forever students.\"",
+      "what_changes": "The statement claims the unspecified admission period let thousands of foreigners perpetually enroll in courses to avoid departure. It says this compromised national security and created an environment ripe for immigration fraud.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Since 1978, foreign students, exchange visitors, and media representatives have been admitted into the U.S. for an unspecified period – known as “duration of status” – enabling thousands of foreigners to become “forever students” by perpetually enrolling in courses to avoid departure.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3253,
+    "output_tokens": 776
+   },
+   "cost_usd": 0.0071,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-H.-Con.-Res.-126.pdf": {
+   "findings": {
+    "plain_summary": "The Administration strongly opposes House passage of H. Con. Res. 126, a concurrent resolution by Rep. Massie that would direct the removal of U.S. Armed Forces from unauthorized hostilities with Iran. It argues the resolution lacks the force of law, would be an unconstitutional legislative veto under I.N.S. v. Chadha, and would infringe on the President's Article II authority amid ongoing threats from Iran.",
+    "items": [
+     {
+      "headline": "The Administration says the resolution lacks legal force and would be an unconstitutional legislative veto under Chadha.",
+      "what_changes": "The Administration states that concurrent resolutions like H. Con. Res. 126 lack the force of law. It adds that even if they had such force, they should be deemed unconstitutional legislative vetoes under I.N.S. v. Chadha (1983).",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Although concurrent resolutions such as H. Con. Res. 126 lack the force of law and even if it were otherwise should be deemed unconstitutional legislative vetoes under controlling Supreme Court precedent, I.N.S. v. Chadha, 462 U.S. 919 (1983), it is nevertheless important to highlight its many deficiencies.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration describes an \"ongoing international armed conflict with Iran\" and says the President needs flexibility to respond to attacks.",
+      "what_changes": "The Administration asserts the President has constitutional authority to defend the United States from Iran. It says responding to Iranian aggression is required given the ongoing international armed conflict, and that the resolution would disrupt his ability to protect U.S. forces, diplomats, allies and partners.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Further, protecting U.S. forces and interests requires the President to respond to Iranian aggressive behavior given the ongoing international armed conflict with Iran.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says Iran has killed and harmed U.S. service members since the start of Operation Epic Fury.",
+      "what_changes": "The Administration cites more than 150 attacks by the IRGC and its partners and proxies on U.S. personnel and facilities in Syria and Iraq since 2021. It also says that since Operation Epic Fury began, Iran has targeted, killed and harmed U.S. service members, personnel and interests in the region.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Since the initiation of Operation Epic Fury, Iran has targeted, killed, and harmed U.S. service members, personnel, and interests in the region and harmed neutral territory and property.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the resolution would create operational paralysis and risks to U.S. forces and allies.",
+      "what_changes": "The Administration argues the resolution would try to legislate away Article II authority and create immediate, material risks to U.S. forces, missions, allies and partners. It also says the resolution's broad scope risks uncertainty and operational paralysis in a crisis and could embolden the Iranian regime.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The resolution attempts to legislate away essential Article II authority and would create immediate, material risks to U.S. forces and missions, as well as those of our allies and partners.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration cites Iran's nuclear activities and a nuclear-armed Iran as an urgent threat.",
+      "what_changes": "The Administration says Iran's enrichment went beyond levels consistent with exclusively peaceful purposes and that its limits on IAEA monitoring remain a concern. It says a nuclear-armed Iran would threaten the U.S. homeland and could trigger a regional arms race.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "A nuclear-armed Iran would pose an unacceptable and urgent threat to the U.S. homeland and to U.S. military personnel deployed across the Middle East: it would embolden the regime’s aggressive behavior against U.S. allies and partners, enable the regime to escalate terrorism under a nuclear umbrella, trigger a regional arms race, and potentially lead to a nuclear exchange.",
+      "page": 2,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says Iran threatens freedom of navigation in the Strait of Hormuz.",
+      "what_changes": "The Administration states that Iran continues to threaten navigation in the Strait of Hormuz through repeated attacks on commercial vessels and harassment of maritime traffic. It also says Iran has expanded support and coordination of militias across the Middle East.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Iran continues to threaten freedom of navigation in the Strait of Hormuz through repeated attacks on commercial vessels and harassment of maritime traffic.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3865,
+    "output_tokens": 1688
+   },
+   "cost_usd": 0.0123,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf": {
+   "findings": {
+    "plain_summary": "The Administration issued a Statement of Administration Policy strongly supporting the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, and said the President's advisors would recommend he sign it. The statement describes the bill's permitting and environmental review changes, data center transmission cost provisions, and FERC directives on interconnection and transmission planning.",
+    "items": [
+     {
+      "headline": "The Administration says the bill would make data centers bear their own transmission costs and let States use large-load revenue to cut household bills.",
+      "what_changes": "The statement says data centers connecting to the grid at scale will bear their own transmission costs. It also says States will be empowered to use revenue from large computational loads to lower electricity bills, and that the bill writes the Ratepayer Protection Pledge principle into Federal law.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Data centers connecting to the grid at scale will bear their own transmission costs, and States will be empowered to use revenue from large computational loads to lower electricity bills for working families.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill would limit NEPA and NHPA litigation and restrict States' use of Clean Water Act Section 401 certification.",
+      "what_changes": "The statement says the bill would provide that the National Environmental Policy Act and the National Historic Preservation Act cannot be abused to stop a project via bad-faith litigation. It also says the bill would prevent States from abusing Clean Water Act Section 401 certification to block pipelines, transmission, or other infrastructure.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The bill would prevent States from abusing the Clean Water Act Section 401 certification system to block pipelines, transmission, or other infrastructure.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill would let States take responsibility for Endangered Species Act section 7 consultations and set tight deadlines on reviews.",
+      "what_changes": "The statement says the bill would allow States to take responsibility for consultations under section 7 of the Endangered Species Act. It also says the bill would impose tight deadlines on the performance of all reviews under these and other statutes.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "It would also empower States by allowing them to take responsibility for consultations under section 7 of the Endangered Species Act.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill directs FERC to modernize the interconnection queue with automation and plan generation and transmission together.",
+      "what_changes": "The statement says the bill directs FERC to modernize the generator interconnection queue using Super Intelligence and automation, so that natural gas, nuclear, geothermal, hydropower, and advanced generation can connect in years rather than decades. It also says the bill requires FERC to plan generation and transmission together across regions.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "It directs the Federal Energy Regulatory Commission (FERC) to modernize the generator interconnection queue using Super Intelligence and automation so that domestic power generation — natural gas, nuclear, geothermal, hydropower, and advanced resources — can connect to the grid in years rather than decades.",
+      "page": 2,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill sets a benefits-based cost allocation framework for interstate transmission that protects ratepayers who receive no benefit.",
+      "what_changes": "The statement says the bill establishes a benefits-based cost allocation framework for interstate transmission, with explicit protection for ratepayers who receive no benefit from a given project.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "H.R. 2347, as amended, establishes a benefits-based cost allocation framework for interstate transmission, with explicit protection for ratepayers who receive no benefit from a given project.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill's permit-certainty provisions and a mandate on future permitting would apply to fossil fuels and other technologies.",
+      "what_changes": "The statement says the permit-certainty provisions would let industry build with confidence that permits will remain valid. It also says the bill mandates that the Government issue permits swiftly and without bias against fossil fuels or other forms of technology in the future.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "H.R. 2347, as amended, also mandates that the Government must issue permits swiftly and without bias against fossil fuels or other forms of technology in the future.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "The Administration says the bill streamlines hydropower and hydrokinetic licensing and lifts barriers to geothermal development and domestic minerals.",
+      "what_changes": "The statement says the bill streamlines hydropower and hydrokinetic licensing, lifts regulatory barriers to geothermal development, and advances domestic mineral production.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "It streamlines hydropower and hydrokinetic licensing, lifts regulatory barriers to geothermal development, and advances domestic mineral production critical to American industrial strength.",
+      "page": 2,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB says the President's advisors would recommend he sign the Senate amendment to H.R. 2347 if it is presented to him.",
+      "what_changes": "The statement conveys strong Administration support and a signing recommendation. It also says the bill maintains key environmental and historic preservation safeguards.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "If the Senate amendment to H.R. 2347 were presented to the President, his advisors would recommend that he sign it into law.",
+      "page": 2,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3891,
+    "output_tokens": 1974
+   },
+   "cost_usd": 0.0138,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR204.pdf": {
+   "findings": {
+    "plain_summary": "OMB issued a Statement of Administration Policy saying the Administration strongly opposes S.J. Res. 204, a resolution that would disapprove the Fish and Wildlife Service and National Marine Fisheries Service rule rescinding the ESA definition of 'harm'. It says the President's senior advisors would recommend a veto if the resolution were presented to him.",
+    "items": [
+     {
+      "headline": "OMB says the President's senior advisors would recommend a veto of S.J. Res. 204",
+      "what_changes": "If Congress presents S.J. Res. 204 to the President, his senior advisors would recommend that he veto it. The Administration states it strongly opposes passage of the resolution, which would disapprove the Services' final rule rescinding the ESA 'harm' definition.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "If S.J. Res. 204 were presented to the President, his senior advisors would recommend that he veto the legislation.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB says the rescission rule reduces permitting and compliance costs for landowners, businesses, farmers, energy producers and local governments",
+      "what_changes": "The Administration says the final rule reduces unnecessary permitting, cuts compliance costs, and removes confusion for landowners, small businesses, energy producers, farmers, ranchers, and local governments. It gives no figures for the savings.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "It reduces unnecessary permitting, cuts compliance costs, and eliminates confusion for landowners, small businesses, energy producers, farmers, ranchers, and local governments.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB ties the rule to the Supreme Court's 2024 Loper Bright decision and the ESA's text",
+      "what_changes": "The Administration says the rule returns ESA interpretation to the statute's actual text and original intent and is rooted in Loper Bright Enterprises v. Raimondo (2024). It describes the prior interpretation as years of Federal overreach.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "This common -sense rule from the Services is rooted in the Supreme Court’s 2024 decision in Loper Bright Enterprises v. Raimondo.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3219,
+    "output_tokens": 810
+   },
+   "cost_usd": 0.0073,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR3495.pdf": {
+   "findings": {
+    "plain_summary": "The Administration supports passage of H.R. 3495, which would amend the Fair Labor Standards Act's definition of employee to exclude direct sellers and qualified real estate agents as defined in section 3508(b) of the Internal Revenue Code. OMB says the bill aligns FLSA treatment with federal tax law, complements the Department of Labor's February 2026 proposed independent contractor rule, and that the President's advisors would recommend he sign it.",
+    "items": [
+     {
+      "headline": "The Administration backs a bill to exclude direct sellers and qualified real estate agents from the FLSA definition of employee.",
+      "what_changes": "H.R. 3495 would amend section 3(e) of the Fair Labor Standards Act (29 U.S.C. 203(e)) to exclude direct sellers and qualified real estate agents, as defined in section 3508(b) of the Internal Revenue Code, from the definition of employee.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "H.R. 3495 would amend section 3(e) of the Fair Labor Standards Act of 1938 (FLSA) (29 U.S.C. 203(e)) to exclude direct sellers and qualified real estate agents, as defined in section 3508(b) of the Internal Revenue Code of 1986, from the definition of employee.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB says the bill would replace case-by-case FLSA analysis for these workers with a statutory exclusion matching their tax treatment.",
+      "what_changes": "OMB says the FLSA has no exclusion corresponding to the tax-law treatment, so these workers may face a separate case-by-case economic reality analysis. The bill would align their FLSA classification with federal tax law, which OMB says gives greater certainty to workers and the businesses they serve.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "However, the FLSA has no corresponding exclusion, meaning these workers may face a separate, case-by-case economic reality analysis under Federal labor law.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB lays out the tax-law criteria a real estate agent must meet to qualify under the exclusion.",
+      "what_changes": "Under the tax-law treatment in effect since 1983, a real estate agent must be licensed and receive substantially all compensation based on sales or other output rather than hours worked. The agent must also operate under a written contract stating the agent will not be treated as an employee for federal tax purposes; OMB says direct sellers must meet similar requirements.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To qualify, a real estate agent must be licensed, receive substantially all compensation based on sales or other output rather than hours worked, and operate under a written contract specifying that the agent will not be treated as an employee for Federal tax purposes.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB ties the bill to the Labor Department's February 2026 proposal to rescind the 2024 independent contractor rule.",
+      "what_changes": "OMB says H.R. 3495 complements the Department of Labor's proposed rulemaking, issued in February 2026, to rescind the Biden Administration's 2024 independent contractor rule and replace it with a more streamlined analysis. OMB says a statute would give qualifying workers more legal certainty than regulation alone.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "H.R. 3495 complements the Department of Labor’s efforts to clarify independent contractor classification, including its rulemaking, proposed in February 2026, to rescind the Biden Administration’s 2024 independent contractor rule and replace it with a more streamlined analysis.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     },
+     {
+      "headline": "OMB says the President's advisors would recommend he sign the bill in its current form.",
+      "what_changes": "If H.R. 3495 were presented to the President in its current form, his advisors would recommend that he sign it into law. The statement is not a veto threat and carries no conditions.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "If H.R. 3495 were presented to the President in its current form, his advisors would recommend that he sign it into law.",
+      "page": 1,
+      "section": "Statement of Administration Policy"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3243,
+    "output_tokens": 1457
+   },
+   "cost_usd": 0.0105,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "left_out": [],
+ "claim_flags": [
+  {
+   "id": "story 1",
+   "text": "White House backs Senate permitting and energy bill, signaling the President would sign",
+   "detail": "",
+   "problem": "\"signaling the President would sign\" overstates the statement, which says only that his advisors would recommend he sign the Senate amendment to H.R. 2347 (a House bill, not a Senate bill) if it were presented to him.",
+   "rewrite": {
+    "text": "White House strongly supports Senate amendment to House permitting and energy bill; advisors would recommend the President sign it if presented",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf"
+  },
+  {
+   "id": "story 3",
+   "text": "Administration threatens veto of resolution reinstating the ESA 'harm' definition",
+   "detail": "",
+   "problem": "The statement says only that the President's senior advisors 'would recommend that he veto' the resolution, which is softer than 'threatens veto'. It also describes S.J. Res. 204 as disapproving the rule rescinding the 'harm' definition and never says the resolution would reinstate that definition.",
+   "rewrite": {
+    "text": "Administration says senior advisors would recommend a veto of resolution disapproving the rule rescinding the ESA 'harm' definition",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR204.pdf"
+  },
+  {
+   "id": "story 6",
+   "text": "White House backs bill narrowing when franchisors count as joint employers",
+   "detail": "",
+   "problem": "\"Narrowing\" is not stated: the document says the Board already restored its narrower 2020 standard in February 2026, and describes the bill as setting a \"durable test in statute\" to end the cycle, not as narrowing the current standard.",
+   "rewrite": {
+    "text": "White House backs bill setting a statutory test for when franchisors count as joint employers",
+    "detail": "",
+    "problem": ""
+   },
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR5267.pdf"
+  }
+ ],
+ "cost_usd": 0.0983,
+ "synthesis": {
+  "stories": [
+   {
+    "headline": "White House strongly supports Senate amendment to House permitting and energy bill; advisors would recommend the President sign it if presented",
+    "takeaway": "",
+    "doc_ids": [
+     "D1"
+    ],
+    "key_findings": [
+     "D1.F0",
+     "D1.F1",
+     "D1.F7"
+    ]
+   },
+   {
+    "headline": "Veto threatened over Senate bid to overturn ICE fixed-admission rule for students",
+    "takeaway": "",
+    "doc_ids": [
+     "D9"
+    ],
+    "key_findings": [
+     "D9.F0",
+     "D9.F1"
+    ]
+   },
+   {
+    "headline": "Administration says senior advisors would recommend a veto of resolution disapproving the rule rescinding the ESA 'harm' definition",
+    "takeaway": "",
+    "doc_ids": [
+     "D8"
+    ],
+    "key_findings": [
+     "D8.F0",
+     "D8.F1",
+     "D8.F2"
+    ]
+   },
+   {
+    "headline": "White House threatens veto of resolution blocking the U.S.-Saudi civilian nuclear agreement",
+    "takeaway": "",
+    "doc_ids": [
+     "D4"
+    ],
+    "key_findings": [
+     "D4.F0",
+     "D4.F1"
+    ]
+   },
+   {
+    "headline": "Administration opposes House war powers resolution on Iran, calling it a legislative veto",
+    "takeaway": "",
+    "doc_ids": [
+     "D0"
+    ],
+    "key_findings": [
+     "D0.F0",
+     "D0.F1",
+     "D0.F3"
+    ]
+   },
+   {
+    "headline": "White House backs bill setting a statutory test for when franchisors count as joint employers",
+    "takeaway": "",
+    "doc_ids": [
+     "D3"
+    ],
+    "key_findings": [
+     "D3.F0",
+     "D3.F1",
+     "D3.F3"
+    ]
+   },
+   {
+    "headline": "Administration supports excluding direct sellers and real estate agents from FLSA coverage",
+    "takeaway": "",
+    "doc_ids": [
+     "D2"
+    ],
+    "key_findings": [
+     "D2.F0",
+     "D2.F1",
+     "D2.F4"
+    ]
+   },
+   {
+    "headline": "White House backs letting married co-workers each take 12 weeks of FMLA leave",
+    "takeaway": "",
+    "doc_ids": [
+     "D6"
+    ],
+    "key_findings": [
+     "D6.F0",
+     "D6.F1"
+    ]
+   },
+   {
+    "headline": "Administration urges swift House passage of college sports bill and recommends signing",
+    "takeaway": "",
+    "doc_ids": [
+     "D7"
+    ],
+    "key_findings": [
+     "D7.F0",
+     "D7.F1"
+    ]
+   },
+   {
+    "headline": "Administration opposes Senate resolution demanding a Venezuela human rights report",
+    "takeaway": "",
+    "doc_ids": [
+     "D5"
+    ],
+    "key_findings": [
+     "D5.F0",
+     "D5.F1"
+    ]
+   }
+  ],
+  "routine": [],
+  "problems": [],
+  "cost_usd": 0.2693,
+  "doc_urls": {
+   "D0": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-H.-Con.-Res.-126.pdf",
+   "D1": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf",
+   "D2": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR3495.pdf",
+   "D3": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR5267.pdf",
+   "D4": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.J.-Res.-221.pdf",
+   "D5": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.Res_.-932.pdf",
+   "D6": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S3321.pdf",
+   "D7": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S4668-House.pdf",
+   "D8": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR204.pdf",
+   "D9": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-SJR213.pdf"
+  }
+ }
+}
