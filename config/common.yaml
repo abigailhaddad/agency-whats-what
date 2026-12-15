@@ -47,7 +47,7 @@ text:
   email_full: "[More excerpts from these documents]({url})"
   email_example_prefix: "[Example] "
   resend_prefix: "Updated: "
-  resend_note: "Sorry about the earlier email today. It had only headlines and links, and it went out before it was finished. This one has the same items with a one-sentence summary under most of them. Code checks each summary against the documents' text before it is printed."
+  resend_note: "Sorry about the earlier email today. This is the fixed version!"
   email_more: "[The full list]({url})"
   site_published: "Published {date}."
   site_source: "Markdown source on GitHub"
