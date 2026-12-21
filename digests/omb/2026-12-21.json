@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-21",
+ "new": [],
+ "old": [],
+ "comments": [],
+ "unchecked": [],
+ "unread": {},
+ "results": {},
+ "failures": [],
+ "left_out": [],
+ "claim_flags": [],
+ "cost_usd": 0.0,
+ "synthesis": {
+  "stories": [],
+  "routine": [],
+  "problems": [],
+  "cost_usd": 0.0,
+  "doc_urls": {}
+ }
+}
