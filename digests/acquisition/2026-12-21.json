@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-21",
+ "new": [
+  "https://www.acquisition.gov/content/cost-accounting-standards-cas-companion-now-available",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOJ_RFO_Deviation_Part-42.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOJ_RFO_Deviation_Part-9.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-41.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-42.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-43.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-44.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-45.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-46.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-47.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-48.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-49.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/NASA_RFO_Deviation_Part-32.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviation_Part-16.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-17.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-24.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-44.pdf",
+  "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-53.pdf",
+  "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026",
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-launches-nextgeneration-leasing-support-contract-12152026",
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026",
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/jeffrey-post-joins-gsa-leadership-team-as-deputy-administrator-12182026",
+  "https://www.gsaig.gov/news/army-veteran-sentenced-after-jury-convicts-him-defrauding-va-170000"
+ ],
+ "old": [],
+ "comments": [],
+ "unchecked": [
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-3.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 3"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-4.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 4"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-5.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 5"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-6.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/NLRB_RFO_%20Deviation_Parts-6.pdf",
+   "title": "National Labor Relations Board (NLRB): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-7.pdf",
+   "title": "Federal Communications Commission (FCC): class deviation, FAR Part 7"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 10"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf",
+   "title": "Social Security Administration (SSA): class deviation, FAR Part 18 and 39"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_34.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 34"
+  },
+  {
+   "url": "https://login.staging.acquisition.gov/sites/default/files/page_file_uploads/SEC_RFO_Deviation_Part-9and42.pdf",
+   "title": "Securities and Exchange Commission (SEC): class deviation, FAR Part 42"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 53"
+  }
+ ],
+ "unread": {},
+ "results": {
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026": {
+   "findings": {
+    "plain_summary": "GSA and VA signed an agreement on December 8, 2026 to move management of the remaining roughly 4,600 VA-owned vehicles under GSA through FY2027, on top of the about 22,000 VA vehicles GSA already manages. The release projects about $8 million in annual savings from the initial transfer.",
+    "items": [
+     {
+      "headline": "GSA and VA agree to move the remaining roughly 4,600 VA-owned vehicles under GSA management through FY2027",
+      "what_changes": "GSA and VA signed an agreement to consolidate management of VA's fleet under GSA. Through FY2027 the agreement starts the transfer and integration of all suitable vehicles among the remaining 4,600 VA-owned vehicles, out of more than 26,600 VA operates, of which GSA already manages about 22,000.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Through FY2027, this collaboration initiates the transfer and integration of all suitable vehicles among the remaining 4,600 VA-owned fleet under GSA management.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA projects the initial transfer of 4,600 vehicles will save about $8 million a year",
+      "what_changes": "GSA says centralizing fleet management will lower maintenance, replacement and fuel costs. It expects the initial transfer of an additional 4,600 vehicles to save approximately $8 million annually.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The initial transfer of an additional 4,600 vehicles is expected to save approximately $8 million annually.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "Transfer covers only vehicles GSA deems suitable, so some of the 4,600 may stay outside GSA management",
+      "what_changes": "The agreement describes the transfer as covering 'all suitable vehicles' among the remaining 4,600 VA-owned vehicles. The release does not say what makes a vehicle suitable or how many are expected to be excluded.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Through FY2027, this collaboration initiates the transfer and integration of all suitable vehicles among the remaining 4,600 VA-owned fleet under GSA management.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3222,
+    "output_tokens": 776
+   },
+   "cost_usd": 0.0071,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.acquisition.gov/content/cost-accounting-standards-cas-companion-now-available": {
+   "findings": {
+    "plain_summary": "The CAS Board released Version 1.0 of the CAS Companion on Acquisition.gov on December 16, 2026. It is a practitioner resource, not a regulation, covering CAS applicability, types of CAS coverage, and disclosure requirements.",
+    "items": [
+     {
+      "headline": "The CAS Board released the CAS Companion as a practitioner resource, not a regulation, for contracting officers, CFAOs, auditors and contractors.",
+      "what_changes": "The CAS Board published Version 1.0 of the CAS Companion on Acquisition.gov to help contracting officers, cognizant federal agency officials, auditors, and contractors apply and administer CAS requirements consistently for contracts and subcontracts. The Board states it is not a regulation, so it does not itself add or change CAS requirements.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "The Board developed the Companion as a practitioner resource—not a regulation—to assist contracting officers, cognizant federal agency officials (CFAOs), auditors, and contractors in the consistent application and administration of CAS requirements for contracts and subcontracts.",
+      "page": 1,
+      "section": "Cost Accounting Standards (CAS) Companion Now Available"
+     },
+     {
+      "headline": "The first release of the CAS Companion covers three topics: CAS applicability, types of CAS coverage, and disclosure requirements.",
+      "what_changes": "The CAS Board says Version 1.0 addresses CAS Applicability, Types of CAS Coverage, and Disclosure Requirements. The Board directs questions or feedback to OMBCASB@omb.eop.gov.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "The initial release focuses on CAS Applicability, Types of CAS Coverage, and Disclosure Requirements.",
+      "page": 1,
+      "section": "Cost Accounting Standards (CAS) Companion Now Available"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 2638,
+    "output_tokens": 647
+   },
+   "cost_usd": 0.0059,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms": {
+   "findings": {
+    "plain_summary": "GSA's final rule, effective January 20, 2027, bars executive agencies from destroying excess or surplus operable FSC 1005 firearms unless a law requires destruction, and directs them to keep the firearms pending GSA instructions. It was issued without notice and comment, creates no public sales process, and is described as the first of two rulemakings, with a later one expected on sales.",
+    "items": [
+     {
+      "headline": "GSA bars agencies from destroying operable FSC 1005 firearms unless a law requires it, replacing the destroy-and-scrap default",
+      "what_changes": "The rule revises 41 CFR 102-36.205 and 102-40.75 so agencies must not destroy excess or surplus operable firearms in Federal Supply Class 1005 unless destruction is required by law. Operable firearms that are not transferred must be held by the agency pending further instructions from GSA. The rule takes effect January 20, 2027.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "You must not destroy an operable firearm classified under Federal Supply Class (FSC) 1005 unless destruction is required by law. Operable FSC 1005 firearms that are not transferred must be retained by the holding agency pending further disposition instructions from GSA.",
+      "page": 83986,
+      "section": "41 CFR 102-36.205(b) Excess firearms disposal"
+     },
+     {
+      "headline": "Agencies keep custody, security and storage of the held firearms and bear the resulting costs",
+      "what_changes": "GSA says agencies are not required to transfer the firearms to GSA and remain responsible for custody, accountability, security and storage while disposition is pending. GSA expects the main costs, such as storage, security, inventory and administration, to fall on agencies holding firearms that might otherwise have been destroyed, varying by agency. GSA also says the rule may avoid some destruction costs and preserve property value.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The primary costs associated with this rule are expected to be borne by Federal agencies that retain custody of operable FSC 1005 firearms that otherwise may have been destroyed.",
+      "page": 83985,
+      "section": "II.B. Expected Cost Impact to the Public"
+     },
+     {
+      "headline": "The rule keeps destruction available for firearms that agencies determine are inoperable, unsafe or unsuitable, with two-witness requirements",
+      "what_changes": "Firearms required by law to be destroyed, or that the agency determines are permanently inoperable, unserviceable, unsafe, damaged beyond repair or otherwise unsuitable for other disposition, may still be destroyed. They must be crushed, cut, broken or deformed so they are completely inoperable. An entity authorized by the agency head or designee must do the destruction, witnessed by two additional authorized agency employees, and the remains may be sold only as scrap.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "Destruction of firearms under paragraph (c) of this section must be performed by an entity authorized by your agency head or designee. The destruction must be witnessed by two additional agency employees authorized by the agency head or designee.",
+      "page": 83986,
+      "section": "41 CFR 102-40.75(d) Destruction procedures"
+     },
+     {
+      "headline": "GSA says this is the first of two rulemakings and that a later one is expected to address sales, including to licensed dealers or manufacturers",
+      "what_changes": "GSA describes this rule as an interim step while it develops additional disposition procedures. The second rulemaking is expected to address sales procedures for eligible firearms, potentially to eligible Federal Firearms Licensees and/or original equipment manufacturers, consistent with statutory authority. This rule itself creates no sales authority or process.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "The subsequent rulemaking is expected to address sales procedures for eligible firearms, including potential sales to eligible Federal Firearms Licensees and/or original equipment manufacturers, consistent with applicable statutory authorities.",
+      "page": 83985,
+      "section": "I. Background"
+     },
+     {
+      "headline": "GSA issued the rule without notice and comment, citing the public property and agency procedure exemptions",
+      "what_changes": "GSA says the rule is exempt from APA notice-and-comment because it concerns public property and internal agency procedure. It also says the rule is not a rule under the Congressional Review Act, so it is not subject to CRA reporting. OIRA determined it is a significant regulatory action under E.O. 12866, and GSA says it is not an E.O. 14192 regulatory action because its cost is de minimis.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "As this final rule discusses internal agency procedure for the disposition of firearms, which are public property, the rule is exempt from notice and comment requirements.",
+      "page": 83985,
+      "section": "III. Rules of Agency Procedure and Practice"
+     },
+     {
+      "headline": "Existing limits on transfers, surplus donations, abandonment and sales remain in the revised text",
+      "what_changes": "Revised 102-40.75 keeps the requirement that excess firearm transfers go only to Federal agencies authorized to acquire firearms for official use. It also keeps the bar on GSA transferring or donating surplus firearms to non-Federal recipients and the ban on abandoning firearms. The foreign-gift rules and the exchange/sale limit for non-excess, non-surplus FSC 1005 firearms (original equipment manufacturer only) are also retained.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "GSA will not transfer or donate surplus firearms to non-Federal recipients. You must not abandon firearms.",
+      "page": 83986,
+      "section": "41 CFR 102-40.75(a) Reporting and transfers"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 7815,
+    "output_tokens": 1909
+   },
+   "cost_usd": 0.0174,
+   "verification": [
+    {
+     "status": "ok",
+     "detail": "page corrected: cited 83985, found on 83986"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-launches-nextgeneration-leasing-support-contract-12152026": {
+   "findings": {
+    "plain_summary": "GSA announced six awardees for GLS Max, its next national leasing support services contract for the Public Buildings Service, split across three zones with two vendors each. GLS Max replaces GLS Interim, which expires January 15, 2027, and task orders will be issued under no-cost IDIQ contracts.",
+    "items": [
+     {
+      "headline": "GSA says GLS Max will replace the GLS Interim contract, which expires January 15, 2027.",
+      "what_changes": "GSA states the new contract vehicle takes over from GLS Interim, whose expiration date is January 15, 2027. The release says the vehicle is meant to let GSA continue delivering leasing solutions for federal agency customers.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "GLS Max will replace the current contract, GLS Interim, which expires on January 15, 2027.",
+      "page": 1,
+      "section": "GLS Max announcement"
+     },
+     {
+      "headline": "GSA will issue GLS Max task orders under no-cost IDIQ contracts, with no upfront financial commitment.",
+      "what_changes": "GSA says GLS Max leasing support will be provided through task orders issued under no-cost Indefinite Delivery/Indefinite Quantity contracts. GSA says this lets it obtain brokerage and leasing support services when needed without an upfront commitment of taxpayer dollars.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "GLS Max provides leasing support through task orders, which will be issued through no-cost Indefinite Delivery/Indefinite Quantity, or IDIQ, contracts.",
+      "page": 1,
+      "section": "GLS Max announcement"
+     },
+     {
+      "headline": "GSA named six GLS Max awardees, two for each of three zones covering PBS regions.",
+      "what_changes": "Zone 1 (PBS Zone 1) went to Jones Lang LaSalle Americas, Inc. and CBRE Inc. Zone 2 (PBS Zones 2, 3, 6) went to Public Properties LLC and Savills Inc., and Zone 3 (PBS Zones 4, 5, 7) went to Carpenter/Robbins Commercial Real Estate, Inc. and Cushman & Wakefield U.S., Inc.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "Today, the U.S. General Services Administration (GSA) announced six awardees for the GSA Leasing Support Services Max (GLS Max).",
+      "page": 1,
+      "section": "GLS Max announcement"
+     },
+     {
+      "headline": "GSA describes GLS Max as covering management, supervision, labor, materials, supplies and equipment for leasing support.",
+      "what_changes": "The release says the contract provides the management, supervision, labor, materials, supplies, and equipment needed to perform leasing support services across the Public Buildings Service. It does not detail task order scopes or contract values.",
+      "summary_status": "in",
+      "speaker": "issuer",
+      "quote": "It provides the management, supervision, labor, materials, supplies, and equipment needed to perform these services.",
+      "page": 1,
+      "section": "GLS Max announcement"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3207,
+    "output_tokens": 1034
+   },
+   "cost_usd": 0.0084,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/jeffrey-post-joins-gsa-leadership-team-as-deputy-administrator-12182026": {
+   "findings": {
+    "plain_summary": "GSA announced that Jeffrey Post is its new Deputy Administrator, serving under Administrator Edward C. Forst. The release describes his recent GSA work, his earlier roles at OMB and in Congress, and GSA's push to raise the prospectus threshold.",
+    "items": [
+     {
+      "headline": "GSA says it is leading a coalition of cabinet agencies seeking to raise the prospectus threshold from $4.109 million to $75 million",
+      "what_changes": "In its boilerplate, GSA says it is leading a coalition of every cabinet agency and many federal leaders advocating for full Federal Buildings Fund access and a higher prospectus threshold. GSA ties this to nearly $50 billion in delinquent maintenance. The release does not say how or when any change would happen.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "To address nearly $50 billion in delinquent maintenance, GSA is leading a coalition of every cabinet agency and many federal leaders urgently advocating for full Federal Buildings Fund access and raising the prospectus threshold from $4.109 million to $75 million.",
+      "page": 1,
+      "section": "About GSA"
+     },
+     {
+      "headline": "GSA says Post returned in July 2026 and helped launch America.gov and lead a hiring tiger team",
+      "what_changes": "The release says Post came back to GSA in July 2026 as Senior Advisor to the Administrator. It credits him with helping launch America.gov and with progress on the agency's recruitment goals through the hiring tiger team.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Post returned to GSA in July 2026 as Senior Advisor to the Administrator. In that role, he helped launch America.gov and made strides in hitting the agency’s recruitment goals through his leadership of the hiring tiger team.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "Post's prior roles include OMB AI portfolio director and congressional oversight staff positions",
+      "what_changes": "The release lists Post's earlier work as Director of the AI portfolio at OMB, Deputy Staff Director for a House Oversight subcommittee, and Senior Professional Staff Member on the Senate Homeland Security and Governmental Affairs Committee. It also says he was acting Associate Administrator for GSA's Office of Congressional and Intergovernmental Affairs.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "He also brings significant Capitol Hill experience, including service as Deputy Staff Director for the Government Operations Subcommittee of the House Committee on Oversight and Government Reform and as a Senior Professional Staff Member on the Senate Homeland Security and Governmental Affairs Committee.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "Post says he expects to advance the Administration's priorities over the next two years",
+      "what_changes": "In his statement, Post says he will build on the agency's momentum and advance the Administration's priorities over the next two years.",
+      "summary_status": "vague",
+      "speaker": "issuer",
+      "quote": "I am excited to continue working alongside the talented GSA team to build on our momentum and advance the Administration’s priorities over the next two years.",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3157,
+    "output_tokens": 1028
+   },
+   "cost_usd": 0.0083,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  },
+  "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026": {
+   "findings": {
+    "plain_summary": "GSA announced with the State Department and the National Design Studio that eligible U.S. citizens can now apply for a passport entirely online, exclusively through America.gov. This is the first phase of a national rollout, with a stated goal of reaching every eligible American by the summer 2027 travel season.",
+    "items": [
+     {
+      "headline": "GSA says the online passport option is the first phase of a rollout meant to reach every eligible American by summer 2027",
+      "what_changes": "GSA's quoted statement describes the launch as the first phase of a national rollout. It says eligible Americans can apply for their first passport online now, with a goal of reaching every eligible American by the summer 2027 travel season.",
+      "summary_status": "absent",
+      "speaker": "other",
+      "quote": "Starting today, eligible Americans can apply for their first passport entirely online, from the device of their choice, marking the first phase of a national rollout with the goal of reaching every eligible American by the summer 2027 travel season.”",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "The State Department is using GSA's Login.gov identity verification for qualified passport applicants",
+      "what_changes": "Applicants check eligibility on America.gov and authenticate through Login.gov. The Department of State is using Login.gov's identity verification service for qualified passport applicants, which GSA says supports efforts to reduce fraud risk.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "The Department of State is leveraging Login.gov’s identity verification service for qualified U.S. passport applicants, supporting efforts to strengthen digital identity, reduce fraud risk, and provide the public with secure, consistent access to government services.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "The online workflow lets applicants upload a smartphone photo and submit the passport oath by video recording",
+      "what_changes": "For those who choose to apply online, GSA describes an end-to-end process on America.gov. It covers an eligibility check, Login.gov sign-in, an online application, a smartphone passport photo upload, and the passport oath submitted through a secure video recording.",
+      "summary_status": "absent",
+      "speaker": "issuer",
+      "quote": "Applicants can check their eligibility, sign in securely through Login.gov, complete their application online, upload a passport photo from a smartphone, and submit the required passport oath through a secure video recording.",
+      "page": 1,
+      "section": "Press release body"
+     },
+     {
+      "headline": "GSA says the online option is voluntary and limited to eligible applicants, and eligibility criteria are not spelled out",
+      "what_changes": "The release says eligible Americans can choose to apply online and describes the quoted offering as applying for a first passport. It does not list the eligibility criteria beyond saying applicants check eligibility on America.gov.",
+      "summary_status": "vague",
+      "speaker": "other",
+      "quote": "\"For the first time in our nation's history, eligible Americans can now choose to apply for a passport entirely online through America.gov .",
+      "page": 1,
+      "section": "Press release body"
+     }
+    ],
+    "could_not_determine": []
+   },
+   "model": "claude-sonnet-5-5",
+   "stop_reason": "end_turn",
+   "usage": {
+    "input_tokens": 3507,
+    "output_tokens": 985
+   },
+   "cost_usd": 0.0084,
+   "verification": [
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    },
+    {
+     "status": "ok"
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "left_out": [],
+ "claim_flags": [],
+ "cost_usd": 0.0555,
+ "synthesis": {
+  "stories": [
+   {
+    "headline": "GSA bars agencies from destroying operable surplus firearms starting January 20, 2027",
+    "takeaway": "",
+    "doc_ids": [
+     "D1"
+    ],
+    "key_findings": [
+     "D1.F0",
+     "D1.F1",
+     "D1.F3"
+    ]
+   },
+   {
+    "headline": "CAS Board publishes first version of its CAS Companion practitioner guide",
+    "takeaway": "",
+    "doc_ids": [
+     "D0"
+    ],
+    "key_findings": [
+     "D0.F0",
+     "D0.F1"
+    ]
+   },
+   {
+    "headline": "GSA names six awardees for GLS Max leasing support contract",
+    "takeaway": "",
+    "doc_ids": [
+     "D3"
+    ],
+    "key_findings": [
+     "D3.F0",
+     "D3.F2",
+     "D3.F1"
+    ]
+   },
+   {
+    "headline": "GSA to take over management of VA's remaining 4,600 owned vehicles",
+    "takeaway": "",
+    "doc_ids": [
+     "D2"
+    ],
+    "key_findings": [
+     "D2.F0",
+     "D2.F1"
+    ]
+   },
+   {
+    "headline": "GSA names Jeffrey Post deputy administrator, presses for $75 million prospectus threshold",
+    "takeaway": "",
+    "doc_ids": [
+     "D5"
+    ],
+    "key_findings": [
+     "D5.F0"
+    ]
+   },
+   {
+    "headline": "Eligible Americans can now apply for passports online through America.gov",
+    "takeaway": "",
+    "doc_ids": [
+     "D4"
+    ],
+    "key_findings": [
+     "D4.F0",
+     "D4.F1"
+    ]
+   }
+  ],
+  "routine": [],
+  "problems": [],
+  "cost_usd": 0.1387,
+  "doc_urls": {
+   "D0": "https://www.acquisition.gov/content/cost-accounting-standards-cas-companion-now-available",
+   "D1": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+   "D2": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-and-va-expand-fleet-partnership-to-save-millions-and-support-veterans-12082026",
+   "D3": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-launches-nextgeneration-leasing-support-contract-12152026",
+   "D4": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026",
+   "D5": "https://www.gsa.gov/about-gsa/newsroom/news-releases/jeffrey-post-joins-gsa-leadership-team-as-deputy-administrator-12182026"
+  }
+ }
+}

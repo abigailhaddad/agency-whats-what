@@ -1,6 +1,6 @@
 {
  "errors": [],
- "run": "2026-12-15T08:49:13+00:00",
+ "run": "2026-12-21T20:22:43+00:00",
  "sources": [
   {
    "baseline_run": false,
@@ -16,11 +16,11 @@
   {
    "baseline_run": false,
    "excluded_by_title": 0,
-   "kept": 1424,
-   "listed": 1424,
-   "new": 0,
-   "no_longer_listed": 0,
-   "replaced": 0,
+   "kept": 1437,
+   "listed": 1437,
+   "new": 14,
+   "no_longer_listed": 1,
+   "replaced": 3,
    "source": "rfo_deviations",
    "unchecked": [
     {
@@ -59,16 +59,6 @@
      "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf"
     },
     {
-     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/IBWC_RFO_Deviation_Part-15.pdf",
-     "title": "International Boundary and Water Commission (IBWC): class deviation, FAR Part 15",
-     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/IBWC_RFO_Deviation_Part-15.pdf"
-    },
-    {
-     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OMBEOP_RFO_Deviation_Part-16.pdf",
-     "title": "Office of Management and Budget (OMB): class deviation, FAR Part 16",
-     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OMBEOP_RFO_Deviation_Part-16.pdf"
-    },
-    {
      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf",
      "title": "Social Security Administration (SSA): class deviation, FAR Part 18 and 39",
      "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf"
@@ -82,16 +72,6 @@
      "error": "the guide links it on another host",
      "title": "Securities and Exchange Commission (SEC): class deviation, FAR Part 42",
      "url": "https://login.staging.acquisition.gov/sites/default/files/page_file_uploads/SEC_RFO_Deviation_Part-9and42.pdf"
-    },
-    {
-     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-48.pdf",
-     "title": "Department of the Interior (DOI): class deviation, FAR Part 48",
-     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-48.pdf"
-    },
-    {
-     "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-49.pdf",
-     "title": "Department of the Interior (DOI): class deviation, FAR Part 49",
-     "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOI_RFO_Deviation_Part-49.pdf"
     },
     {
      "error": "HTTPError: 404 Client Error: Not Found for url: https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf",
@@ -158,9 +138,9 @@
   {
    "baseline_run": false,
    "excluded_by_title": 0,
-   "kept": 60,
-   "listed": 60,
-   "new": 8,
+   "kept": 61,
+   "listed": 61,
+   "new": 1,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fr",
@@ -171,8 +151,8 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 0,
-   "no_longer_listed": 0,
+   "new": 1,
+   "no_longer_listed": 1,
    "replaced": 0,
    "source": "acq_rss",
    "unchecked": []
@@ -193,8 +173,8 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 10,
-   "no_longer_listed": 10,
+   "new": 4,
+   "no_longer_listed": 14,
    "replaced": 0,
    "source": "gsa_news",
    "unchecked": []
@@ -204,7 +184,7 @@
    "excluded_by_title": 0,
    "kept": 24,
    "listed": 24,
-   "new": 2,
+   "new": 0,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fedramp_notices",
@@ -215,7 +195,7 @@
    "excluded_by_title": 0,
    "kept": 108,
    "listed": 108,
-   "new": 3,
+   "new": 0,
    "no_longer_listed": 0,
    "replaced": 0,
    "source": "fedramp_changelog",
@@ -226,8 +206,8 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 0,
-   "no_longer_listed": 0,
+   "new": 1,
+   "no_longer_listed": 1,
    "replaced": 0,
    "source": "gsaig_news",
    "unchecked": []
@@ -237,7 +217,7 @@
    "excluded_by_title": 0,
    "kept": 10,
    "listed": 10,
-   "new": 4,
+   "new": 0,
    "no_longer_listed": 4,
    "replaced": 0,
    "source": "gsaig_reports",
