@@ -58,6 +58,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt pytest
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr   # scanned agency memos
       - run: python -m pytest -q tests
 
       - name: Which topic and digest

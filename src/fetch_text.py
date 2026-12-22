@@ -44,11 +44,53 @@ def _fr_text(url: str) -> str:
     return text
 
 
-def _pdf_text(content: bytes) -> str:
+def unreadable(page: str) -> bool:
+    """A page with no text, or whose text layer is scrambled: font codes ("/i255/5 /6") or words run together
+    (2026-12-21: 34 agency memos, most of them DOE's, came out this way and were read as saying nothing)."""
+    words = page.split()
+    if len(words) < 5:
+        return True
+    glued = sum(len(w) > 25 and "http" not in w and "www." not in w and ".gov" not in w and not re.search(r"([._\-*=])\1{4}", w)
+                for w in words)
+    codes = len(re.findall(r"/i?\d+", page))
+    return glued / len(words) > 0.2 or codes > len(words)
+
+
+def _ocr(content: bytes, numbers: list[int]) -> dict[int, str]:
+    """{page number: text} read from the page images with tesseract."""
+    import subprocess
+    import tempfile
+    out = {}
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = Path(tmp) / "scan.pdf"
+        pdf.write_bytes(content)
+        for n in numbers:
+            subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "-singlefile", "-f", str(n), "-l", str(n), str(pdf),
+                            str(Path(tmp) / "page")], check=True, timeout=300, capture_output=True)
+            r = subprocess.run(["tesseract", str(Path(tmp) / "page.png"), "-"], check=True, capture_output=True, text=True,
+                               timeout=300)
+            out[n] = r.stdout.strip()
+    return out
+
+
+def pdf_pages(content: bytes) -> tuple[list[str], list[int]]:
+    """-> (each page's text, the numbers of the pages read with OCR). The PDF's own text wherever it is readable."""
     from pypdf import PdfReader
     logging.getLogger("pypdf").setLevel(logging.ERROR)
-    pages = PdfReader(io.BytesIO(content)).pages
-    return "\n".join(f"[[Page {i}]]\n{(p.extract_text() or '').strip()}" for i, p in enumerate(pages, 1))
+    pages = [(p.extract_text() or "").strip() for p in PdfReader(io.BytesIO(content)).pages]
+    bad = [i for i, t in enumerate(pages, 1) if unreadable(t)]
+    if not bad:
+        return pages, []
+    used = []
+    for n, text in _ocr(content, bad).items():
+        if len(text.split()) >= 5:      # a blank or picture page stays as it was
+            pages[n - 1] = text
+            used.append(n)
+    return pages, used
+
+
+def _pdf_text(content: bytes) -> str:
+    return "\n".join(f"[[Page {i}]]\n{t}" for i, t in enumerate(pdf_pages(content)[0], 1))
 
 
 def is_pdf_url(url: str) -> bool:

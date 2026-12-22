@@ -54,6 +54,29 @@ Rules: use only what the documents say; do not add a number, date, name or place
 directly: do not write "the document says". Never use he, she, him, her, his or hers. No adjectives of your own \
 judgment (important, significant, notable, major). No markdown, brackets or quotation marks in the sentence."""
 
+DEVIATION_SYSTEM = """You write one line in a weekly email about the Federal Acquisition Regulation (FAR) overhaul. \
+Agencies post memos ("class deviations") telling their contracting staff to use rewritten FAR text. The reader is a \
+federal acquisition professional who already knows that. You are given the agency, the FAR part, whether the file is \
+new or replaces an earlier one, and the full text of the memo.
+
+Return:
+- summary: ONE sentence, at most 30 words, that says what changes for contracting staff or contractors under that \
+FAR part: what is added, removed, newly required, no longer required, or moved. Pick the most concrete change. If the \
+file replaces an earlier one or has several dated memos or revisions, describe the newest one's change, not the \
+original's. Cover only the FAR part you are given. Do not say that the agency adopts the model text, do not repeat \
+the agency's name, and do not repeat the memo's praise of the change (more agile, efficient, streamlined, clearer). \
+Explain an abbreviation the first time unless it is FAR. If the memo names no concrete change to this part, only \
+general statements such as "updated for clarity" or "streamlined", return an empty string.
+- quotes: 1 to 3 passages copied EXACTLY, character for character, from the memo (each 6 to 60 words) that your \
+sentence rests on. Copy; do not fix typos, do not join passages, do not use ellipses. If your sentence says must, \
+requires, bans, all, every, only, will, eliminate, limit, new or now, or uses a negation (no, not, no longer), one of \
+your quotes must use that word too; otherwise choose a plainer verb from the memo (is removed, is added, moves to).
+
+Rules: use only what the memo says; do not add a number, date, name or place that is not in it. Keep the memo's own \
+hedges (expected to, may, usually). State it directly: do not write "the memo says". Never use he, she, him, her, his \
+or hers. No adjectives of your own judgment (important, significant, notable, major). No markdown, brackets or \
+quotation marks in the sentence."""
+
 SCHEMA = {"type": "object",
           "properties": {"summary": {"type": "string"}, "quotes": {"type": "array", "items": {"type": "string"}}},
           "required": ["summary", "quotes"], "additionalProperties": False}
@@ -80,7 +103,7 @@ CLAIMS = [
     (r"eliminat\w*|end|ends|ended|abolish\w*|repeal\w*|rescind\w*|withdraw\w*|cancel\w*|terminat\w*",
      r"eliminat\w*|end|ends|ended|abolish\w*|repeal\w*|rescind\w*|withdraw\w*|cancel\w*|terminat\w*"),
     (r"cap|caps|capped|limit\w*|restrict\w*", r"cap|caps|capped|limit\w*|restrict\w*|no more than|not exceed|at most"),
-    (r"new|first", r"new|first"),
+    (r"new|first", r"new|first|anew"),   # OCR reads "a new" as "anew"
     (r"immediate\w*|now", r"immediate\w*|now"),
     (r"no|not|never|none|without|cannot", r"no|not|never|none|without|cannot|n't"),
 ]
@@ -118,7 +141,15 @@ def sentences(text: str) -> int:
     return n
 
 
-def check(r: dict, text: str, allow: set[str] = frozenset()) -> list[str]:
+# In a memo about changed rules, these say the same thing. (word in the sentence, words in the quotes that back it)
+DEVIATION_SAME = [
+    (re.compile(r"\bno longer\b", re.I), re.compile(r"\b(no longer|remov\w*|delet\w*|eliminat\w*|replac\w*|rescind\w*)\b", re.I)),
+    (re.compile(r"\bnew\b", re.I), re.compile(r"\b(add|adds|added|creat\w*|insert\w*|establish\w*|introduc\w*)\b", re.I)),
+    (re.compile(r"\b(now|requirements)\b", re.I), re.compile("")),     # "now" = after this change; the noun claims nothing
+]
+
+
+def check(r: dict, text: str, allow: set[str] = frozenset(), deviation: bool = False) -> list[str]:
     """Problems with an answer {summary, quotes} against the documents' text (empty list: every check passed)."""
     summary, quotes = (r.get("summary") or "").strip(), [q for q in (r.get("quotes") or []) if q.strip()]
     t, t2 = forms(text)
@@ -154,8 +185,12 @@ def check(r: dict, text: str, allow: set[str] = frozenset()) -> list[str]:
     if FORMATTING.search(summary):
         probs.append("formatting or quotation characters in the sentence")
     qtext = norm(" ".join(quotes))
+    claims = summary
+    for said, backed in DEVIATION_SAME if deviation else []:
+        if backed.search(qtext):
+            claims = said.sub(" ", claims)
     for in_sentence, in_quotes in CLAIMS:
-        if m := in_sentence.search(summary):
+        if m := in_sentence.search(claims):
             if not in_quotes.search(qtext):
                 probs.append(f"says '{m.group(0)}' but none of your quotes does")
     return probs
@@ -168,25 +203,35 @@ def make_client():
     return anthropic.Anthropic(default_headers={"anthropic-workspace-id": ws} if ws else None)
 
 
-def ask(client, headline: str, texts: list[tuple[str, str]], problems: list[str] | None = None) -> dict:
-    """Claude's answer {summary, quotes} for one story; summary '' when the documents add nothing."""
+def request(headline: str, texts: list[tuple[str, str]], problems: list[str] | None = None,
+            system: str = SYSTEM) -> dict:
+    """The model request for one story: the same one whether it is sent alone (ask) or in a batch."""
     share = MAX_TEXT_CHARS // max(len(texts), 1)
     body = f"Headline: {headline}\n\n" + "\n\n".join(
         f"<document title=\"{title}\">\n{text[:share]}\n</document>" for title, text in texts)
     if problems:
         body += "\n\nYour last answer failed these checks: " + "; ".join(problems) + \
                 ". Fix them and answer again. Quotes must be copied exactly from the documents."
-    msg = client.messages.create(model=MODEL, max_tokens=MAX_TOKENS, system=SYSTEM,
-                                 output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
-                                 messages=[{"role": "user", "content": body}])
+    return dict(model=MODEL, max_tokens=MAX_TOKENS, system=system,
+                output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
+                messages=[{"role": "user", "content": body}])
+
+
+def answer(msg) -> dict:
     if msg.stop_reason in ("refusal", "max_tokens"):
         raise RuntimeError(f"summary call ended with {msg.stop_reason}")
     out = json.loads("".join(b.text for b in msg.content if b.type == "text"))
     return {"summary": (out.get("summary") or "").strip(), "quotes": list(out.get("quotes") or [])}
 
 
+def ask(client, headline: str, texts: list[tuple[str, str]], problems: list[str] | None = None,
+        system: str = SYSTEM) -> dict:
+    """Claude's answer {summary, quotes} for one story; summary '' when the documents add nothing."""
+    return answer(client.messages.create(**request(headline, texts, problems, system)))
+
+
 def summarize(stories: list[dict], llm, get_text: Callable[[str], str], allow: set[str] = frozenset(),
-              client=None) -> tuple[dict, list[dict]]:
+              client=None, system: str | None = None, tries: int = 2) -> tuple[dict, list[dict]]:
     """-> ({headline: sentence} for the stories whose sentence passed, a record of every story).
 
     Each story: {headline, docs: [{title, url}]}. get_text(url) -> the document's full text (raises on failure).
@@ -211,15 +256,15 @@ def summarize(stories: list[dict], llm, get_text: Callable[[str], str], allow: s
             continue
         alltext = "\n".join(t for _, t in texts)
         problems = None
-        for attempt in (1, 2):
+        for attempt in range(tries):
             try:
-                ans = ask(client, s["headline"], texts, problems)
+                ans = ask(client, s["headline"], texts, problems, **({"system": system} if system else {}))
             except Exception as exc:   # recorded: it holds the send
                 llm.failed(f"summary: {s['headline'][:60]}", exc)
                 r["status"] = "api_error"
                 break
             llm.ok()
-            probs = check(ans, alltext, allow) if ans["summary"] else []
+            probs = check(ans, alltext, allow, deviation=system == DEVIATION_SYSTEM) if ans["summary"] else []
             r["tries"].append({**ans, "problems": probs})
             if not ans["summary"]:
                 r["status"] = "empty"
@@ -231,8 +276,77 @@ def summarize(stories: list[dict], llm, get_text: Callable[[str], str], allow: s
             problems = probs
         else:
             r["status"] = "failed_checks"
-            print(f"summary dropped after two tries: {s['headline'][:70]}: {r['tries'][-1]['problems']}", file=sys.stderr)
+            print(f"summary dropped after {tries} tries: {s['headline'][:70]}: {r['tries'][-1]['problems']}", file=sys.stderr)
         rec.append(r)
     for s in stories[MAX_STORIES:]:
         rec.append({"headline": s["headline"], "status": "over_cap"})
     return out, rec
+
+
+# Where a memo's marked-up regulation starts. Extracted text loses the strikethrough, so deleted and added words look
+# the same there (2026-12-21: NASA's Part 15 additions were summarized as removals).
+MARKUP_STARTS = re.compile(r"changes in the [^.]{0,80}identified\s+as\s+follows|deletions\s+shown\s+as|"
+                           r"baseline\s+is\s+the\s+revolutionary", re.I)
+MARKUP_ATTACHED = re.compile(r"deletions\s+are\s+annotated\s+by\s+strikethrough|line[- ]out\s+text", re.I)
+
+
+# DoD's memos only say to use the attached DFARS text; they don't say what is different in it, and rules quoted from the
+# attachment were summarized as if they were new (2026-12-22: Parts 4, 15, 17 and others).
+DOD_ATTACHMENT = re.compile(r"A\s?ttachment\s+A\s?1\s+DARS\s+Tracking\s+Number", re.I)
+
+
+def memo_text(text: str) -> str:
+    """The part of a deviation file that says in words what changes, without attached regulation text."""
+    if m := DOD_ATTACHMENT.search(text):
+        text = text[:m.start()]
+    return without_markup(text)
+
+
+def without_markup(text: str) -> str:
+    """The text without regulation text whose deletions are shown by strikethrough."""
+    if m := MARKUP_STARTS.search(text):
+        text = text[:m.start()]
+    if MARKUP_ATTACHED.search(text):        # the memo runs through the page that lists its attachments
+        pages = text.split("[[Page ")
+        last = next((i for i, p in enumerate(pages) if re.search(r"A\s?ttachments?\s*(\(s\))?\s*:", p)), min(3, len(pages) - 1))
+        text = "[[Page ".join(pages[:last + 1])
+    return text
+
+
+MAX_DEVIATIONS = 40     # agency deviation files summarized per email; the rest are links marked as not summarized
+
+
+def deviation_headline(title: str, replaced: bool) -> str:
+    return f"{title} ({'replaces an earlier file' if replaced else 'new file'})"
+
+
+def summarize_deviations(files: list[dict], llm, get_text: Callable[[str], str], allow: set[str] = frozenset(),
+                         client=None) -> tuple[dict, list[dict]]:
+    """-> ({url: {status, summary}}, a record of every file). Each file: {title, url, replaced}. Status "shown" has a
+    checked sentence; "empty" means the memo names no concrete change; anything else means we have no sentence."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    todo, rest = files[:MAX_DEVIATIONS], files[MAX_DEVIATIONS:]
+    texts: dict[str, str | Exception] = {}
+    if llm.available:
+        client = client or make_client()
+        for f in todo:          # one at a time: they all come from one government site
+            try:
+                texts[f["url"]] = memo_text(get_text(f["url"]))
+            except Exception as exc:
+                texts[f["url"]] = exc
+
+    def text_of(url: str) -> str:
+        if isinstance(texts[url], Exception):
+            raise texts[url]
+        return texts[url]
+
+    def one(f: dict) -> dict:
+        story = {"headline": deviation_headline(f["title"], f["replaced"]),
+                 "docs": [{"title": f["title"], "url": f["url"]}]}
+        return {**summarize([story], llm, text_of, allow, client, DEVIATION_SYSTEM, tries=4)[1][0], "url": f["url"]}
+
+    with ThreadPoolExecutor(4) as pool:
+        rec = list(pool.map(one, todo))
+    rec += [{"headline": f["title"], "url": f["url"], "status": "over_cap"} for f in rest]
+    return {r["url"]: {"status": r["status"], "summary": r.get("summary") or ""} for r in rec}, rec

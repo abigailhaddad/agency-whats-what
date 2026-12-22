@@ -22,6 +22,7 @@ COMMENT = re.compile(r"^- \[(?P<title>.+)\]\((?P<url>https?://[^)\s]+)\) \(close
 STORY = re.compile(r"^### \d+\. (.+)$")
 DATE_IN_TEXT = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\b"
                           r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b")
+DEVIATION = re.compile(r"^(?P<agency>.+): class deviation, FAR Part (?P<parts>\d[\d, and]*)$")   # titles.deviation
 MAX_STORY_DOCS = 6
 
 
@@ -77,6 +78,60 @@ def _cut(rows: list, cap: int, T: dict) -> tuple[list, list[str]]:
     return rows[:cap], [T["shown"].format(shown=cap, total=len(rows)), ""]
 
 
+def split_deviations(rows: list[dict]) -> tuple[list[dict], list[dict]]:
+    """-> (agency deviation files, everything else). A title we can't read stays in the ordinary list."""
+    found = [d for d in rows if d["kind"].endswith("Agency deviation") and DEVIATION.match(d["title"])]
+    return found, [d for d in rows if d not in found]
+
+
+def by_agency(rows: list[dict]) -> list[tuple[str, list[dict]]]:
+    """[(agency, its files in FAR part order)], agencies with a new file first, then by name."""
+    out: dict[str, list[dict]] = {}
+    for d in rows:
+        m = DEVIATION.match(d["title"])
+        out.setdefault(m["agency"], []).append({**d, "parts": m["parts"], "replaced": d["kind"] != "Agency deviation"})
+    for files in out.values():
+        files.sort(key=lambda f: [int(n) for n in re.findall(r"\d+", f["parts"])])
+    return sorted(out.items(), key=lambda a: (all(f["replaced"] for f in a[1]), a[0]))
+
+
+def part_names(S) -> dict[str, str]:
+    """{"41": "Acquisition of Utility Services"}, from the FAR part guide's own headings in the store."""
+    if not S.store.exists():
+        return {}
+    pattern = re.compile(r"^FAR Part (\d+) model deviation text: (.+)$")
+    found = (pattern.match(v["title"]) for v in json.loads(S.store.read_text(encoding="utf-8")).values())
+    return {m[1]: m[2] for m in found if m}
+
+
+def deviation_lines(rows: list[dict], cap: int, T: dict, summaries: dict, names: dict) -> tuple[list[str], bool]:
+    """Under each agency, one line per file saying what it changes; files with nothing to say share a line.
+    -> (lines, was the list of agencies cut)"""
+    def link(f: dict) -> str:
+        text = f"Part {f['parts']}" if f["parts"].isdigit() else f"Parts {f['parts']}"
+        text += f", {names[f['parts']]}" if f["parts"] in names else ""
+        return f"[{text}]({f['url']})" + (" " + T["email_deviation_replaced"] if f["replaced"] else "")
+
+    agencies = by_agency(rows)
+    shown, note = _cut(agencies, cap, {"shown": T["email_deviation_shown"]})
+    lines = []
+    for name, files in shown:
+        lines.append(f"- **{name}**")
+        status = {f["url"]: summaries.get(f["url"], {}) for f in files}
+        said = [f for f in files if status[f["url"]].get("summary")]
+        general = [f for f in files if status[f["url"]].get("status") == "empty"]
+        rest = [f for f in files if f not in said and f not in general]
+        lines += [f"  - {link(f)}: {status[f['url']]['summary']}" for f in said]
+        for key, group in (("email_deviation_general", general), ("email_deviation_unread", rest)):
+            if group:
+                lines.append("  - " + T[key].format(links="; ".join(link(f) for f in group)))
+    days = sorted({d["date"].removeprefix("first seen ") for d in rows})
+    seen = ", ".join(f"{date.fromisoformat(x):%b} {date.fromisoformat(x).day}" for x in days)
+    n_new = sum(d["kind"] == "Agency deviation" for d in rows)
+    intro = T["email_deviation_count"].format(new=n_new, replaced=len(rows) - n_new, seen=seen)
+    return [intro, "", *note, *lines, ""], bool(note)
+
+
 def full_text(url: str) -> str:
     """The document's full text, fetched the way the weekly digest fetched it (src/fetch_text.py)."""
     import requests
@@ -91,7 +146,8 @@ def full_text(url: str) -> str:
     return fetch_text.document_text(item)
 
 
-def build(S, week: str, md: str, summaries: dict | None = None) -> dict | None:
+def build(S, week: str, md: str, summaries: dict | None = None,
+          deviation_summaries: dict | None = None) -> dict | None:
     """-> {subject, body}, or None for a week with nothing new."""
     import topic_mail
 
@@ -134,8 +190,13 @@ def build(S, week: str, md: str, summaries: dict | None = None) -> dict | None:
             stories, first = stories[1:], False
         if stories:
             L += ["### " + T["email_story_heading"], ""] + [f"- {entry(s)}" + (f"\n  {summary(s)}" if summary(s) else "") for s in stories] + [""]
-        if b["also"]:
-            rows, note = _cut(b["also"], cap, T)
+        deviations, also = split_deviations(b["also"])
+        if deviations:
+            lines, cut = deviation_lines(deviations, cap, T, deviation_summaries or {}, part_names(S))
+            cut_any = cut_any or cut
+            L += ["### " + T["email_deviation_heading"], "", *lines]
+        if also:
+            rows, note = _cut(also, cap, T)
             cut_any = cut_any or bool(note)
             L += ["### " + T["also_new"], ""] + note + [f"- {d['title']} ({label(d)})" for d in rows] + [""]
     if cut_any:
@@ -200,7 +261,10 @@ def main(argv=None) -> int:
     sums, rec = summarize.summarize([{"headline": x["headline"], "docs": x["docs"]} for x in stories], llm, full_text,
                                     allow={"omb", "opm", "white", "house", "administration", "president"}) \
         if not md.startswith("NOTHING NEW") else ({}, [])
-    email = build(S, a.week, md, sums)
+    rows = [d for b in parse(md, S) for d in split_deviations(b["also"])[0]]
+    files = [f for _, fs in by_agency(rows)[:S["email_list_cap"]] for f in fs]
+    dev_sums, dev_rec = summarize.summarize_deviations(files, llm, full_text) if files else ({}, [])
+    email = build(S, a.week, md, sums, dev_sums)
     if email is None or not has_items(parse(md, S)):
         return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")
     subject = (S.text["email_example_prefix"] if a.example else "") + email["subject"]
@@ -211,7 +275,7 @@ def main(argv=None) -> int:
     if a.out:
         Path(a.out).mkdir(parents=True, exist_ok=True)
         (Path(a.out) / "email.md").write_text(f"Subject: {subject}\n\n{email['body']}", encoding="utf-8")
-        (Path(a.out) / "summaries.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
+        (Path(a.out) / "summaries.json").write_text(json.dumps(rec + dev_rec, indent=1, ensure_ascii=False), encoding="utf-8")
     try:
         r = topic_mail.send(S["name"], subject, email["body"], edition=a.week + ("-resend" if resend else "") + ("-example" if a.example else ""),
                             mode=a.mode, preview_to=a.preview_to, llm=llm)

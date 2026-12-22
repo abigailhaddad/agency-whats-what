@@ -1,0 +1,35 @@
+name: PDF text to Hugging Face
+
+# After each scheduled weekly run: extract the text of PDFs that are new or replaced since the last upload and add them
+# to the Hugging Face table (src/pdf_text.py). Separate from the digest and the email, so a failure here stops neither.
+
+on:
+  workflow_run:
+    workflows: ["Weekly OMB what's what", "Weekly FAR overhaul and acquisition rules"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pdf-text
+  cancel-in-progress: false
+
+jobs:
+  pdf-text:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr   # scanned files only
+      - run: python src/pdf_text.py --dir out/pdf_text --push
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
