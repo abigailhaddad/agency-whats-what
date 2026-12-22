@@ -64,7 +64,9 @@ Return:
 FAR part: what is added, removed, newly required, no longer required, or moved. Pick the most concrete change. If the \
 file replaces an earlier one or has several dated memos or revisions, describe the newest one's change, not the \
 original's. Cover only the FAR part you are given. Do not say that the agency adopts the model text, do not repeat \
-the agency's name, and do not repeat the memo's praise of the change (more agile, efficient, streamlined, clearer). \
+the agency's name, and do not repeat the memo's praise of the change (more agile, efficient, streamlined, clearer) \
+or its opinion of what it deletes (burdensome, outdated, redundant, duplicative, unnecessary): name what was deleted. \
+Do not add what follows from a change ("so the FAR no longer...") unless the memo says it. \
 Explain an abbreviation the first time unless it is FAR. If the memo names no concrete change to this part, only \
 general statements such as "updated for clarity" or "streamlined", return an empty string.
 - quotes: 1 to 3 passages copied EXACTLY, character for character, from the memo (each 6 to 60 words) that your \
@@ -82,6 +84,9 @@ SCHEMA = {"type": "object",
           "required": ["summary", "quotes"], "additionalProperties": False}
 
 PRONOUN = re.compile(r"\b(he|she|him|her|his|hers|himself|herself)\b", re.I)
+# An agency's reason for a deletion, repeated as if it were a fact (2026-12-22: "Burdensome, outdated language is removed")
+OPINION = re.compile(r"\b(burdensome|duplicative|outdated|unnecessary|redundant|cumbersome|excessive|incorrectly|as obsolete|act is obsolete|obsolete (?:content|language|text|requirements?|provisions?|clauses?|references?)|modernized)\b",
+                     re.I)
 FORMATTING = re.compile(r"[*_\[\]<>`|\\\n\r\"“”]")
 JUDGMENT = re.compile(r"\b(important|importantly|significant|significantly|notable|notably|major|sweeping|landmark|"
                       r"dramatic\w*|huge|crucial\w*|key|critical\w*|unprecedented|historic\w*)\b", re.I)
@@ -182,6 +187,9 @@ def check(r: dict, text: str, allow: set[str] = frozenset(), deviation: bool = F
         probs.append(f"gendered pronoun: {m.group(0)}")
     if m := JUDGMENT.search(summary):
         probs.append(f"judgment word: {m.group(0)}")
+    if deviation and (m := OPINION.search(summary)):
+        probs.append(f"repeats the agency's opinion as fact: {m.group(0)}; say only what was removed or changed, and if the "
+                     "memo names nothing specific, return an empty summary")
     if FORMATTING.search(summary):
         probs.append("formatting or quotation characters in the sentence")
     qtext = norm(" ".join(quotes))

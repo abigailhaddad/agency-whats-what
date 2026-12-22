@@ -101,3 +101,11 @@ def test_dod_attachment_is_not_summarized_but_is_not_marked_up():
     t = "[[Page 1]]\nUse the attached DFARS Part 217.\n[[Page 3]]\nAttachment A1 \nDARS Tracking Number: 2026-O0027\nInsert the clause"
     assert "Insert the clause" not in summarize.memo_text(t) and "Use the attached" in summarize.memo_text(t)
     assert summarize.without_markup(t) == t
+
+
+def test_an_agencys_opinion_of_what_it_deletes_is_not_repeated_as_fact():
+    memo = "Burdensome, duplicative, or outdated language has been removed from FAR part 17. Section 17.2 is removed as redundant."
+    bad = {"summary": "Burdensome and outdated language is removed from FAR part 17.", "quotes": [memo.split(". ")[0]]}
+    good = {"summary": "Section 17.2 is removed.", "quotes": ["Section 17.2 is removed as redundant."]}
+    assert any("opinion" in p for p in summarize.check(bad, memo, deviation=True))
+    assert summarize.check(good, memo, deviation=True) == []

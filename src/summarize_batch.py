@@ -80,10 +80,16 @@ def main(argv=None) -> int:
     ap.add_argument("--dir", required=True)
     ap.add_argument("--cap", type=float, default=12.0)
     ap.add_argument("--rounds", type=int, default=ROUNDS)
+    ap.add_argument("--only", help="a file of URLs, one per line: summarize just these")
     ap.add_argument("--estimate", action="store_true")
     a = ap.parse_args(argv)
     d = Path(a.dir)
     rows = {r["id"]: r for r in load(d)}
+    if a.only:
+        only = set(Path(a.only).read_text().split())
+        rows = {i: r for i, r in rows.items() if r["url"] in only}
+        if missing := only - {r["url"] for r in rows.values()}:
+            raise SystemExit(f"not in the table: {sorted(missing)}")
     client = sm.make_client()
     per_char = tokens_per_char(client, list(rows.values()))
     first = estimate_tokens([params(r) for r in rows.values()], per_char)
