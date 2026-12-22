@@ -263,6 +263,7 @@ def test_lesson_10_main_passes_problems_to_topic_mail_so_a_send_is_held(monkeypa
         return "stub: nothing sent"
     monkeypatch.setattr(topic_mail, "send", send)    # never reaches Buttondown
     monkeypatch.setattr(newsletter, "Settings", lambda topic: S)
+    monkeypatch.setattr(newsletter, "full_text", lambda url: 1 / 0)     # with a key set, it retried x.gov for 50 seconds
     assert newsletter.main(["--topic", "acquisition", h.TODAY]) == 0
     assert seen["mode"] == "dry-run" and seen["topic"] == "FAR overhaul and acquisition rules" and seen["problems"]
 
