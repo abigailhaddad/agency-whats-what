@@ -48,6 +48,7 @@ text:
   email_deviation_count: "A class deviation tells an agency's contracting staff to use rewritten FAR text in place of the current regulation. New files: {new}. Replaced files: {replaced}. First seen {seen}."
   email_deviation_replaced: "(replaced file)"
   email_deviation_general: "The memo names no specific changes: {links}"
+  quotes_line_grouped: "Headlines, and the sentences under Agency class deviations, are written by Claude; the passages in quotation marks are quoted from the documents."
   email_deviation_same: "No wording changes found from the earlier file: {links}"
   email_deviation_unread: "Not summarized: {links}"
   email_deviation_shown: "{shown} of {total} agencies shown."

@@ -87,8 +87,8 @@ A GitHub Action runs each topic on Monday mornings.
 5. `audit.py` re-fetches the sources and rechecks every quote, with a proof file in `digests/<topic>/proof/`.
 6. The digest goes in `digests/<topic>/`; `site.yml` publishes it and an RSS feed, and `email.yml` (separate) sends the
    headlines, summaries and links through [topic-mail](https://github.com/abigailhaddad/topic-mail).
-7. In the email, agency class deviations are grouped by agency, with a sentence on what each memo says it changes
-   (`summarize.py`). Code checks the sentence against exact quotes from the memo; one that keeps failing is listed as
+7. On the website and in the email, agency class deviations are grouped by agency, with a sentence on what each memo
+   says it changes (`deviations.py`, `summarize.py`). Code checks the sentence against exact quotes from the memo; one that keeps failing is listed as
    not summarized. Only the memo is used: attached regulation text doesn't say what is new in it, and extracted text
    loses the strikethrough that marks deletions.
    When an agency replaces a file and its memo doesn't say what changed (DoD's never does), `compare_versions.py`

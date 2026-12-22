@@ -1,0 +1,143 @@
+{
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOJ_RFO_Deviation_Part-42.pdf": {
+  "status": "shown",
+  "summary": "References to the FAPIIS module of CPARS (the Contractor Performance Assessment Reporting System) in Part 42 now point to the responsibility/qualification section of SAM, and the agency's role in managing users is updated for integrity records.",
+  "quotes": [
+   "References to the FAPIIS module of CPARS have been changed to reflect the R/Q section of SAM.",
+   "The agency's role in managing users is updated to reflect the process for integrity records in SAM."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/DOJ_RFO_Deviation_Part-9.pdf": {
+  "status": "shown",
+  "summary": "Part 9 references to FAPIIS (Federal Awardee Performance and Integrity Information System) in CPARS (Contractor Performance Assessment Reporting System) now point to Responsibility/Qualification records in SAM, and provision 52.209-7 and clause 52.209-9 are updated to match.",
+  "quotes": [
+   "References to the performance and integrity information available in the Federal Awardee Performance and Integrity Information System (FAPIIS) module of CPARS have been changed to reflect",
+   "FAR provision 52.209-7, Information Regarding Responsibility Matters, and clause 52.209-9, Updates of Publicly Available Information Regarding Responsibility Matters, are updated to reflect these changes"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-41.pdf": {
+  "status": "shown",
+  "summary": "The definition of utility service is updated so that broadband internet and information technology services are explicitly carved out, which stops agencies from applying utility acquisition procedures to them.",
+  "quotes": [
+   "Notably, the definition of “utility service” is updated. Services such as broadband internet and",
+   "information technology services, which were nascent or nonexistent when the original regulation",
+   "This prevents agencies from incorrectly applying"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-42.pdf": {
+  "status": "shown",
+  "summary": "The limitation on evaluating performance on AbilityOne contracts is removed, so contracting activities can document performance evaluations for AbilityOne contractors; evaluations on contracts awarded before April 1, 2026 should be marked Source Selection Information.",
+  "quotes": [
+   "Finally, the deviated text removes the limitation on evaluating performance on",
+   "With removal of this limitation, contracting \nactivities can now document performance evaluations for AbilityOne contractors"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-43.pdf": {
+  "status": "shown",
+  "summary": "Plain language edits across Part 43 cut about 300 words, while non-statutory definitions and procedures for contract modifications and instructions for documenting and definitizing change orders are retained and clarified.",
+  "quotes": [
+   "Plain language edits have been made throughout, resulting in a 300 word decrease.",
+   "Instructions for documenting and definitizing change orders are retained and clarified."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-44.pdf": {
+  "status": "shown",
+  "summary": "The 13-point consent checklist is replaced by a shorter list of four situations needing careful review, and the Extent of Review section with its 11 special attention areas and the Reports section are removed.",
+  "quotes": [
+   "Now, the new 44.201-3(b) provides a shorter, higher level list of four situations that necessitate \"careful and thorough review and consideration\" of the request to subcontract.",
+   "“Extent of Review”, with its 11 special attention areas, is removed (former section 44.303).",
+   "“Reports”, with its distribution requirements, is removed (former section 44.307)."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-45.pdf": {
+  "status": "shown",
+  "summary": "FAR Part 45, Government Property, is retained with minimal deletions and minor plain-language updates, and no changes were made to provisions or clauses.",
+  "quotes": [
+   "FAR part 45, Government Property, has been retained with minimal \ndeletions and minor updates made for plain language. No changes were made to provisions or \nclauses."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-46.pdf": {
+  "status": "shown",
+  "summary": "Section 46.105, Contractor Responsibilities, and section 46.704, Authority for use of warranties, are deleted and marked reserved; all existing clauses and the 46.101 definitions are retained.",
+  "quotes": [
+   "Section 46.105, “Contractor Responsibilities” is deleted and marked reserved, as the content was redundant to contract clauses.",
+   "Section 46.704, “Authority for use of warranties” is deleted and marked reserved.",
+   "All existing clauses are retained (or remain reserved if previously reserved) with no changes to the text."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-47.pdf": {
+  "status": "shown",
+  "summary": "Part 47 drops 33 clauses and several sections, and the five-paragraph freight bill audit procedure in 47.103-1 shrinks to one sentence stating the prepayment audit requirement and pointing to 41 CFR part 102-118.",
+  "quotes": [
+   "These changes, including the removal of 33 clauses, will streamline the procurement process.",
+   "is updated from five paragraphs that detailed where and how to send paid freight bills to the General Services Administration (GSA) for audit, to a single sentence that states the statutory requirement for a prepayment audit program and directs users to 41 CFR part 102-118 for details."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-48.pdf": {
+  "status": "shown",
+  "summary": "FAR 48.103 on processing value engineering change proposals is removed, since the clauses at 52.248-1 and 52.248-3 cover the required information, and sharing period and rate guidance moves to the FAR Companion Guide.",
+  "quotes": [
+   "Section 48.103, “Processing value engineering change proposals” is\nremoved because required information is covered in the clauses at 52.248-1 and 52.248-3.",
+   "Information within section 48.104, on establishing sharing periods and\nrates will be covered in the FAR Companion Guide"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-49.pdf": {
+  "status": "shown",
+  "summary": "Three items are removed from the termination of contracts part and may be moved to non-regulatory content: government assistance in settling subcontracts (49.108-7), cost principles (49.113), and completion by another contractor (49.405).",
+  "quotes": [
+   "Subsection 49.108-7 “Government assistance in settling subcontracts”, Section 49.113 “Cost principles”, and Section 49.405 \"Completion by another contractor” have been removed and may be moved to non-",
+   "FAR part 49, Termination of Contracts, has been updated for clarity and usability."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/NASA_RFO_Deviation_Part-32.pdf": {
+  "status": "shown",
+  "summary": "Revision B adds an Alternate I to the Limitation of Funds (Fixed-Price Contract) clause 1852.232-77, required when estimated termination liability is tracked above the contract level, with procedures for defining, estimating, updating and negotiating that liability.",
+  "quotes": [
+   "Adds paragraph 1832.706-270(a)(ii), requiring use of Alternate I to clause 1852.232-77 when estimated termination liability is tracked at a level higher than the contract.",
+   "Adds Alternate I to clause 1852.232-77, Limitation of Funds (Fixed-Price Contract), establishing procedures for defining, estimating, updating, and negotiating termination liability under incrementally funded fixed-price contracts."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviation_Part-16.pdf": {
+  "status": "shown",
+  "summary": "A new FAR 16.104 section is added that lists which contracts and orders it covers and requires a written explanation when a covered contract or order does not use the preferred fixed-price approach.",
+  "quotes": [
+   "Adds anew FAR 16.104 section that—",
+   "Explains which contracts and orders are covered; and",
+   "Requires a written explanation when a covered contract or order does not use the"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-17.pdf": {
+  "status": "shown",
+  "summary": "Multiyear supply contract policy at 17.103-1 adds two statutory DoD requirements: the contract must promote U.S. national security, and contracts of $500,000,000 or more need the Secretary to certify the 10 U.S.C. § 3501 conditions.",
+  "quotes": [
+   "Policy moved to subsection 17.103-1, revised to include two statutory DoD requirements multiyear supply contracts:",
+   "(b)(6): The contract must promote U.S. national security",
+   "(b)(7): For contracts ≥$500,000,000, the Secretary must certify conditions under 10 U.S.C. § 3501 are met."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-24.pdf": {
+  "status": "shown",
+  "summary": "Section 24.301, which required contractors to provide their employees with privacy training, is deleted from FAR Part 24; clause 52.224-3 already covers that content.",
+  "quotes": [
+   "The only change of note is Section 24.301 is deleted. This section outlined requirements for",
+   "contractors to provide their employees with privacy training."
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-44.pdf": {
+  "status": "shown",
+  "summary": "The 13-point checklist for contracting officer review of subcontract consent requests is replaced by a four-situation list, and the Extent of Review and Reports sections of contractor purchasing system reviews are removed.",
+  "quotes": [
+   "The previous Section 44.202-2(a) contained a detailed, 13- point checklist of considerations that the contracting officer was required to",
+   "the new Section 44.201-3(b) provides a shorter, higher-level list of four situations that necessitate \"careful and thorough review and consideration\" of the request to subcontract.",
+   "“Extent of Review”, with its 11 special attention areas, is removed"
+  ]
+ },
+ "https://www.acquisition.gov/sites/default/files/page_file_uploads/TREASURY_RFO_Deviation_Part-53.pdf": {
+  "status": "shown",
+  "summary": "Part 53 no longer lists forms in its text but points to the acquisition.gov/FARforms site as the authoritative repository, and clause 52.253-1, Computer Generated Forms, drops a reference to FAR prescriptions in paragraph (a).",
+  "quotes": [
+   "rather than maintaining a list of forms within the part text, it directs users to a\ncentralized site (https://acquisition.gov/FARforms) as the authoritative repository for all\nacquisition related forms.",
+   "The clause 52.253-1, Computer Generated Forms, is retained and updated. The update \ndeletes a reference to the FAR prescriptions, in paragraph (a)."
+  ]
+ }
+}

@@ -256,7 +256,7 @@ def main(argv=None) -> int:
     llm = topic_mail.LLMCheck()
     for p in problems(S, md, raw):
         llm.failed("digest", RuntimeError(p))
-    import compare_versions
+    import deviations
     import summarize
 
     stories = [x for b in parse(md, S) for x in b["stories"]]
@@ -265,7 +265,7 @@ def main(argv=None) -> int:
         if not md.startswith("NOTHING NEW") else ({}, [])
     rows = [d for b in parse(md, S) for d in split_deviations(b["also"])[0]]
     files = [f for _, fs in by_agency(rows)[:S["email_list_cap"]] for f in fs]
-    dev_sums, dev_rec = summarize.summarize_deviations(files, llm, full_text, previous=compare_versions.previous_versions) if files else ({}, [])
+    dev_sums, dev_rec = deviations.summaries(S, a.week, files, llm) if files else ({}, [])
     email = build(S, a.week, md, sums, dev_sums)
     if email is None or not has_items(parse(md, S)):
         return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")

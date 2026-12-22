@@ -73,6 +73,31 @@ def render(markdown_text: str) -> str:
     return clean.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
 
 
+def group_deviations(markdown_text: str, S, day: str) -> str:
+    """The digest with its one-line-per-file list of agency deviations replaced by the email's: grouped by agency, with
+    what each file changes. Unchanged if the sentences weren't written (deviations.py)."""
+    import deviations
+    import newsletter
+
+    sums = deviations.saved(S, day)
+    lines = markdown_text.split("\n")
+    docs = {i: m.groupdict() for i, x in enumerate(lines) if x.startswith("- ") and (m := newsletter.DOC.match(x))}
+    rows = newsletter.split_deviations(list(docs.values()))[0]
+    if not sums or not rows:
+        return markdown_text
+    T = S.text
+    # the digest's first line says everything indented is a quote; these sentences are indented and are not
+    lines = [x.replace(T["quotes_line"], T["quotes_line_grouped"]) for x in lines]
+    at = [i for i, d in docs.items() if d in rows]
+    heading = next((i for i in range(at[0], -1, -1) if lines[i].startswith("#")), at[0])
+    grouped = newsletter.deviation_lines(rows, len(rows), T, sums, newsletter.part_names(S))[0]
+    end = next((i for i in range(at[0], len(lines)) if lines[i].startswith("#")), len(lines))
+    rest = [x for i, x in enumerate(lines[heading:end], heading) if i not in at]
+    if not any(x.strip() for x in rest[1:]):        # the list held nothing else
+        rest = []
+    return "\n".join(lines[:heading] + ["### " + T["email_deviation_heading"], "", *grouped] + rest + lines[end:])
+
+
 def first_heading(markdown_text: str) -> str | None:
     for line in markdown_text.splitlines():
         if line.startswith("# "):
@@ -94,7 +119,7 @@ def published_at(path: Path, day: str) -> dt.datetime:
     return dt.datetime.fromisoformat(day).replace(hour=12, tzinfo=dt.timezone.utc)
 
 
-def collect(digests: Path) -> tuple[list[dict], list[str]]:
+def collect(digests: Path, S=None) -> tuple[list[dict], list[str]]:
     """Digests to publish, newest first, and a list of 'path: reason' for everything skipped."""
     items, skipped = [], []
     for p in sorted(digests.rglob("*.md")):
@@ -108,6 +133,11 @@ def collect(digests: Path) -> tuple[list[dict], list[str]]:
             skipped.append(f"{rel}: NOTHING NEW (no issue is opened for these either)")
             continue
         day = m.group(1)
+        if S:
+            try:
+                text = group_deviations(text, S, day)
+            except Exception as exc:        # the plain list is still right
+                print(f"::warning::{rel}: deviations not grouped: {type(exc).__name__}: {exc}")
         items.append({
             "day": day,
             "file": rel,
@@ -195,7 +225,7 @@ def feed_xml(items: list[dict], a: argparse.Namespace) -> str:
 
 
 def build(a: argparse.Namespace) -> list[dict]:
-    items, skipped = collect(Path(a.digests))
+    items, skipped = collect(Path(a.digests), a.settings)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     for i, d in enumerate(items):
@@ -218,7 +248,7 @@ def parse_args(argv: list[str] | None = None, root: Path = ROOT) -> argparse.Nam
     p.add_argument("--feed-items", type=int, default=20)
     a = p.parse_args(argv)
     S = Settings(a.topic, root)
-    a.digests = a.digests or str(S.digests)
+    a.digests, a.settings = a.digests or str(S.digests), S
     a.title, a.description, a.site_url, a.repo_url, a.text = S["name"], S["description"], S["site"], S["repo"], S.text
     return a
 

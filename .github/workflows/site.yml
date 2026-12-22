@@ -10,7 +10,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["digests/**/*.md", "src/build_site.py", "config/*.yaml", ".github/workflows/site.yml"]
+    paths: ["digests/**/*.md", "digests/**/*.deviations.json", "src/deviations.py", "src/build_site.py", "config/*.yaml", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 permissions:

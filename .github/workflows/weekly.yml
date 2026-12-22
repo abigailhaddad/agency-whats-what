@@ -82,6 +82,12 @@ jobs:
           d="digests/$TOPIC/$DIGEST_DATE"
           if [ -f "$d.json" ]; then python src/audit.py --topic "$TOPIC" "$d.json" --append-to "$d.md"; fi
 
+      # For the website and the email. On a failure the script prints a warning and the digest is published without the
+      # sentences; the email then writes its own.
+      - name: What each agency deviation file changes
+        if: ${{ steps.gate.outputs.skip != 'true' && !inputs.check_only }}
+        run: python src/deviations.py --topic "$TOPIC" "$DIGEST_DATE"
+
       - name: Keep the unpublished digest and proof for review
         if: ${{ (failure() || inputs.hold) && steps.gate.outputs.skip != 'true' }}
         uses: actions/upload-artifact@v4
