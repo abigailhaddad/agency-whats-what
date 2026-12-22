@@ -91,6 +91,9 @@ A GitHub Action runs each topic on Monday mornings.
    (`summarize.py`). Code checks the sentence against exact quotes from the memo; one that keeps failing is listed as
    not summarized. Only the memo is used: attached regulation text doesn't say what is new in it, and extracted text
    loses the strikethrough that marks deletions.
+   When an agency replaces a file and its memo doesn't say what changed (DoD's never does), `compare_versions.py`
+   compares it with the earlier version kept on Hugging Face. The sentence must quote the versions, and a second model
+   call tries to disprove it. Files with strikethrough are not compared.
 8. `pdf-text.yml` (separate) adds the text of new and replaced PDFs to the Hugging Face table (`pdf_text.py`). It uses
    each PDF's own text, and OCR only for pages where that is missing or scrambled.
 

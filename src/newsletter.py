@@ -120,9 +120,10 @@ def deviation_lines(rows: list[dict], cap: int, T: dict, summaries: dict, names:
         status = {f["url"]: summaries.get(f["url"], {}) for f in files}
         said = [f for f in files if status[f["url"]].get("summary")]
         general = [f for f in files if status[f["url"]].get("status") == "empty"]
-        rest = [f for f in files if f not in said and f not in general]
+        same = [f for f in files if status[f["url"]].get("status") == "same"]
+        rest = [f for f in files if f not in said + general + same]
         lines += [f"  - {link(f)}: {status[f['url']]['summary']}" for f in said]
-        for key, group in (("email_deviation_general", general), ("email_deviation_unread", rest)):
+        for key, group in (("email_deviation_same", same), ("email_deviation_general", general), ("email_deviation_unread", rest)):
             if group:
                 lines.append("  - " + T[key].format(links="; ".join(link(f) for f in group)))
     days = sorted({d["date"].removeprefix("first seen ") for d in rows})
@@ -255,6 +256,7 @@ def main(argv=None) -> int:
     llm = topic_mail.LLMCheck()
     for p in problems(S, md, raw):
         llm.failed("digest", RuntimeError(p))
+    import compare_versions
     import summarize
 
     stories = [x for b in parse(md, S) for x in b["stories"]]
@@ -263,7 +265,7 @@ def main(argv=None) -> int:
         if not md.startswith("NOTHING NEW") else ({}, [])
     rows = [d for b in parse(md, S) for d in split_deviations(b["also"])[0]]
     files = [f for _, fs in by_agency(rows)[:S["email_list_cap"]] for f in fs]
-    dev_sums, dev_rec = summarize.summarize_deviations(files, llm, full_text) if files else ({}, [])
+    dev_sums, dev_rec = summarize.summarize_deviations(files, llm, full_text, previous=compare_versions.previous_versions) if files else ({}, [])
     email = build(S, a.week, md, sums, dev_sums)
     if email is None or not has_items(parse(md, S)):
         return topic_mail.quiet_exit(llm.problems if a.mode == "send" else [], f"{a.topic}-whats-what")

@@ -320,19 +320,55 @@ def deviation_headline(title: str, replaced: bool) -> str:
     return f"{title} ({'replaces an earlier file' if replaced else 'new file'})"
 
 
+def compare_replaced(files: list[dict], rec: list[dict], full: dict[str, str], llm, client, previous: Callable) -> None:
+    """Fill in the records of replaced files from a comparison with the earlier version. DoD's always: its memo is the same
+    whatever changed in the attachment. Others only when the memo gave no sentence. Files with strikethrough never:
+    their deleted words look the same as the rest."""
+    import compare_versions
+
+    work = [(f, r) for f, r in zip(files, rec) if f["replaced"] and f["url"] in full
+            and without_markup(full[f["url"]]) == full[f["url"]]
+            and (DOD_ATTACHMENT.search(full[f["url"]]) or r["status"] in ("empty", "failed_checks"))]
+    if not work:
+        return
+    try:
+        lookup = previous()
+    except Exception as exc:
+        llm.item_failed("earlier versions of replaced files", exc)
+        lookup = lambda url, text: None
+    for f, r in work:
+        dod = bool(DOD_ATTACHMENT.search(full[f["url"]]))
+        try:
+            earlier = lookup(f["url"], full[f["url"]])
+            if earlier is None or without_markup(earlier) != earlier:
+                if dod:         # the memo alone can't say what was replaced
+                    r.update(status="no_earlier_version", summary="")
+                continue
+            got = compare_versions.compare(client, f["title"], earlier, full[f["url"]])
+        except Exception as exc:
+            llm.item_failed(f"comparison of {f['title']}", exc)
+            got = {"status": "error", "summary": ""}
+        if dod or got["status"] in ("shown", "same"):
+            r.update(memo_status=r["status"], comparison=got, status=got["status"], summary=got["summary"])
+
+
 def summarize_deviations(files: list[dict], llm, get_text: Callable[[str], str], allow: set[str] = frozenset(),
-                         client=None) -> tuple[dict, list[dict]]:
+                         client=None, previous: Callable[[], Callable] | None = None) -> tuple[dict, list[dict]]:
     """-> ({url: {status, summary}}, a record of every file). Each file: {title, url, replaced}. Status "shown" has a
-    checked sentence; "empty" means the memo names no concrete change; anything else means we have no sentence."""
+    checked sentence; "empty" means the memo names no concrete change; "same" means a replaced file's wording matches the
+    earlier one; anything else means we have no sentence. `previous` loads the lookup of earlier versions: a replaced
+    file is compared with the one before it when its memo doesn't say what changed (compare_versions.py)."""
     from concurrent.futures import ThreadPoolExecutor
 
     todo, rest = files[:MAX_DEVIATIONS], files[MAX_DEVIATIONS:]
     texts: dict[str, str | Exception] = {}
+    full: dict[str, str] = {}
     if llm.available:
         client = client or make_client()
         for f in todo:          # one at a time: they all come from one government site
             try:
-                texts[f["url"]] = memo_text(get_text(f["url"]))
+                full[f["url"]] = get_text(f["url"])
+                texts[f["url"]] = memo_text(full[f["url"]])
             except Exception as exc:
                 texts[f["url"]] = exc
 
@@ -348,5 +384,7 @@ def summarize_deviations(files: list[dict], llm, get_text: Callable[[str], str],
 
     with ThreadPoolExecutor(4) as pool:
         rec = list(pool.map(one, todo))
+    if previous and llm.available:
+        compare_replaced(todo, rec, full, llm, client, previous)
     rec += [{"headline": f["title"], "url": f["url"], "status": "over_cap"} for f in rest]
     return {r["url"]: {"status": r["status"], "summary": r.get("summary") or ""} for r in rec}, rec
