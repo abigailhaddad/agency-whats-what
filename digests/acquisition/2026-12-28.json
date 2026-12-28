@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-28",
+ "new": [
+  "https://www.fedramp.gov/changelog#e7a39cd641"
+ ],
+ "old": [],
+ "comments": [],
+ "unchecked": [
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-3.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 3"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-4.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 4"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-5.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 5"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-6.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/NLRB_RFO_%20Deviation_Parts-6.pdf",
+   "title": "National Labor Relations Board (NLRB): class deviation, FAR Part 6"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/FCC_RFO_Deviation_Part-7.pdf",
+   "title": "Federal Communications Commission (FCC): class deviation, FAR Part 7"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_10.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 10"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/SSA_RFO_Deviations_Parts-6-11-18-39-43.pdf",
+   "title": "Social Security Administration (SSA): class deviation, FAR Part 18 and 39"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Deviation_Part_34.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 34"
+  },
+  {
+   "url": "https://login.staging.acquisition.gov/sites/default/files/page_file_uploads/SEC_RFO_Deviation_Part-9and42.pdf",
+   "title": "Securities and Exchange Commission (SEC): class deviation, FAR Part 42"
+  },
+  {
+   "url": "https://www.acquisition.gov/sites/default/files/page_file_uploads/OSHRC_RFO_Class_Deviation_Part-53.pdf",
+   "title": "Occupational Safety and Health Review Commission (OSHRC): class deviation, FAR Part 53"
+  }
+ ],
+ "unread": {},
+ "results": {},
+ "failures": [],
+ "left_out": [],
+ "claim_flags": [],
+ "cost_usd": 0.0,
+ "synthesis": {
+  "stories": [],
+  "routine": [],
+  "problems": [],
+  "cost_usd": 0.0,
+  "doc_urls": {}
+ }
+}
