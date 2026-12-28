@@ -137,14 +137,6 @@ sources:
     section: other
     read: true
     min_items: 5
-  - id: fedramp_changelog
-    collector: rss
-    url: https://www.fedramp.gov/changelog/rss.xml
-    kind: FedRAMP changelog
-    section: other
-    read: false
-    shared_link: true     # every entry links the same page, so entries are told apart by their id
-    min_items: 20
   - id: gsaig_news
     collector: rss
     url: https://www.gsaig.gov/news/feed

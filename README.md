@@ -48,7 +48,6 @@ The design follows [opm-whats-what](https://github.com/abigailhaddad/opm-whats-w
 | GSA acquisition letters and class deviations | read |
 | GSA news releases (first page of the listing) | read |
 | FedRAMP notices (RSS) | read |
-| FedRAMP changelog (RSS) | listed |
 | GSA Inspector General news and reports (RSS) | listed |
 | GSA's other Federal Register documents | read; routine titles listed |
 
